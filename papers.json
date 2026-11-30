@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-11-29T04:12:22.035738",
+  "last_updated": "2026-11-30T04:46:17.356209",
   "count": 20,
   "papers": [
+    {
+      "id": "2611.36343v1",
+      "title": "Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes",
+      "authors": [
+        "Ba-Hien Tran"
+      ],
+      "abstract": "Sharpness-Aware Minimization (SAM) improves generalization in deep learning with continuous weights. However, applying it to binary neural networks through latent-weight heuristics suffers from a geometric mismatch: continuous perturbations do not faithfully probe the discrete loss landscape on $\\{-1,+1\\}^n$. We introduce Hamming-SAM, the first sharpness-aware optimizer that operates natively on the Boolean hypercube. It replaces the Euclidean $\\ell_p$-ball with a $k$-bit Hamming ball and solves the resulting discrete min-max problem by greedy ascent followed by sharpness-aware bit-flip descent. The objective is theoretically justified through the lens of PAC-Bayes, compression, and distributionally robust optimization. We prove an approximation guarantee for the ascent step and a finite-time convergence bound for the descent. Both are governed by the discrete interaction Hessian, the classical second-order derivative of pseudo-Boolean analysis, which serves as the unifying quantity connecting ascent quality to convergence rate. We further connect discrete flatness to Forman-Ricci curvature and algorithmic complexity. Experiments on a wide range of models and datasets demonstrate consistent improvements in in-distribution accuracy and out-of-distribution robustness over standard binary training and latent-space SAM baselines.",
+      "published": "November 26, 2026",
+      "published_raw": "2026-11-26T16:24:13Z",
+      "pdf_link": "http://arxiv.org/pdf/2611.36343v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2611.36343v1"
+    },
+    {
+      "id": "2611.35695v1",
+      "title": "EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters",
+      "authors": [
+        "Anusha Tomar",
+        "Rajdeep Pathak",
+        "Tanujit Chakraborty"
+      ],
+      "abstract": "Deep learning has substantially advanced time series (TS) forecasting, yet many state-of-the-art deep TS models do not naturally quantify predictive uncertainty. Existing probabilistic forecasting approaches typically address this limitation through parametric likelihoods, quantile-based objectives, or post-hoc conformal calibration. However, parametric methods rely on distributional assumptions that may be misspecified, quantile regression requires explicitly estimating selected conditional quantiles, and conformal approaches often introduce an additional calibration stage. We introduce EngressionTS, a general framework that integrates engression (a distributional learning method) with deep TS architectures. By formulating engression as a model-intrinsic yet architecture-agnostic framework, EngressionTS enables standard deep learning models to directly output probabilistic intervals. We empirically evaluate the engression-augmented models against established probabilistic techniques across three standard multivariate benchmarks. Our Python package, EngressionTS, facilitates seamless, plug-and-play training and inference and outputs reliable probabilistic forecasts.",
+      "published": "November 26, 2026",
+      "published_raw": "2026-11-26T07:40:32Z",
+      "pdf_link": "http://arxiv.org/pdf/2611.35695v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2611.35695v1"
+    },
+    {
+      "id": "2611.35421v1",
+      "title": "Explaining Deep EEG Emotion Classifiers with Central Counterfactuals",
+      "authors": [
+        "Vitor Inserra",
+        "Amit Chalmeti",
+        "Pranav Mucharla",
+        "Yashasree Gadipalli",
+        "Neha Panda",
+        "Sai Nagamalla",
+        "Gabriel Matos",
+        "Rosie Dutt",
+        "Raghavendra Pradyumna Pothukuchi",
+        "Richard L. Marks"
+      ],
+      "abstract": "Counterfactual explanations of electroencephalography (EEG) deep learning models may provide actionable insights for downstream applications. However, they can be incompatible with target-class distributions and may produce unrealistic EEG patterns. We propose a framework for generating counterfactual explanations under distributional and physiological constraints. A joint variational classifier-decoder combines affect prediction and EEG reconstruction with adversarial regularization to reduce subject-specific information. The counterfactual objective combines target-class prediction loss, class-conditional density regularization, proximity penalties in latent and reconstructed feature spaces, and physiological constraints on decoded EEG. Typicality optimization aims to generate counterfactual explanations central to the learned target-class distribution in latent space and express the corresponding changes in interpretable EEG frequency-band features. On DREAMER, we averaged ten window probabilities per trial. In leave-one-subject-out evaluation, EEG reconstruction achieved $R^2\\simeq0.47$ and trial-level recognition of self-reported emotion was above chance. For eligible, correctly classified trials, we decoded counterfactuals and re-encoded the resulting EEG windows. Full counterfactual optimization (CFO) combined typicality regularization with additional refinement and achieved decoded target-class validity of 67.3% for arousal and 88.8% for valence, versus 24.4% and 48.6% for base CFO. At the 10th-percentile Gaussian discrepancy cutoff for source target-class recordings, full CFO achieved acceptance rates of 40.1% for arousal and 58.4% for valence. Our counterfactual explanations revealed that both models were sensitive to EEG window edges. Edits confined to the first and last 250 ms of each six-second window preserved all 202 tested prediction flips across valence and arousal.",
+      "published": "November 26, 2026",
+      "published_raw": "2026-11-26T02:13:38Z",
+      "pdf_link": "http://arxiv.org/pdf/2611.35421v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2611.35421v1"
+    },
+    {
+      "id": "2611.35330v1",
+      "title": "Diagnosing source-nested label confounding in pooled biological data",
+      "authors": [
+        "Robert Schuler",
+        "Carol Schuler"
+      ],
+      "abstract": "Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational factors, including genetic background and acquisition protocol, and each typically examines only one or a few conditions, such as a gene mutation, a disease, or a treatment. A model that learns to recognize where a sample came from can then predict what it is without learning the biology. Accuracy and other metrics may suggest strong performance, and the model's errors can masquerade as biological insight. We demonstrate this with deep-learning classifiers trained on thousands of pooled micro-CT scans of mouse skulls. Landmark-based shape analysis shows the same pattern, indicating that the problem is inherent to how the data were collected and combined rather than to any particular method. We call this hazard source-nested label confounding. Changing the model alone cannot resolve it, because where labels are nested within sources, the data cannot show whether a prediction reflects the biology or the source. Instead, we recommend six diagnostic checks as an audit that requires only provenance metadata and model predictions. Together, these checks show when apparent performance reflects a sample's source and how much remains once the source is held fixed. The same nesting of labels within sites, cohorts, or batches can arise in other pooled data, such as radiographs, multi-site neuroimaging, and genomics. Beyond diagnosis, we encourage curators of pooled collections to publish provenance summary tables alongside their data, making source-label overlap visible before further analysis.",
+      "published": "November 25, 2026",
+      "published_raw": "2026-11-25T23:48:12Z",
+      "pdf_link": "http://arxiv.org/pdf/2611.35330v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2611.35330v1"
+    },
+    {
+      "id": "2611.35265v1",
+      "title": "From Confidence Scores to Decision Consequences: A Decision-Theoretic Approach to Communicating Uncertainty for Atrial-Fibrillation Detection",
+      "authors": [
+        "Ciaran Bench"
+      ],
+      "abstract": "While deep learning models have significant potential to improve treatment outcomes, the risk of poor performance on previously unseen data hinders their deployment in practical settings. Uncertainty quantification (UQ) in deep learning may provide an indication of the trustworthiness of model predictions. However, the practical utility of uncertainties for detecting outputs that may negatively impact clinical workflows is often unclear given common UQ evaluation frameworks do not convey the consequences of acting on a model prediction. We investigate decision-theoretic uncertainty as a mechanism for communicating the consequences of using a model's atrial fibrillation classification prediction. Rather than treating confidence scores as an indicator of accuracy, we express Venn-Abers recalibrated confidence scores as expected costs under a toy decision-cost model inspired by screening pathways for wearable devices. We then evaluate when this decision-theoretic representation supports prediction filtering, how its utility changes with asymmetric error costs, and whether its relationship with realised decision-cost remains reliable under synthetic noise-induced domain shift. Cost-aware filtering generally achieved lower realised decision cost at higher retain fractions when the costs of false-positive and false-negative decisions were highly asymmetric; however, its benefit varies with shift severity. This work supports a distinction between communicating predictive doubt from decision consequences.",
+      "published": "November 25, 2026",
+      "published_raw": "2026-11-25T22:10:42Z",
+      "pdf_link": "http://arxiv.org/pdf/2611.35265v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2611.35265v1"
+    },
     {
       "id": "2611.34781v1",
       "title": "Comparative Study of Deep Learning Architectures for Brain Tumour Classification",
@@ -14,6 +86,19 @@
       "published_raw": "2026-11-25T17:40:22Z",
       "pdf_link": "http://arxiv.org/pdf/2611.34781v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2611.34781v1"
+    },
+    {
+      "id": "2611.35058v1",
+      "title": "An Ensemble Machine Learning Approach for Detecting Intrusion using Advance Feature Selection Technique",
+      "authors": [
+        "Md Raihan Al Masud",
+        "Hossen Asiful Mustafa"
+      ],
+      "abstract": "The growing number of cyberattacks has increased the demand for effective Network Intrusion Detection Systems (NIDSs). Existing detection systems use traditional machine learning algorithms with low detection rates and limited capability to detect new and unknown network attacks. In this paper, we use a bagging-based ensemble machine learning algorithm to achieve a higher detection rate in some cases and reduce the number of features using a feature selection method. Compared with traditional and deep learning classifiers, ensemble machine learning classifiers provide effective detection of network attacks. The main focus of this work is to improve the detection rate of network attacks using a reduced number of features. We use the NSL-KDD training and test datasets to train and evaluate the classifier, respectively. This work consists of two parts. In the first part, after preprocessing, we investigate how the detection rate changes with an increasing number of selected features. In the second part, we evaluate the multiclass performance of the proposed method and compare the results with conventional machine learning and deep learning classifiers in the literature. Existing methods show lower detection rates for attack classes with fewer samples in an imbalanced dataset. To further evaluate the multiclass performance, the proposed classifier is evaluated using precision-recall curves.",
+      "published": "November 25, 2026",
+      "published_raw": "2026-11-25T15:48:08Z",
+      "pdf_link": "http://arxiv.org/pdf/2611.35058v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2611.35058v1"
     },
     {
       "id": "2611.34573v1",
@@ -182,6 +267,18 @@
       "arxiv_link": "http://arxiv.org/abs/2611.33527v1"
     },
     {
+      "id": "2611.35032v1",
+      "title": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+      "authors": [
+        "Timothy Oluwapelumi Adeyemi"
+      ],
+      "abstract": "Alzheimer's disease (AD) staging from MRI is often benchmarked against ADD-Net, whose evaluation protocol applies SMOTETomek resampling before train/validation/test partitioning. This ordering creates a risk of information leakage across splits that may lead to optimistic estimates of model generalisation. We introduce ADD-Net+, a leakage-free, attention-enhanced, explainable convolutional framework that enforces stratified partitioning before any resampling, embeds Squeeze-and-Excitation attention, and integrates Grad-CAM, t-SNE, Expected Calibration Error (ECE), and Brier score as intrinsic evaluation components rather than post-hoc additions. On a four-class MRI benchmark, ADD-Net+ achieves 89.69% accuracy, 98.75% macro-AUC, perfect ModerateDemented recall, an ECE of 0.0841, and a Brier score of 0.1531. A four-arm ablation shows this gain stems chiefly from the optimisation regime rather than attention alone (55.73% versus 55.62%), and that replicating the original resample-before-split protocol reaches only 64.01%, well below the originally reported 98.63%. Rather than claiming one decisive improvement, ADD-Net+ offers a transparently decomposed, reproducible, and interpretable benchmark for reliable computer-aided AD staging.",
+      "published": "November 24, 2026",
+      "published_raw": "2026-11-24T22:46:19Z",
+      "pdf_link": "http://arxiv.org/pdf/2611.35032v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2611.35032v1"
+    },
+    {
       "id": "2611.33369v1",
       "title": "Benchmarking Segmentation Models for Scalable Mangrove Mapping with Sentinel-1/2 Imagery",
       "authors": [
@@ -196,112 +293,6 @@
       "published_raw": "2026-11-24T20:01:28Z",
       "pdf_link": "http://arxiv.org/pdf/2611.33369v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2611.33369v1"
-    },
-    {
-      "id": "2611.33353v1",
-      "title": "The Marauder's Map: Bézier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling",
-      "authors": [
-        "Abhiram Iyer",
-        "Mark T. Harnett",
-        "Sarthak Chandra"
-      ],
-      "abstract": "Neural circuits are famously more robust than deep networks. This is often explained through degeneracy, where structurally distinct configurations support the same function. However, real biological systems exhibit a more flexible form of degeneracy in which specialized circuits continually adapt towards new competencies through localized changes while preserving existing function. Deep learning studies degeneracy through mode connectivity, which connects same-task networks by low-loss curves, sheets, or volumes. However, the field lacks a counterpart to flexible degeneracy, which demands more than ordinary mode connectivity. Defining such an analogue requires asking whether many independently initialized models trained on distinct tasks can be connected by a high-dimensional region of multi-task solutions. We introduce $\\textit{Nimbus}$, which learns a high-dimensional Bézier manifold connecting $N$ specialists, going beyond the one-dimensional paths and two-dimensional sheets of mode connectivity work. A naive parameterization would scale combinatorially with $N$, but $\\textit{Nimbus}$ requires learning corrections of only 3 interaction orders, showing that the connecting manifold has surprisingly low complexity yet supports multi-task competencies. The resulting manifold forms a navigable \"Marauder's Map\" that connects specialist models through a shared geometry of competent solutions. Trained across vision and language domains, $\\textit{Nimbus}$ produces manifolds that are functionally and locally weight-flat: ensembles sampled from them degrade more gracefully than baselines under input and weight perturbations, with the largest gains in NLL loss and calibration error. $\\textit{Nimbus}$ supplies a deep learning interpretation of flexible degeneracy, recasting model connectivity from a low-dimensional path between distant solutions into a high-dimensional volume of nearby ones.",
-      "published": "November 24, 2026",
-      "published_raw": "2026-11-24T19:39:58Z",
-      "pdf_link": "http://arxiv.org/pdf/2611.33353v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2611.33353v1"
-    },
-    {
-      "id": "2611.32801v1",
-      "title": "Scaling Laws of Ensemble Uncertainty in Language Models",
-      "authors": [
-        "Siamak Ravanbakhsh",
-        "David Nitchi",
-        "Khang Ngo"
-      ],
-      "abstract": "Many use cases for large language models (LLMs)---from AI safety to exploration and human interaction---can benefit from epistemic uncertainty estimates. We argue that existing Bayesian Deep Learning solutions, which are often restricted to a fixed model family, fail to capture the full epistemic uncertainty at practical LLM scales. This is because the error due to the bounded capacity of the model family remains invisible to disagreement among models supported by the prior. We relate this error to the well-known power-law scaling of LLM loss with model size. We then show that a second power law quantifies the shrinking disagreement within ensembles as model size increases. Its slower decay relative to the capacity law above suggests that ensembles capture a growing share of epistemic uncertainty and become more competitive as an axis for scaling, compared to a single larger model. Finally, a third power law quantifies the loss of ensemble diversity as members share a larger fraction of training before branching, and therefore identifies a further limitation, beyond the capacity error, for LoRA ensembles and optimization-based or second-order methods that approximate uncertainty around a single training solution. At a high level, these findings suggest diverse ensembles can be a promising axis, both for scaling and uncertainty quantification at larger scales.",
-      "published": "November 24, 2026",
-      "published_raw": "2026-11-24T15:23:55Z",
-      "pdf_link": "http://arxiv.org/pdf/2611.32801v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2611.32801v1"
-    },
-    {
-      "id": "2611.32585v1",
-      "title": "Understanding the Importance of Massive Activations through Adversarial Robustness",
-      "authors": [
-        "Tigran Fahradyan",
-        "Riccardo Ali",
-        "Sergio Calvo-Ordoñez",
-        "José Miguel Hernández-Lobato",
-        "Pietro Liò",
-        "Álvaro Arroyo"
-      ],
-      "abstract": "A common occurrence in Large Language Models (LLMs) is the emergence of so-called massive activations. This phenomenon is well known in the literature and has been connected to attention sinks, representational compression, as well as signal propagation. However, the reasons and consequences for their appearance are not yet well understood. In this paper, we explain the role of massive activations in deep learning by showing that they are connected to the region migration phenomenon in delayed robustness. Under the spline theoretic interpretation of deep networks, we show that massive activations push the representations away from the nonlinearity boundaries of the network, decreasing the complexity of its input-output map around data points. Furthermore, we uncover for the first time that this phenomenon is not unique to transformers and actually appears in a number of common architectures performing simple supervised learning tasks. We validate this connection through extensive experiments on a diverse set of architectures including residual MLP, ResNet18, Vision Transformers and GPT and datasets including MNIST, CIFAR10, Imagenette and Shakespeare Text. We consistently observe that massive activations and region migration co-occur with adversarial robustness. Furthermore, we illustrate that this connection holds in the large-scale pretraining of LLMs by showing that the rise of massive activations in LLMs closely tracks the adversarial accuracy of the model under perturbations of the token embeddings.",
-      "published": "November 24, 2026",
-      "published_raw": "2026-11-24T13:24:50Z",
-      "pdf_link": "http://arxiv.org/pdf/2611.32585v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2611.32585v1"
-    },
-    {
-      "id": "2611.32538v1",
-      "title": "Advanced Synthetic Image Detection Using Hybrid Feature Extraction",
-      "authors": [
-        "Ameya Uppina",
-        "S Navaneetha Krishnan",
-        "Nikhil N Iyer",
-        "Joe Dhanith P R"
-      ],
-      "abstract": "In the realm of generative AI, models such as GANs, MidJourney, DALL-E, and others have been continuously evolving to generate increasingly lifelike images. This rapid advancement has created an urgent need for robust methods to distinguish between real and AI-generated images. This paper proposes a novel approach for the detection of synthetic images by employing deep learning techniques for feature analysis. The proposed architecture classifies images by identifying variations that generative models struggle to replicate, particularly fine-grained textures and complex object features. Deformations in complexes are examined with the help of the CBAM architecture along with ResNet50. We have performed a selective patch-based analysis using Discrete Cosine Transform (DCT) scoring, extracting the regions with the most and least complexity for further processing with an SRM Module and ResNet50 module. Experimental results show that our approach achieves high accuracy in classifying real-world images from synthetic ones, contributing to the development of more reliable detection frameworks.",
-      "published": "November 24, 2026",
-      "published_raw": "2026-11-24T13:00:38Z",
-      "pdf_link": "http://arxiv.org/pdf/2611.32538v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2611.32538v1"
-    },
-    {
-      "id": "2611.32314v1",
-      "title": "Operationalizing Quantum Machine Learning for IoT Network Intrusion Detection",
-      "authors": [
-        "Domenico Ciuonzo",
-        "Idio Guarino",
-        "Alfredo Nascita",
-        "Antonio Pescapè",
-        "Vincenzo Spadari"
-      ],
-      "abstract": "The rapid growth of the Internet of Things (IoT) has increased networked systems' exposure to cyber threats, making Network Intrusion Detection Systems (NIDSs) essential for securing heterogeneous environments. While Deep Learning (DL) has shown strong performance in traffic analysis, Quantum Machine Learning (QML) has recently gained attention as an alternative approach to learn complex traffic patterns. We assess QML's practical applicability to intrusion detection in heterogeneous IoT scenarios. We present a hybrid quantum-classical NIDS and evaluate it on three recent IoT security datasets, under operationally relevant conditions. Beyond detection accuracy, we compare QML with a classical DL baseline across five operational perspectives: (i) performance under data scarcity, (ii) transferability through cross-domain evaluation, (iii) resilience to temporal constraints, (iv) robustness to quantum non-idealities across multiple noisy backends, and (v) prediction trustworthiness through calibration analysis. Experiments on binary and multiclass misuse detection show that DL generally outperforms QML under ideal and noisy conditions. However, QML remains competitive in data-scarcity and domain-shift scenarios and can outperform the DL baseline under temporal constraints.",
-      "published": "November 24, 2026",
-      "published_raw": "2026-11-24T10:11:22Z",
-      "pdf_link": "http://arxiv.org/pdf/2611.32314v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2611.32314v1"
-    },
-    {
-      "id": "2611.32227v1",
-      "title": "Relational Bottleneck Models",
-      "authors": [
-        "Shin'ya Yamaguchi",
-        "Kosuke Nishida"
-      ],
-      "abstract": "Achieving both interpretable and high-performance inference is a key challenge in deep learning. While Concept Bottleneck Models (CBMs) provide inherent interpretability, they are constrained by task-specific training and rely on isolated visual concepts that fail to capture higher-order visual semantic relationships. Conversely, Large Vision Language Models (LVLMs) demonstrate zero-shot capabilities through Chain-of-Thought (CoT) reasoning. However, standard CoT lacks a strict causal dependency between the generated rationale and the final output, compromising faithfulness. To bridge this gap, we propose Relational Bottleneck Models (RBMs), a novel training-free framework that transforms any off-the-shelf LVLMs into inherently interpretable models in a plug-and-play manner. RBMs consist of two stages: (i) Structured Rationale Generation (SRG), which explicitly models semantic interactions between visual concepts as subject-predicate-object triplets, and (ii) Rationale-Grounded Decoding (RGD), which enforces a strict causal dependency between the rationales and the final output. RGD aggregates rationale-conditional next-token distributions via an importance-weighted product-of-experts strategy, strictly excluding the image inputs from the decoding context. Extensive zero-shot evaluations across diverse benchmarks and LVLM backbones demonstrate that RBMs achieve superior interpretability while improving task performance over CBM baselines, entirely without task-specific fine-tuning.",
-      "published": "November 24, 2026",
-      "published_raw": "2026-11-24T09:09:18Z",
-      "pdf_link": "http://arxiv.org/pdf/2611.32227v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2611.32227v1"
-    },
-    {
-      "id": "2611.32225v1",
-      "title": "Joint Classification and Generation on Tabular Data: an Empirical Study",
-      "authors": [
-        "Tim d'Hondt",
-        "Oleksii Furman",
-        "Damian Kwolek",
-        "Jan Poręba",
-        "Maciej Zieba",
-        "Mykola Pechenizkiy"
-      ],
-      "abstract": "Many applications of machine learning on tabular data need both a classifier and a generator of realistic records. The default is to train two separate models, whereas a single joint model promises both from one set of weights. Several families of tabular deep learning models can be turned into such a joint model, which raises the question of which joint model is preferable at which computational budget. In this empirical study, we introduce and compare joint models based on four state-of-the-art tabular data modeling families (energy-based models, probabilistic circuits, tabular foundation models and tabular diffusion models) against measured FLOPs and wall-clock time, on 29 classification datasets. Methods are evaluated based on two defined aggregate scores that take into account different aspects of prediction and generation. We then also compare these joint models with every pair of a separate classifier and generator at different computational budgets, to see when a joint model may be a defendible choice against the regular practice of keeping a separate classifier and generator. We find that the best joint model is a probabilistic circuit at the smallest budgets and, beyond that, a tabular foundation model that generates column by column using a regressor (TabICL). Compared with pairs of separate models, this study finds a joint model is rarely preferable but often very close to the best pair, without the hassle of training and maintaining two separate models.",
-      "published": "November 24, 2026",
-      "published_raw": "2026-11-24T09:09:07Z",
-      "pdf_link": "http://arxiv.org/pdf/2611.32225v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2611.32225v1"
     }
   ]
 }
