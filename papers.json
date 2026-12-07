@@ -1,7 +1,106 @@
 {
-  "last_updated": "2026-12-06T04:31:33.999136",
+  "last_updated": "2026-12-07T04:52:20.828851",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.07826v1",
+      "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+      "authors": [
+        "Matteo Vezzoli",
+        "Matteo Farnè"
+      ],
+      "abstract": "This study presents a comprehensive comparison of econometric, machine learning and deep learning models for multivariate time series forecasting. A unified evaluation framework is developed, combining five controlled simulation scenarios, including stationary dynamics, seasonal components, outlier contamination, higher-order dependence and heteroskedastic volatility, with an empirical application to seven monthly Italian macroeconomic indicators. The benchmark Vector Autoregression (VAR) is compared with ensemble tree methods (Bagging, Random Forest, XGBoost, LightGBM, CatBoost), Support Vector Regression with linear, polynomial and radial kernels, and Long Short-Term Memory (LSTM) networks. Forecast accuracy is assessed using the Mean Squared Error (MSE) and the Symmetric Mean Absolute Percentage Error (SMAPE). The results reveal a consistent hierarchy across environments. VAR performs strongly in linear and stationary settings, while boosting methods and Support Vector Regression show competitive performance in series dominated by sharp fluctuations or irregular behaviour. LSTM networks achieve the highest accuracy in scenarios characterised by nonlinear patterns, persistent cycles and time-varying volatility. In the empirical application, the LSTM provides the most accurate forecasts for the Business Production Balance, Composite Leading Indicator and Order Books series, successfully capturing both the COVID-19 contraction and the subsequent rebound. Overall, the study offers a structured framework for contrasting classical and modern forecasting tools and highlights the contexts in which deep recurrent architectures offer substantial advantages over econometric and machine learning benchmarks.",
+      "published": "December 04, 2026",
+      "published_raw": "2026-12-04T17:11:49Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.07826v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.07826v1"
+    },
+    {
+      "id": "2612.07658v1",
+      "title": "Fast and accessible day-ahead electricity price forecasting with next-generation reservoir computing",
+      "authors": [
+        "Roman Lind",
+        "Karoline Brucke",
+        "Davide Prosperino",
+        "Sagar Pandit",
+        "Christoph Räth"
+      ],
+      "abstract": "Accurately predicting day-ahead electricity prices is essential for short-term market operations, yet state-of-the-art deep learning models impose high computational, data, and expertise barriers that hinder widespread adoption. This paper presents the first application of next-generation reservoir computing (NG-RC) to day-ahead electricity price forecasting, establishing an accessible, fast, and industry-ready framework built exclusively on publicly available data. By combining deterministic time-delay feature embeddings with key exogenous drivers, including fuel and carbon prices, calendar encodings, load indicators, and renewable generation forecasts, NG-RC captures nonlinear market dynamics via closed-form ridge regression, eliminating gradient-based backpropagation, random weight initialization, and extensive hyperparameter tuning. Evaluated on hourly data from the German-Luxembourg (DE-LU) day-ahead market (2023-2025), our approach achieves a mean absolute error (MAE) of 16.75 EUR/MWh, matching the accuracy of sophisticated deep neural architectures with a fraction of the mathematical and software complexity. Furthermore, even a simplified linear parametrization of NG-RC achieves an MAE of 17.32 EUR/MWh, reducing forecasting error by 3.5% while accelerating training by a factor of 120 (to 0.72 s on single-node, general-purpose CPU hardware) compared to the state-of-the-art LEAR benchmark. This efficiency enables rapid retraining and deployment in real-time and edge energy management systems.",
+      "published": "December 04, 2026",
+      "published_raw": "2026-12-04T15:32:56Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.07658v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.07658v1"
+    },
+    {
+      "id": "2612.07458v1",
+      "title": "Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential",
+      "authors": [
+        "Sunghyun Yoon",
+        "Juhwan Noh",
+        "Yongchul G. Chung"
+      ],
+      "abstract": "Hydrophobicity determines whether metal-organic frameworks (MOFs) suit gas separation under humid conditions or water harvesting. It is commonly characterized by the Henry's constant of water ($K_\\mathrm{H}$), simulated for each structure. Machine learning is faster, but most models omit the framework-water electrostatics. We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$. On 2,674 experimental MOFs without open metal sites, in five-fold cross-validation with duplicate structures grouped, CMoNet reached an area under the receiver operating characteristic curve (ROC-AUC) of 0.88, compared with 0.84 for PMTransformer and CGCNN, 0.75 for MOFormer, and 0.79 for a descriptor-based random forest. The charges helped through the grid: adding the electrostatic grid to the crystal graph raised the ROC-AUC by 0.02 to 0.03, a grid marking only the accessible points lowered it, and the charges in the graph added 0.01 without the grid and nothing with it. As a prescreening filter taking approximately 1 s per structure, CMoNet discarded a fifth of the candidates while keeping 94% of the hydrophobic MOFs, and approximately half while keeping 90% of the hydrophilic MOFs. On MOFs first deposited after 2018, every model was 0.08 to 0.15 lower in ROC-AUC than on held-out older MOFs. Without grouping, test MOFs with duplicates in training reached the ROC-AUC obtained from the duplicate labels alone, so duplicates need to be grouped before splitting.",
+      "published": "December 04, 2026",
+      "published_raw": "2026-12-04T13:25:18Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.07458v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.07458v1"
+    },
+    {
+      "id": "2612.07292v1",
+      "title": "FrugalCube: Compute-Efficient Learned Search from the Rubik's Cube to CNOT Synthesis",
+      "authors": [
+        "Romain Goldenchtein"
+      ],
+      "abstract": "Existing learned solvers for the Rubik's cube often require about ten seconds or more per cube to find optimal solutions for most random scrambles. This work introduces FrugalCube, a compute-efficient deep learning method for solving the Rubik's cube. We demonstrate that a 3.9-million-parameter network trained using self-supervised learning on random scrambles from the goal can guide a wide beam with one network evaluation per expanded state. The beam also stops at an exact table of the states within eight moves of the goal. When tested on the 1000 cubes of the DeepCubeA benchmark, FrugalCube found optimal solutions for 84.1% of the cubes in an average of 0.89 s per cube on one GPU, and for 92.5% in 4.5 s. On 200 of these cubes, FrugalCube found more optimal solutions than the state-of-the-art method CayleyPy, whose released network was run on the same GPU (84.5 against 77.5%), in about one eighteenth of the time. Using the same method, FrugalCube synthesized circuits with fewer CNOT gates than IBM's reinforcement-learning models and AlphaCNOT at comparable runtimes, starting at about one third of a second per circuit on a single CPU core. Furthermore, we analyze performance by exact distance to the goal, which suggests why increasing beam width helps more than increasing model size or training time.",
+      "published": "December 04, 2026",
+      "published_raw": "2026-12-04T11:09:54Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.07292v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.07292v1"
+    },
+    {
+      "id": "2612.07085v1",
+      "title": "Forecasting Global Ocean Eddies with Physics-Informed Deep Learning",
+      "authors": [
+        "Chengqing Yu",
+        "Mingfang Miao",
+        "Zeyu Ding",
+        "Zezhi Shao",
+        "Tangwen Qian",
+        "Bin Xu",
+        "Zhongbin Sun",
+        "Yongjun Xu",
+        "Fei Wang",
+        "Zhiwei Zhang"
+      ],
+      "abstract": "Mesoscale eddies, spanning tens to hundreds of kilometers, transport ocean heat, nutrients, and energy on daily to weekly timescales, dominating and influencing marine ecosystems, species distribution, and ocean-atmosphere interactions. Therefore, accurate forecasting of global ocean eddies is crucial for marine ecosystem management and understanding Earth system evolution. Deep learning resolves the trade-off between accuracy and efficiency in numerical models, but it struggles to address the spatial-temporal heterogeneity among eddies caused by Earth system evolution, presenting scientific challenges for global forecasting. To this end, we propose GC-EdCastX, a physics-informed deep learning model trained on 27-year datasets. It introduces general physical formulas and geographic factors to construct physical knowledge, while incorporating reversible adaptive normalization and multi-scale modeling as physical constraints, solving challenges posed by heterogeneity. GC-EdCastX reduces errors by up to 57% compared to state-of-the-art models. The incorporation of physical information leads to improvements of up to 43% in GC-EdCastX. The physical information can be transferred to other models, reducing their errors by up to 45%. The physics-informed paradigm further ensures the physical consistency and practical value of GC-EdCastX forecasting results. Our results highlight that using Physics-Informed Deep Learning to address heterogeneity is a promising research paradigm for global forecasting.",
+      "published": "December 04, 2026",
+      "published_raw": "2026-12-04T08:48:52Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.07085v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.07085v1"
+    },
+    {
+      "id": "2612.06437v1",
+      "title": "The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change, Content Decay and Workload Allocation in Computing Education",
+      "authors": [
+        "R. J. Lyon",
+        "B. Abdulaimma",
+        "M. H. Eiza",
+        "M. Evans",
+        "P. Fergus",
+        "H. Francis",
+        "D. Lamb",
+        "K. Lever",
+        "M. M. Memon",
+        "N. Shone",
+        "K. Stamp",
+        "M. Taylor"
+      ],
+      "abstract": "Workload allocation models in UK universities convert teaching duties into hours using fixed allowances known as tariffs. As these are usually the same across disciplines, they imply that teaching materials need similar upkeep whatever their content. We examine whether this holds for computing, where materials depend upon software that changes outside an educator's control. Using 2,341 dated software release and end-of-support events, we model eight types of computing course written between 2000 and 2020, and a hypothetical 'baseline' course that depends only upon the operating system. Over five-year periods we count how often each must be checked to stay current, and how often each is forced to change as software ceases to be supported. From these counts we estimate each course's rate of change and half-life, then simulate the time needed to check materials after each change and repair those that break, across a wide range of costs grounded in published allowances and software engineering research. The fastest-changing courses, in data science, machine learning and deep learning, required a median of 1.4 to 1.5 hours of maintenance a year for every contact hour, 0.8 to 0.9 hours more than the baseline. This is close to the most generous preparation allowance for repeated teaching in the frameworks examined, and every software-dependent course needed more than the smallest. Under a uniform tariff, maintenance alone can therefore absorb the entire preparation allowance, leaving no time to prepare the teaching itself. This is before accounting for conceptual change and several other known costs. Because the same workload and progression frameworks apply to all academic staff, a burden that falls so heavily on computing educators raises questions of equity and wellbeing. We consider where unallocated maintenance time comes from and make recommendations for workload allocation.",
+      "published": "December 03, 2026",
+      "published_raw": "2026-12-03T19:09:26Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.06437v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.06437v1"
+    },
     {
       "id": "2612.05919v1",
       "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
@@ -219,94 +318,6 @@
       "published_raw": "2026-12-01T16:45:10Z",
       "pdf_link": "http://arxiv.org/pdf/2612.02191v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.02191v1"
-    },
-    {
-      "id": "2612.02171v1",
-      "title": "Level-Set-Guided CNN-Based Segmentation of CTPA Scans for Pulmonary Emboli Extraction",
-      "authors": [
-        "Dimitra-Christina Koutsiou",
-        "Michalis Savelonas",
-        "Foteini Malli",
-        "Dimitris Iakovidis"
-      ],
-      "abstract": "Pulmonary embolism (PE) is a severe cardiovascular condition that requires prompt and accurate diagnosis to prevent life-threatening complications. Computed tomography pulmonary angiography (CTPA) is the primary imaging modality for PE diagnosis. However, the manual analysis of CTPA scans remains challenging due to high anatomical variability, low contrast, and limited annotated data. Recent advances in deep learning (DL) have shown promise in automating CTPA image segmentation for PE boundary extraction. However, challenges remain, associated with the small size of PE and the associated class imbalance within CTPA scans, as well as with the generalization capability that is affected by limited available annotations. In this work, we introduce a DL-based segmentation method that integrates a novel loss function variant, the adaptive level-set (ALS) loss, which encompasses spatial and boundary information. The ALS loss aids the model to cope with the small size of PE and the associated class imbalance within CTPA images, whereas it acts as an inherent noise filtering mechanism and strengthens generalization capability. The experimental evaluation, conducted on public PE datasets, demonstrates that the proposed method achieves enhanced segmentation performance and generalization capability, when compared to state-of-the-art methods.",
-      "published": "December 01, 2026",
-      "published_raw": "2026-12-01T16:33:53Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.02171v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.02171v1"
-    },
-    {
-      "id": "2612.01977v1",
-      "title": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning",
-      "authors": [
-        "Jianqi Zhang",
-        "Xingyu Zhang",
-        "Zeen Song",
-        "Fanjiang Xu",
-        "Wenwen Qiang"
-      ],
-      "abstract": "Deep learning has substantially advanced time series forecasting (TSF), yet the properties that support generalization beyond the observed training windows remain insufficiently characterized. We revisit TSF from a logic-inspired perspective and introduce a TSF Logic System that organizes forecasting hypotheses, data domains, empirical validity, and preferences over model adaptation. This formulation motivates three design properties: Syntactic Expressiveness, Empirical Validity, and Atomic Irreducibility. They respectively require a hypothesis space capable of representing accurate forecasters, a learned model that satisfies a prescribed empirical-risk criterion, and an adaptation support that avoids unnecessary trainable degrees of freedom. Based on this perspective, we propose Logic-inspired Time Series Forecasting (L-TSF), an LLM-based forecasting framework with a three-phase training procedure. L-TSF first performs full-parameter fine-tuning, then estimates the sensitivity of individual backbone parameters using Zero-out Loss Difference (ZLD), and finally retrains only the selected backbone parameters together with the input and output modules while freezing the remaining parameters. To make parameter selection scalable, we approximate the exact ablation-induced loss difference through a Taylor expansion and stabilize the resulting online estimates using an exponential moving average. Extensive experiments fully validate the effectiveness of our proposed method.",
-      "published": "December 01, 2026",
-      "published_raw": "2026-12-01T15:00:07Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.01977v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.01977v1"
-    },
-    {
-      "id": "2612.01768v1",
-      "title": "DART: Diffusion and AutoRegressive Modeling for Trace Reconstruction in DNA Data Storage",
-      "authors": [
-        "Puru Sharma",
-        "Care Greene Lee",
-        "Zhenhao Gu",
-        "Quinn Chua",
-        "Hugo Maximus Lim",
-        "Weng-Fai Wong"
-      ],
-      "abstract": "Trace reconstruction is a central challenge in DNA data storage, where the original DNA strand is recovered from multiple noisy reads affected by insertions, deletions, and substitutions. Existing methods often rely on restrictive error models, sequential decoding, or locally defined consensus operations, limiting their ability to reconstruct sequences under complex and heterogeneous noise. In this work, we introduce DART, a diffusion and autoregressive framework for DNA trace reconstruction. Our approach represents reconstruction as the reversal of a discrete corruption process conditioned on an unordered set of noisy reads. A diffusion-based component iteratively constructs a global consensus representation, while an autoregressive refinement module models local dependencies and resolves remaining sequence ambiguities. This combination enables the model to jointly exploit evidence across reads while preserving dependencies along the reconstructed strand. We evaluate DART on synthetic sequencing channels and real DNA storage datasets across a range of read coverages and error rates. The results show that DART consistently achieves lower reconstruction error than existing alignment-based and deep-learning baselines, with particularly strong improvements under low-coverage and high-error conditions. These findings demonstrate that combining discrete diffusion with autoregressive refinement provides an effective and robust approach to trace reconstruction for DNA data storage.",
-      "published": "December 01, 2026",
-      "published_raw": "2026-12-01T13:17:23Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.01768v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.01768v1"
-    },
-    {
-      "id": "2612.01763v1",
-      "title": "A Multi-Modal Approach to 3D Shape Classification: Fusing PointNet and Multi-View Convolutional Neural Networks",
-      "authors": [
-        "Ameya Uppina"
-      ],
-      "abstract": "The classification of 3D objects remains a foundational challenge in computer vision, traditionally approached through single-modality representations such as native point clouds or view-based 2D projections. However, single-modality approaches possess inherent structural limitations. 3D-only methods, preserve precise spatial geometry, but often struggle with sparse data and high computational cost. Conversely, 2D-only approaches provide rich visual textures and work well with standard neural networks, but lack global depth perception and are highly sensitive to self-occlusion. This report presents a hybrid deep learning framework designed to mitigate these drawbacks by integrating both spatial and visual streams. Our architecture employs a dual-stream design: a PointNet-based branch to extract global spatial features from raw point sets and a Multi-view Convolutional Neural Network (MVCNN) branch, utilizing a pretrained ResNet-18 backbone, to capture visual silhouettes from twelve canonical viewpoints. These features are unified through a late fusion mechanism, creating a comprehensive 1536-dimensional descriptor that represents both the physical form and visual appearance of an object. Evaluated on the ModelNet40 benchmark, the proposed hybrid model achieves a Top-1 Accuracy of 91.05%, demonstrating a significant improvement over single-modality baselines. Further more, the model exhibits strong retrieval stability, evidenced by a mean Average Precision (mAP) of 91.78% that remains consistent across structurally diverse categories. Our results suggest that the fusion of spatial and visual features provides a more resilient representation for 3D understanding, effectively resolving the ambiguities that typically compromise single-modality systems.",
-      "published": "December 01, 2026",
-      "published_raw": "2026-12-01T13:10:02Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.01763v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.01763v1"
-    },
-    {
-      "id": "2612.01606v1",
-      "title": "E-NeuroNet: An Efficient 3D Convolutional Neural Network for Fast and Accurate Segmentation of Neuroimages",
-      "authors": [
-        "Gaurav Oberoi",
-        "Uma S. Ranjan",
-        "Phaneendra K. Yalavarthy",
-        "Alzheimer's Disease Neuroimaging Initiative"
-      ],
-      "abstract": "Brain image parcellation is a key pre-requisite for volumetric analysis of brain structures in both diagnostic and therapeutic investigations. Manual parcellation is tedious and time-consuming, which motivated the development of automated methods. The most widely used tool, FreeSurfer, is computationally intensive and relies on a single atlas. Deep learning alternatives have been successful in segmentation, but most use Convolutional Neural Networks (CNNs) on two-dimensional (2D) slices or three-dimensional (3D) patches. Fully 3D CNNs are limited by memory, compute, and the need for large annotated datasets. In this work, we propose E-NeuroNet, a novel fully 3D CNN with reduced memory, computational, and annotation requirements. The architecture extends the 2D ResNeXt encoder into a 3D encoder-decoder with deep residual learning, and uses summation-based skip connections (rather than concatenation or max-pooling) to significantly reduce trainable parameters while preserving contextual information along all three image dimensions. The network requires only 17.2 GB of memory and produces a parcellation in under 1 second on a standard GPU and under 1 minute on a standard CPU. We further show that E-NeuroNet has superior generalization and robustness to image noise, contrast, resolution, sample age group, and anatomical distortion compared to slice-based counterparts. To address the requirement of high-quality annotated data, we introduce a registration-based data augmentation strategy and show that it outperforms the standard elastic-deformation-based augmentation. The E-NeuroNet source code is available as open-source at: https://github.com/oberoigaurav/eneuronet.",
-      "published": "December 01, 2026",
-      "published_raw": "2026-12-01T11:48:44Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.01606v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.01606v1"
-    },
-    {
-      "id": "2612.01279v1",
-      "title": "SGCT: Spherical GCN-Transformer for Acoustic Source Counting on Time series of Steered Response Functions",
-      "authors": [
-        "Bilal Onur Eskili",
-        "Huseyin Hacihabiboglu"
-      ],
-      "abstract": "Estimating the number of concurrent sound sources is a fundamental step for spatial audio processing, yet it remains challenging in highly reverberant environments. While recent deep learning methods utilize spherical microphone arrays, they predominantly rely on magnitude-only spatial power maps, discarding the phase information of the incident sound field. We propose SGCT (Spherical GCN-Transformer), an end-to-end architecture that estimates source counts directly from complex-valued Steered Response Functional (SRF) maps. The model projects the SRF onto a HEALPix-discretized sphere, using a Graph Convolutional Network (GCN) to capture spatial geometry and a Transformer encoder to model temporal dynamics across frames. Experimental results on simulated reverberant scenes demonstrate that retaining phase information and leveraging spherical graph convolutions yields a macro F1 score of 0.919, significantly outperforming classical estimators and magnitude-only baselines, particularly for high source counts.",
-      "published": "December 01, 2026",
-      "published_raw": "2026-12-01T08:43:48Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.01279v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.01279v1"
     }
   ]
 }
