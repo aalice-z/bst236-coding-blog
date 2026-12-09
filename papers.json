@@ -1,7 +1,206 @@
 {
-  "last_updated": "2026-12-08T08:48:53.876639",
+  "last_updated": "2026-12-09T08:12:23.337029",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.13660v1",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "authors": [
+        "Takuo Hamaguchi"
+      ],
+      "abstract": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T18:41:26Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.13660v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.13660v1"
+    },
+    {
+      "id": "2612.12979v1",
+      "title": "Observation-Guided Test-Time Refinement in Singularity Space",
+      "authors": [
+        "Eli Bar-Yosef",
+        "Eli Turkel",
+        "Amir Averbuch"
+      ],
+      "abstract": "Representation choice plays a crucial role in learning-based systems, from training to prediction. Yet more attention is given to the model's architecture than to the representation of its predictions. Deep learning-based systems often generate predictions that are difficult for humans to interpret and correct without retraining or introducing additional learned modules. In this work, we ask two questions: Can a prediction be refined at test time using only the available observation? And does a degraded observation, known only at test time, hold enough information to reliably support the refinement? We study these questions through the inverse reconstruction problem for viscous Burgers shocks, introduced in Singularity Space (arXiv:2607.10930). Singularity Space is a generative framework that represents signals through a compact set of complex-plane singularities. An adaptive coarse-to-fine test-time refinement algorithm is applied to the predicted singularity set in a refinement subspace, indirectly correcting localization and scale errors, without modifying the model. We identify this subspace by applying singular value decomposition to the training singularity sets, without access to the underlying partial differential equation or its parameterization and, through coordinate perturbation, determine how strongly observations guide the refinement. We demonstrate this with 64 observations under 10% noise unseen during training. After refinement, the mean reconstruction error L2 is reduced by 8.7x, an improvement of 1.6x over the Fourier Neural Operator baseline. In the zero-shot setting with 8 observations, the mean error is reduced by 2x. This demonstrates the potential of models with interpretable structured representations to improve reconstruction performance at test time, even under degraded observations unseen during training.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T11:32:19Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12979v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12979v1"
+    },
+    {
+      "id": "2612.12943v1",
+      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+      "authors": [
+        "Daewoong Kim",
+        "Haehyun Cho",
+        "Changhoon Kim"
+      ],
+      "abstract": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two coupled challenges. First, image resizing discards the high-frequency detail that carries species-level information. Second, only a small subset of image regions contains diagnostic content. We present SEAS (Sequential Evidence Accumulation with anytime-valid Stopping), which reads an image in three stages. The first determines which regions reach the classifier, the second the order in which they do, and the third when reading stops. SEAS decomposes the image into native-resolution patches and scores each by its local standard deviation, which both drops the background patches and sets the reading order. It reduces each patch to a single predicted class and accumulates a log-likelihood ratio for every class until one reaches a boundary set by the target error rate. On our dataset, SEAS raises the accuracy of the same backbone from 92.83% to 97.86%. Relative to running that backbone once on a resized input, passing every patch through it costs 40 times as much, while SEAS costs 1.97 times as much. Code is available at https://github.com/Robust-Perception-Group/SEAS.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T11:07:19Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12943v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12943v1"
+    },
+    {
+      "id": "2612.12899v1",
+      "title": "A Differentiable Polar Histogram Front End for Ultra-Lightweight Medical Image Classification",
+      "authors": [
+        "Shaz Nazar Karumarot"
+      ],
+      "abstract": "Deploying deep learning for medical image classification is often constrained by the size of the networks that lead current benchmarks, yet many diagnostic cues are mostly local edges, texture and structures that need not be learned entirely from scratch. We investigate whether encoding this structure explicitly at the early stage allows a drastically smaller network to remain competitive. We propose the Differentiable Polar Histogram (PolarHist), a trainable front-end in which five learnable $3\\times3$ filters produce responses that are converted into angles and energies which are soft-binned into a dual-spectrum histogram over spatial cells. Combined with a compact separable-convolution body and a prototype classifier on an L2-normalized embedding, the resulting network, PolarHist-Net, requires only 13.7-15.1K parameters and 0.0158 GFLOPs. We evaluate it on 20 datasets spanning radiography, ultrasound, MRI, CT, OCT, histology, cytology, dermoscopy, fundus and microscopy imaging, training from scratch without augmentation, pretraining or imbalance handling. On nine datasets where all baselines were trained from scratch under the same setup, it reaches 93.1% mean accuracy, 1.3 points below DenseNet-121 with roughly $500\\times$ fewer parameters, and ahead of EfficientNet-B0, ResNet-50 and MobileNetV3-Small. On MedMNIST+ ($128\\times128$), against ten pretrained models, it attains 82.3% mean accuracy, exceeding three of them and trailing the rest by 0.9-4.1 points at $500-10,000\\times$ fewer parameters. The PolarHist provides inductive bias with very few parameters, and the prototype head supports exemplar-based inspection of predictions. These results indicate that a differentiable histogram front-end can be an effective route to accurate and efficient medical image classification.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T10:39:48Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12899v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12899v1"
+    },
+    {
+      "id": "2612.12785v1",
+      "title": "Learning Distance between Mathematical Expressions",
+      "authors": [
+        "Pavan Kumar Perepu"
+      ],
+      "abstract": "For a given query in LaTeX format, retrieval of similar Mathematical Expressions (MEs) involves two steps. In the first step, distances between MEs are computed while the distances are sorted and top 'k' similar expressions are retrieved in the second step. To compute distances, standard string matching algorithms like Longest Common Subsequence (LCS), Levenshtein edit distance etc., have been used in the literature. In this paper, we have presented a novel approach of learning the distances using a deep learning model. We have proposed to use Siamese Network to learn distance between two MEs and we have chosen LCS based distance in our framework. We have trained and tested the network using 600 ME pairs and experimental results are reported on them.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T09:15:49Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12785v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12785v1"
+    },
+    {
+      "id": "2612.12720v1",
+      "title": "VESPER: Variable-Specific Regularization for Enhancing Predictive Performance in Tabular Deep Learning",
+      "authors": [
+        "Masahiro Yamamoto",
+        "Takashi Isozaki"
+      ],
+      "abstract": "Deep learning (DL) models for tabular data have been actively developed, and multilayer perceptron (MLP)-based models have shown promising results on many benchmark datasets. However, MLP-based models tend to overfit on data containing many features that are weakly correlated with target variables, and existing uniform regularization methods such as weight decay often have limited effect. To address this issue, we propose VESPER, a framework that performs adaptive regularization in accordance with characteristics of input variables. VESPER employs a hybrid approach that incorporates analytical results derived from external models such as gradient boosting machines and structural causal models. Unlike hard feature selection, VESPER does not remove features but instead suppresses the adverse effects of noise through appropriate regularization. In experiments using 46 diverse benchmark datasets, the VESPER-DL-models outperformed both state-of-the-art tabular DL (TDL) and gradient boosting models. Furthermore, additional experiments and analyses revealed that VESPER is particularly effective in challenging settings such as high-dimensional data, small-sample-size data, and noisy data. Finally, we found that VESPER offers better predictive performance than feature selection, as intended, and we provide insights into the relationships between datasets and external methods.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T08:23:44Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12720v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12720v1"
+    },
+    {
+      "id": "2612.12631v1",
+      "title": "Rethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding",
+      "authors": [
+        "Yongqiang Zhang",
+        "Qurrat-Ul-Ain Nadeem"
+      ],
+      "abstract": "Multiuser precoding in frequency-division duplexing (FDD) massive multiple-input multiple-output (MIMO) systems relies on channel information inferred from a short downlink training sequence and conveyed using a limited number of feedback bits. While end-to-end deep learning designs are the state of the art for this problem, their discrete feedback representations rely on learning mechanisms originally developed for other machine-learning tasks. In doing so, they do not explicitly exploit established results on finite-rate feedback and multiuser precoding. In this paper, we introduce a feedback and precoding scheme that builds on classical finite-rate feedback and precoding principles, while using deep learning selectively where mathematical model-based methods are limited. At each user, a deep neural network (DNN) extracts an initial channel direction from the received pilots, while mathematical model-based processing determines a refinement direction along with its relative amplitude and phase. Their quantization indices form the feedback report. From these indices, the base station (BS) constructs a channel proxy, computes a regularized zero-forcing (RZF) precoder in closed form, and uses a second DNN to learn a residual correction. The two DNNs are trained with separate loss functions, avoiding the need to propagate surrogate gradients through the discrete feedback bits. Simulation results show that the proposed scheme consistently outperforms the end-to-end deep learning-based designs across all considered feedback budgets and signal-to-noise ratios (SNRs), with the largest gains when the feedback budget is small and the SNR is high.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T07:31:18Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12631v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12631v1"
+    },
+    {
+      "id": "2612.12559v1",
+      "title": "Quantifying Neurophysiological Interpretations of Decoding Models for EEG-Based Brain-Computer Interfaces",
+      "authors": [
+        "Param Rajpura",
+        "Yogesh Kumar Meena"
+      ],
+      "abstract": "Attribution maps are widely used to verify whether deep-learning EEG decoders rely on expected brain regions, but this verification remains visual. Visual comparison cannot distinguish whether a decoder uses the intended physiological mechanism, an adjacent signal, or structure in the data and architecture. This study makes the verification quantitative and falsifiable. We propose the Neurophysiological Interpretability Framework for EEG-Decoders (NIFE), which quantifies whether an EEG decoder relies on a neurophysiological prior, a brain region with a frequency band or time window stated in advance. NIFE checks that recordings carry class information in that brain region, scores the decoder's attribution there against the raw input, an untrained network and a signal-matched reference, and tests whether the decoder's accuracy depends on the brain region. We evaluate NIFE on deep learning architectures (EEGNet, ATCNet, and EEG-Conformer) across three BCI paradigms: SSVEP, P300, and motor imagery (MI). The SSVEP prior held on every test. A P300 prior whose brain region is known to be misspecified failed both the attribution and dependence tests for every decoder. An MI prior misspecified in sign was flagged before training. On SSVEP, the decoder whose attribution was most concentrated on the expected brain region depended on that region least specifically. Neurophysiological grounding cannot be established from accuracy or attribution alone. Validating or comparing decoders requires attribution and dependence tests together, against references from the data and the architecture. NIFE quantifies physiological grounding, which can inform the transparency expected of EEG-based medical devices.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T06:36:20Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12559v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12559v1"
+    },
+    {
+      "id": "2612.12284v1",
+      "title": "The Nature of Optimization in Deep Learning",
+      "authors": [
+        "Yiheng Zhang",
+        "Kaiyan Zhao",
+        "Yiming Wang",
+        "Leong Hou U"
+      ],
+      "abstract": "Late in training, gradients can remain large while the loss barely falls. Has the optimizer exhausted the available descent and settled into an oscillation around a local minimum? To answer this, we ask what motion remains after several updates. Movement can cancel in one direction and accumulate in another. A steep valley makes this concrete. Large steps across its walls can undo one another while small steps down its sloping floor keep adding up. When the walls limit step length, further progress depends on how that step is allocated. Gradient alignment maximizes immediate descent. Effective exploration protects descent across feature directions before the optimizer knows which will persist. We measure this protection against one shared reference. Maximizing the signed floor $(Z_{\\mathrm{YH}})$ gives YHO and recovers exact Muon for isotropic inputs at zero signal scale. This allocation predicts an early cost and a later gain when dominant motion cancels and weak descent accumulates. On a nonconvex 64-layer chain plateau, a frozen direction lowers the actual loss at the original step size in each of 500 subsequent probes. Stronger exploration takes a net displacement lead before a loss lead in long continuations. Fast YHO lowers tail training loss at seven matched checkpoints of a 1.34B model. In 4B training from initialization, it starts behind Muon and leads in every trailing 500-update window from step 2,216 onward.",
+      "published": "December 08, 2026",
+      "published_raw": "2026-12-08T01:16:20Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12284v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12284v1"
+    },
+    {
+      "id": "2612.12218v1",
+      "title": "Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits",
+      "authors": [
+        "Taisuke Katayose"
+      ],
+      "abstract": "Modern deep learning relies on multi-layer backpropagation, sequence-length activation buffers, global normalization (Softmax or partition functions), and often modality-specific network architectures. We propose a modality-agnostic, general-purpose local unsupervised learning architecture that operates on arbitrary bidirectional and cyclic neural graphs using strictly 1-hop local updates---without backpropagation, global Softmax or model-sampling phases, external labels, or sequence-length history storage. Part I (Sections 1--4) develops a distribution-agnostic general theory uniting four elements: (1) circuit-wide normalized probability density estimation, (2) a causal probabilistic model with finite transmission delay (1-step lag) that automatically preserves unit global normalization $Z(θ) \\equiv 1$ on arbitrary cyclic graphs, (3) 1-hop local decomposition via variational free energy, and (4) unified local gradient descent over both neural states and synaptic parameters with timescale separation. Part II (Sections 5--8) applies this framework to a minimal worked example using binary Bernoulli and continuous Gaussian distributions, deriving a sampling-free local quadratic upper bound and explicit per-step update equations (fast local relaxation, prediction-error Hebbian plasticity, and automatic variance-weighted $L_2$ weight decay), along with a term-by-term comparison with conventional machine learning, a constant-$O(1)$-memory online (stream-by-stream) learning algorithm, a self-contained minimal reference implementation with visual verification of online learning, prediction, and autonomous generation, and its direct suitability for physically parallel neuromorphic hardware.",
+      "published": "December 07, 2026",
+      "published_raw": "2026-12-07T23:45:22Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12218v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12218v1"
+    },
+    {
+      "id": "2612.12201v1",
+      "title": "GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data",
+      "authors": [
+        "Mohamed Maharoof",
+        "Alireza Daneshkhah",
+        "Amir Ghajar",
+        "Fei He",
+        "Omid Chatrabgoun"
+      ],
+      "abstract": "A DNA gyrase inhibitor antibiotic is a type of antibacterial drug that kills bacteria by blocking the DNA gyrase enzyme, which bacteria need to copy and repair their DNA. Discovering new drugs in this class is critically important because they offer a potent way to combat resistant bacterial infections, especially for Gram negative bacteria like E. coli, where many existing antibiotics are failing. In this study, we present a GNN GVAE pipeline applied as a case study for DNA gyrase inhibitor discovery using a curated subset of CHEMBL. A graph neural network is first trained to predict molecular bioactivity from node edge representations, providing a data driven Quantitative Structure Activity Relationship (QSAR) model tailored to this target class. To explore chemical space beyond the training set, we incorporate a Graph Variational Autoencoder (GVAE) that learns a continuous latent representation of molecular graphs and enables the generation of synthetically feasible, chemically valid structures. Although not intended as a novel architecture, the combined predictive generative framework illustrates how graph-based deep learning can support early stage antibiotic discovery under data limited conditions. The case study demonstrates that the model can prioritise known active scaffolds and propose new variants with favourable predicted properties, highlighting the potential and limitations of GNN GVAE pipelines for assisting target-focused molecular design.",
+      "published": "December 07, 2026",
+      "published_raw": "2026-12-07T23:18:25Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12201v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12201v1"
+    },
+    {
+      "id": "2612.12111v1",
+      "title": "Uncertainty or Learned Correlation? Training-Specific Feature Associations Shape Predicted Uncertainty",
+      "authors": [
+        "Ciaran Bench",
+        "Stefan Haufe",
+        "Spencer Thomas",
+        "Philip Aston"
+      ],
+      "abstract": "Uncertainty estimates from deep learning models are often interpreted as reflecting meaningful properties of the input, such as noise or ambiguity. However, some uncertainty quantification (UQ) techniques are susceptible to learning training-specific associations between input features and predicted uncertainty. This will affect the generalisability of the uncertainty estimates if these associations are not present in unseen test data. Yet common UQ evaluation strategies do not typically consider the generalisability of the learned correlations. We emphasise the significance of these effects with a controlled intervention-based evaluation that probes the sensitivity that learned uncertainty has to training context. We vary how the same synthetic feature is represented during training: as a cue that co-occurs with noisier labels, as a balanced in-distribution feature, or as an out-of-distribution augmentation at test time only. We find that the uncertainty response to this feature when applied to signals depends strongly on training context: it increases most consistently, and with the largest relative magnitude, when the feature co-occurs with noisier labels in training, increases less significantly when represented equally across data classes, and has variable impact on uncertainty magnitude over repeat training runs when introduced as an out of distribution feature. These results emphasise that learned uncertainty is not just an estimate of task difficulty; it is itself a learned parameter that can encode feature associations from the training distribution. Therefore, this work broadly motivates the need to account for feature associations in UQ (e.g. through causal analysis) to design more effective protocols for assessing the generalisability of uncertainty reliability.",
+      "published": "December 07, 2026",
+      "published_raw": "2026-12-07T21:28:37Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12111v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12111v1"
+    },
+    {
+      "id": "2612.12073v1",
+      "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+      "authors": [
+        "Hossein Shokouhinejad",
+        "Kwasi Boakye-Boateng",
+        "Franklin Oduro",
+        "Quazi Mahfuza Tasnim Mohona",
+        "Shabnam Saderi Oskouei",
+        "Samaneh Bidabadi",
+        "Mustafa Kamal Taqi",
+        "Ali A. Ghorbani"
+      ],
+      "abstract": "The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the extensive integration of communication networks and intelligent electronic devices has also expanded the cyberattack surface of critical power infrastructure. Despite significant advances in intrusion detection and cyber-physical security research, the availability of realistic and publicly reproducible datasets remains limited, hindering the development and evaluation of effective cybersecurity solutions. This paper presents a benchmark dataset generated from a laboratory-scale IEC 61850 digital substation testbed that incorporates industry-grade devices across process, bay, and station levels. The testbed includes multi-vendor intelligent electronic devices, process-level sampled value communications, GOOSE-based protection coordination, and MMS-based supervisory control interactions. The dataset captures normal operating conditions, power system fault events, and multiple cyberattack scenarios aligned with the MITRE ATT\\&CK framework for Industrial Control Systems, including False Data Injection, Replay, and Denial-of-Service attacks targeting the SV protocol. More than 10 million labeled SV samples were collected together with synchronized GOOSE and MMS traffic traces. To demonstrate the utility of the dataset, several machine learning and deep learning models, including Naive Bayes, Decision Tree, XGBoost, MLP, and LSTM networks, were evaluated on a six-class classification task. The proposed dataset provides a realistic benchmark for cybersecurity research in IEC 61850 environments and supports the development and evaluation of advanced data-driven protection mechanisms for digital substations.",
+      "published": "December 07, 2026",
+      "published_raw": "2026-12-07T20:55:17Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.12073v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.12073v1"
+    },
+    {
+      "id": "2612.11994v1",
+      "title": "Emergent Fourier Signatures Enable Structure-Adaptive Inversion of Cascaded Nondepolarizing Polarization Systems",
+      "authors": [
+        "Yuxuan Mao",
+        "Irene Estévez",
+        "Adrián Moya",
+        "Eva María Calzado",
+        "Ernesto Asensio",
+        "Andrés Márquez",
+        "Juan Campos",
+        "Angel Lizana"
+      ],
+      "abstract": "Accurate identification and physical characterization of hierarchical polarization structures are essential for recovering the architecture of multilayer polarization systems from polarimetric measurements. Conventional decompositions describe the net polarimetric response but generally cannot uniquely identify constituent layers from a single Mueller matrix. Here, we introduce a deep-learning-based, structure-adaptive inversion framework that exploits emergent Fourier signatures of angle-resolved Mueller matrices. The angular response is compactly encoded by Fourier-series coefficients that preserve configuration-related polarimetric information. A Fourier-series Vision Transformer first infers the most plausible sequence of linear diattenuating and linear retarding elements. This predicted structure then fixes the dimensionality and physical parameterization of a Mueller-cascade model, whose layer-resolved parameters are estimated by minimizing a Fourier-domain data-consistency loss alongside physics-based priors.On simulated nondepolarizing datasets, the trained framework achieved 95.18% ($\\leq 3$ elements) and 87.60% ($\\leq 5$ elements) configuration accuracy. Multilayer-system experiments provided quantitative validation, yielding 86.15% classification accuracy with absolute parameter deviations $<5\\%$. Qualitative experimental validation on dual-wavelength dye-doped liquid-crystal (DDLC) cells confirmed that the inferred structures and extracted parameters, including their voltage dependence, matched physical expectations. This work establishes a data-driven route from angle-resolved polarimetry to adaptive physical-model selection and interpretable, layer-resolved parameter recovery for complex optical systems.",
+      "published": "December 07, 2026",
+      "published_raw": "2026-12-07T19:46:08Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.11994v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.11994v1"
+    },
     {
       "id": "2612.11657v1",
       "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule",
@@ -97,227 +296,6 @@
       "published_raw": "2026-12-07T13:58:59Z",
       "pdf_link": "http://arxiv.org/pdf/2612.11138v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.11138v1"
-    },
-    {
-      "id": "2612.10988v1",
-      "title": "Repurposing Microcontroller Graphics Engines for Deep Learning Inference",
-      "authors": [
-        "Savitha Viswanadh Kandala",
-        "Rajashekar Reddy Chinthalapani",
-        "Supun Kuruppu",
-        "Aditya Anirudh Jonnalagadda",
-        "Ambuj Varshney"
-      ],
-      "abstract": "Modern wearable devices and home appliances increasingly incorporate display screens to visualize information. These displays are driven by a graphics engine on the device's microcontroller (MCU), which primarily render the visual outputs. However, this hardware sits idle whenever the screen is off or static, which accounts for most of the device's runtime. We argue that this hardware can be repurposed to serve as an accelerator for processing tasks such as deep learning (DL) inference. Although desktop and mobile GPUs are widely used for computations, repurposing MCU graphics engines (GEs) for such workloads is, to our knowledge, unexplored. To address this, we characterise five GEs on four commodity MCUs and demonstrate how their drawing operations can support core DL layers, including convolutions, activations, and pooling. Following this characterisation, we develop a compiler that maps DL model operations across the CPU and GEs to optimise for latency, energy, or CPU busy time within a specified accuracy limit. Across eight sensing models spanning audio, vision, and motion, the resulting executions run 1.16x to 1.47x faster, consume 1.17x to 1.30x less energy, and reduce CPU busy time by 1.28x to 1.80x on average, depending on the board, compared with SIMD-optimised CPU-only execution. Furthermore, a camera-and-display prototype confirms that offloading inference to the GE does not contend with the display operations. In a smart-glasses use case, the GE also complements an on-chip NPU by preparing camera frames, increasing the frame rate by 5.2x while leaving the CPU free 96% of the time. The compiler is open source at https://github.com/VIS-WA/gfxc",
-      "published": "December 07, 2026",
-      "published_raw": "2026-12-07T12:47:48Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.10988v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.10988v1"
-    },
-    {
-      "id": "2612.10972v1",
-      "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning",
-      "authors": [
-        "Yuliang Cai",
-        "Qiyang Zhou",
-        "Yuanjian Wu",
-        "Peng Wang",
-        "Liang Ding",
-        "Li Shen"
-      ],
-      "abstract": "FP8 reduces compute and memory costs in large-scale deep learning, but bootstrapping, nonstationary targets, and closed-loop feedback between policies and data distributions make deep reinforcement learning sensitive to low-precision perturbations. High-capacity multitask critics further increase training-state memory costs. We find that deterministic writeback in FP8-resident online actor--critic training can suppress updates smaller than the quantization step, degrading long-term performance. Independent stochastic rounding (SR) preserves these updates in expectation but ignores error interactions in forward and backward matrix operations and Adam state updates, allowing locally unbiased noise to accumulate into substantial optimization perturbations. We propose CoSR, an operator-aware joint SR framework. CoSR uses forward/backward channel correlations and the coupled effects of Adam's first and second moments on update directions to coordinate correlations among rounding errors while preserving elementwise rounding probabilities and unbiasedness. It requires no per-parameter compensation buffers, reducing persistent-state memory overhead; major weight matrices and Adam states reside in FP8. Across diverse reinforcement-learning benchmarks, including DeepMind Control Suite and Meta-World, CoSR achieves performance comparable to the high-precision baseline while reducing training-state memory and peak GPU memory by 73.69% and 62.84%, respectively. These savings enable wider critics, yielding substantial multitask performance gains under the same hardware budget.",
-      "published": "December 07, 2026",
-      "published_raw": "2026-12-07T12:39:12Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.10972v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.10972v1"
-    },
-    {
-      "id": "2612.10893v1",
-      "title": "Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators",
-      "authors": [
-        "Simbarashe A. Ngorima",
-        "Albert S. J. Helberg",
-        "Marelie H. Davel"
-      ],
-      "abstract": "Deep learning based wireless channel estimators achieve strong performance but remain too large for deployment on resource constrained vehicular on-board units. Existing compression approaches for wireless estimators address structural pruning or weight quantisation in isolation, and the post-training quantisation (PTQ) methods used in this literature offer no theoretical guarantee on the resulting distortion. We present a joint compression pipeline combining interpretability-guided structured pruning with an adapted near-optimal vector quantiser (TurboQuant), demonstrated on the DPA-RDCNN IEEE 802.11p estimator. We show that the per-filter reconstruction error induced by vector quantisation satisfies a bound within a factor of 2.7 of the information-theoretic lower bound at any bit-width, and which applies by construction to any deep estimator using weight normalisation. Experiments across six vehicular channel models and five training seeds show that the joint pipeline preserves bit error rate at 4-bit over all pruning levels evaluated. At 2-bit, TurboQuant remains link-functional at compression ratios up to $86.2\\times$, where both uniform PTQ baselines collapse to near-random output.",
-      "published": "December 07, 2026",
-      "published_raw": "2026-12-07T11:52:06Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.10893v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.10893v1"
-    },
-    {
-      "id": "2612.10714v1",
-      "title": "IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting",
-      "authors": [
-        "Xue Jiang",
-        "Linxiao Yang",
-        "Jin Wang",
-        "Qiming Chen",
-        "Bingqing Peng",
-        "Wenwei Wang",
-        "Weiqi Chen",
-        "Linyuan Geng",
-        "Liang Sun"
-      ],
-      "abstract": "Accurate precipitation nowcasting, particularly for extreme rainfall events, plays a vital role in supporting decision-making across multiple sectors of society. However, pointwise regression objectives commonly used in deep learning models are not well aligned with threshold-sensitive operational verification, particularly for high-intensity precipitation regions. Geostationary satellite observations offer complementary cloud information for precipitation forecasting, but differences in spatial resolution, temporal sampling, and channel semantics complicate their integration. We propose IMALCast, an intensity-aware multimodal alignment learning framework for deterministic precipitation nowcasting. For objective alignment, IMALCast integrates weighted intensity regression with global and high-intensity structural losses motivated by threshold-based verification. For observation alignment, IMALCast uses dual-tower encoding and cross-modal fusion to preserve and integrate modality-specific radar and satellite information. Experiments on the nationwide China Radar--Satellite Dataset and the public SEVIR benchmark demonstrate strong forecasting performance. In particular, IMALCast achieves up to a 65.7\\% relative improvement in the regional-scale critical success index for heavy rainfall over the strongest baseline in our comparison.",
-      "published": "December 07, 2026",
-      "published_raw": "2026-12-07T09:50:13Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.10714v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.10714v1"
-    },
-    {
-      "id": "2612.10707v1",
-      "title": "Activation Functions and Normalization in Deep Continual Learning",
-      "authors": [
-        "Marc Höftmann",
-        "Jan Robine",
-        "Stefan Harmeling"
-      ],
-      "abstract": "Deep learning models often struggle to remain adaptable in continual learning scenarios, where the data distribution changes over time. Beyond the well-known challenge of catastrophic forgetting, these models also face plasticity loss that is characterized as the gradual decline in their ability to learn from future data. We study plasticity loss through the lens of activation and normalization interactions. Through a large-scale empirical study, we evaluate 26 activation functions across three normalization strategies using ResNet-18 on the class-incremental CIFAR-100 benchmark. Our findings reveal that plasticity is not determined by any single design choice, but rather is influenced by the complex interaction between activation functions and normalization layers. We uncover a link between overfitting and plasticity loss, and show that simple yet effective training strategies, such as applying soft labels, learning rate warm-up and excluding affine normalization parameters from L2 regularization can significantly slow down the emergence of plasticity loss. Based on these findings, we offer additional recommendations for model design and training, we keep the networks inherently more performant and adaptable over a long time without any active component.",
-      "published": "December 07, 2026",
-      "published_raw": "2026-12-07T09:44:22Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.10707v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.10707v1"
-    },
-    {
-      "id": "2612.10480v1",
-      "title": "GAL: Global-Anchored Learning for Memory-Free Continual Domain Shift Learning",
-      "authors": [
-        "Shenghao Lyu",
-        "Xiaofeng Lin",
-        "Hisashi Kashima"
-      ],
-      "abstract": "Deep learning models deployed in dynamic environments often face a challenge of acquiring knowledge from data in continually shifting unlabeled target domains, which is known as Unsupervised Continual Domain Shift Learning. Existing methods typically require a replay buffer that stores past domain data to assist learning of the current target domain. However, this makes their models risky and unsuitable for privacy-sensitive and scalable environments.In this paper, we consider a more practical setting where data from target domains cannot be retained or shared. To address this challenge, we propose a simple yet effective framework named Global-Anchored Learning (GAL). GAL consists of a core module named Anchored Pre-Learning (APL), and a downstream module named Clean Sample Mining (CSM). APL introduces a pre-learning mechanism that captures target-specific knowledge while staying consistent with existing global knowledge. The acquired knowledge is then aggregated to benefit global optimum. CSM further boosts local adaptation through confident sample selection guided by the knowledge from pre-learning.Experimental results on multiple benchmark datasets demonstrate that GAL achieves state-of-the-art (SOTA) or highly competitive performance compared to replay-based methods.",
-      "published": "December 07, 2026",
-      "published_raw": "2026-12-07T07:15:14Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.10480v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.10480v1"
-    },
-    {
-      "id": "2612.09629v1",
-      "title": "A Simulation-Driven Attention U-Net Framework for Spatiotemporal Breast Tumor Growth Prediction Using CBIS-DDSM Dataset",
-      "authors": [
-        "Sobia Dastgeer",
-        "Askold Vilkha",
-        "Povilas Treigys",
-        "Elías Carú Acevedo",
-        "Judit Muñoz-Matute",
-        "Maciej Paszyński"
-      ],
-      "abstract": "Breast cancer (BC) remains one of the leading causes of cancer-related mortality among women. Breast tumors that grow quickly are more likely to metastasize to other organs of the body, highlighting the urgent need for precise tumor growth prediction to enable earlier diagnosis and timely intervention. Predicting tumor growth dynamics can improve the chances of detecting this spread before it progresses. This study investigates breast tumor growth through computational modeling based on the Fisher--KPP reaction diffusion (R-D) equation, parameterized by the tumor cell proliferation rate ($ρ$) and the diffusion coefficient ($D$). We propose a simulation-driven deep learning framework in which the Fisher-KPP reaction diffusion equation is used to generate the breast tumor concentration maps and then these maps are used to train and evaluate a modified Attention U-Net for predicting spatiotemporal breast tumor growth based on specified model parameters and temporal information. We also employed layer class activation mapping (LayerCAM) to visualize the decision making process of the proposed deep learning model, identifying the specific image regions that contributed most to its predictions. A comparative analysis between these LayerCAM derived regions and the ground truth confirmed that the model attends to relevant areas, providing interpretable evidence to support clinical decision making process. The findings indicate that precise modeling of tumor dynamics enhances the prediction of tumor progression and therapeutic response, advancing personalized treatment approaches and improving clinical outcomes.",
-      "published": "December 06, 2026",
-      "published_raw": "2026-12-06T11:18:44Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.09629v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.09629v1"
-    },
-    {
-      "id": "2612.09470v1",
-      "title": "A Physics-guided Deep Learning Approach to Reconstructing Photospheric Vector Magnetograms of Solar Active Regions for SOHO/MDI with Uncertainty Estimation",
-      "authors": [
-        "Chunhui Xu",
-        "Yan Xu",
-        "Jason T. L. Wang",
-        "Haimin Wang",
-        "Manolis K. Georgoulis",
-        "Ying Wang",
-        "Haodi Jiang",
-        "Jialiang Li"
-      ],
-      "abstract": "Photospheric vector magnetograms provide essential information for understanding solar magnetic structures and solar eruptive events. However, continuous observations of transverse magnetic fields are limited by instrumental limitations, particularly in early observatories. In this work, we propose DeepMag, a new deep learning model for reconstructing transverse magnetic field components Bx, By of solar active regions (ARs) close to the disk center using line-of-sight (LOS) magnetograms and H-alpha observations with uncertainty estimation in the Helioprojective Cartesian (HPC) coordinate system, where Bz represents the LOS magnetogram. First, we train DeepMag using the Helioseismic and Magnetic Imager (HMI) Bz magnetograms and the Kanzelhoehe Solar Observatory (KSO) H-alpha observations, and test it on the Michelson Doppler Imager (MDI) LOS magnetograms. Then, we investigate the generalization capability of DeepMag by testing it on additional data from the Mees Solar Observatory, the Big Bear Solar Observatory, and the Global Oscillation Network Group. Finally, we pursue physics-based analysis of DeepMag-generated data by calculating physical parameters and performing nonlinear force-free field extrapolation on the generated data, comparing the results with those obtained from the corresponding observed/true data. To encourage our model to learn physically meaningful knowledge from Bz magnetograms and H-alpha observations, we design a neural network architecture dedicated to vector magnetic field reconstruction and adopt a physics-guided loss function for model optimization. Extensive experiments demonstrate the effectiveness and generalizability of the DeepMag model, suggesting that it is a feasible tool for reconstructing vector magnetic fields of solar ARs.",
-      "published": "December 06, 2026",
-      "published_raw": "2026-12-06T07:17:36Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.09470v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.09470v1"
-    },
-    {
-      "id": "2612.08463v1",
-      "title": "A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test",
-      "authors": [
-        "William Yik",
-        "Dale Durran",
-        "Akshay Subramaniam",
-        "Clément Bouvier"
-      ],
-      "abstract": "Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching or exceeding the skill of the best traditional, physics-based models, and there is growing interest in using them for climate prediction. Unlike weather prediction, however, climate prediction requires a model to generalize beyond its training data, which requires it to have internalized fundamental atmospheric dynamics rather than simply the historical weather of Earth. Here, we show that DLESyM, a deep learning Earth system model trained solely on historical ERA5 reanalysis, has learned dynamics which transfer to an idealized aquaplanet it has never seen. We use the moist aquaplanet baroclinic wave test of Bouvier et al. (2024), with its analytically derived initial state, as a far out-of-distribution testbed. DLESyM maintains the zonally uniform aquaplanet state and propagates a small perturbation into a baroclinic wave which closely matches that of an ensemble of OpenIFS simulations. In contrast, other MLWP models revert to ERA5-like conditions with continental imprinting or become numerically unstable. DLESyM achieves this while remaining competitive with IFS HRES in medium-range forecasts and producing a plausible response to a uniform 4 K increase in sea surface temperature. We attribute its generalization to its minimal location information, with physical constraints removing a drift in global mass. Adding a positional embedding to DLESyM improves its weather skill but imprints the continents of Earth onto the aquaplanet. Our results highlight the role that idealized tests can play in probing the learned physics of MLWP models alongside real world evaluations.",
-      "published": "December 05, 2026",
-      "published_raw": "2026-12-05T00:57:52Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.08463v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.08463v1"
-    },
-    {
-      "id": "2612.08413v1",
-      "title": "HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction",
-      "authors": [
-        "Kawther Makhlouf",
-        "Souad Madouri",
-        "Djamila Hamdadou",
-        "Karim Bouamrane"
-      ],
-      "abstract": "Iatrogenic drug represents a major public health problem and can be caused by dosing errors, self-medication, or interactions between drugs (DDI), between drugs and proteins (DTI), between drugs and diseases (DSA), etc. Although pharmacovigilance has an important role in preventing them, its traditional approaches remain limited. To remedy this, methods based on artificial intelligence particularly deep learning applied to graphs have been proposed. Nevertheless, these methods often focus on a single type of relationship and fail to capture dependencies between drugs. To overcome these limitations, we propose, in the current paper, HeteroDDI, a model based on a heterogeneous graph that incorporates three types of nodes (drugs, protein targets, and diseases) connected by six types of relationships, and a bidirectional co-attention mechanism that considers the protein targets and disease context of each partner drug. HeteroDDI relies on a multimodal encoder that combines Morgan fingerprints for drugs, ESM-2 embeddings for proteins, and BioBERT embeddings for diseases, propagated via HeteroConv-SAGE. Our experiments show competitive performance, with a macro F1-score of 0.932, a macro recall of 0.929, and a macro precision of 0.934 for classifying the severity of DDI.",
-      "published": "December 04, 2026",
-      "published_raw": "2026-12-04T23:21:04Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.08413v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.08413v1"
-    },
-    {
-      "id": "2612.08378v1",
-      "title": "Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade-offs",
-      "authors": [
-        "Nouman Javed",
-        "Adam J. López-Denman",
-        "Prasad N. Paradkar",
-        "Asim Bhatti"
-      ],
-      "abstract": "Accurate mosquito detection supports automated behavioral analysis, but detector rankings depend on the measurement used and available computing resources. We compared 23 approaches for detecting Aedes aegypti in controlled laboratory recordings: four YOLO models, six TorchVision detectors, and 13 classical computer vision methods. Separate recordings provided 7,000 training, 1,500 validation, and 1,500 test images, with 50,000 annotated mosquito instances. Evaluation covered ranked detection without count information, detection at a validation-selected operating point, and localization with a known count of five mosquitoes per image. Bounding-box accuracy, centroid localization, and CPU and GPU throughput were compared. YOLOv8n achieved the highest mAP50-95 (0.8995), with AP50 of 0.9899 and GPU throughput of 65.1454 frames per second. Mask R-CNN was the strongest TorchVision detector (mAP50-95 = 0.8778). Median-background differencing, Laplacian-of-Gaussian detection, and adaptive Gaussian thresholding achieved AP50 values of 0.9884, 0.9866, and 0.9863, respectively, but performed less well at stricter IoU thresholds. Median-background differencing achieved the highest classical operating-point F1-score (0.9868), increasing to 0.9903 in the known-count analysis, and processed 73.0763 frames per second on CPU. Several classical methods achieved mean centroid errors below one pixel for matched detections. Precise bounding-box geometry accounts for an important part of the advantage of leading deep-learning models, while classical methods remain useful in controlled imaging when centroid position or CPU throughput is the main requirement. Reporting complementary metrics and separating unknown-count from known-count evaluation provides a clearer basis for selecting mosquito detection methods.",
-      "published": "December 04, 2026",
-      "published_raw": "2026-12-04T22:33:18Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.08378v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.08378v1"
-    },
-    {
-      "id": "2612.08281v1",
-      "title": "GuideDock: Geometry-Guided Diffusion for Rigid Protein-Protein Docking",
-      "authors": [
-        "Patrick Soga",
-        "Zhenyu Lei",
-        "Yinhan He",
-        "Camille Bilodeau",
-        "Jundong Li"
-      ],
-      "abstract": "Modeling 3D protein-protein interactions is central to structural biology and the design of drugs and therapeutics. Recent deep learning methods for rigid binder pose prediction can be more efficient than classical docking software and expensive co-folding models. However, these methods typically operate directly in SE(3) pose space with limited explicit priors over interface geometry. As a result, they must jointly learn which binder-receptor regions are compatible and which rigid transformations realize that compatibility, often leading to unreliable sampling and suboptimal accuracy. In this work, we introduce GuideDock, a framework that guides diffusion-based pose generation with distance maps recovered by latent flow matching. GuideDock treats recovered distance maps as soft geometric constraints that steer the diffusion process toward physically plausible rigid poses. Across DIPS-Het and Docking Benchmark 5.5, GuideDock outperforms competing deep learning-based rigid docking baselines, improving mean DockQ by 30% and reducing mean complex RMSD by 15% on average across the two datasets, relative to the current best MSA-free neural rigid-docking baselines while running up to 300 times faster than AlphaFold-Multimer.",
-      "published": "December 04, 2026",
-      "published_raw": "2026-12-04T20:20:22Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.08281v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.08281v1"
-    },
-    {
-      "id": "2612.07826v1",
-      "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
-      "authors": [
-        "Matteo Vezzoli",
-        "Matteo Farnè"
-      ],
-      "abstract": "This study presents a comprehensive comparison of econometric, machine learning and deep learning models for multivariate time series forecasting. A unified evaluation framework is developed, combining five controlled simulation scenarios, including stationary dynamics, seasonal components, outlier contamination, higher-order dependence and heteroskedastic volatility, with an empirical application to seven monthly Italian macroeconomic indicators. The benchmark Vector Autoregression (VAR) is compared with ensemble tree methods (Bagging, Random Forest, XGBoost, LightGBM, CatBoost), Support Vector Regression with linear, polynomial and radial kernels, and Long Short-Term Memory (LSTM) networks. Forecast accuracy is assessed using the Mean Squared Error (MSE) and the Symmetric Mean Absolute Percentage Error (SMAPE). The results reveal a consistent hierarchy across environments. VAR performs strongly in linear and stationary settings, while boosting methods and Support Vector Regression show competitive performance in series dominated by sharp fluctuations or irregular behaviour. LSTM networks achieve the highest accuracy in scenarios characterised by nonlinear patterns, persistent cycles and time-varying volatility. In the empirical application, the LSTM provides the most accurate forecasts for the Business Production Balance, Composite Leading Indicator and Order Books series, successfully capturing both the COVID-19 contraction and the subsequent rebound. Overall, the study offers a structured framework for contrasting classical and modern forecasting tools and highlights the contexts in which deep recurrent architectures offer substantial advantages over econometric and machine learning benchmarks.",
-      "published": "December 04, 2026",
-      "published_raw": "2026-12-04T17:11:49Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.07826v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.07826v1"
-    },
-    {
-      "id": "2612.07658v1",
-      "title": "Fast and accessible day-ahead electricity price forecasting with next-generation reservoir computing",
-      "authors": [
-        "Roman Lind",
-        "Karoline Brucke",
-        "Davide Prosperino",
-        "Sagar Pandit",
-        "Christoph Räth"
-      ],
-      "abstract": "Accurately predicting day-ahead electricity prices is essential for short-term market operations, yet state-of-the-art deep learning models impose high computational, data, and expertise barriers that hinder widespread adoption. This paper presents the first application of next-generation reservoir computing (NG-RC) to day-ahead electricity price forecasting, establishing an accessible, fast, and industry-ready framework built exclusively on publicly available data. By combining deterministic time-delay feature embeddings with key exogenous drivers, including fuel and carbon prices, calendar encodings, load indicators, and renewable generation forecasts, NG-RC captures nonlinear market dynamics via closed-form ridge regression, eliminating gradient-based backpropagation, random weight initialization, and extensive hyperparameter tuning. Evaluated on hourly data from the German-Luxembourg (DE-LU) day-ahead market (2023-2025), our approach achieves a mean absolute error (MAE) of 16.75 EUR/MWh, matching the accuracy of sophisticated deep neural architectures with a fraction of the mathematical and software complexity. Furthermore, even a simplified linear parametrization of NG-RC achieves an MAE of 17.32 EUR/MWh, reducing forecasting error by 3.5% while accelerating training by a factor of 120 (to 0.72 s on single-node, general-purpose CPU hardware) compared to the state-of-the-art LEAR benchmark. This efficiency enables rapid retraining and deployment in real-time and edge energy management systems.",
-      "published": "December 04, 2026",
-      "published_raw": "2026-12-04T15:32:56Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.07658v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.07658v1"
     }
   ]
 }
