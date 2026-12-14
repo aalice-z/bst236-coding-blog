@@ -1,7 +1,113 @@
 {
-  "last_updated": "2026-12-13T10:30:07.820284",
+  "last_updated": "2026-12-14T11:14:20.775541",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.18874v1",
+      "title": "Fully autonomous tuning of a modular spin qubit tile",
+      "authors": [
+        "Cornelius Carlsson",
+        "Federico Poggiali",
+        "Asser Elsayed",
+        "Barnaby van Straaten",
+        "Damien Crielaard",
+        "Lucas E. A. Stehouwer",
+        "Menno Veldhorst",
+        "Giordano Scappucci",
+        "Natalia Ares"
+      ],
+      "abstract": "Scaling spin-based quantum processors requires statistical insight into qubit performance. Quantifying this performance, which depends intricately on the host material and fabrication processes, necessitates the measurement of large ensembles of quantum devices. Repeated manual measurements, however, are time-consuming and not amenable to fast feedback cycles. Here, we alleviate this bottleneck by introducing a fully autonomous tuning pipeline for existing crossbar chips designed to benchmark semiconductor spin qubits. Using classical computer vision methods, deep learning, and Bayesian optimisation, our pipeline autonomously tunes up a singlet-triplet qubit and a pair of Loss-DiVincenzo qubits. In demonstrating this, we establish the machine learning tools toward high-throughput spin qubit characterisation, providing a route to the accelerated development of quantum computing platforms.",
+      "published": "December 11, 2026",
+      "published_raw": "2026-12-11T17:26:24Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.18874v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.18874v1"
+    },
+    {
+      "id": "2612.18757v1",
+      "title": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+      "authors": [
+        "Ada Nuévalos-Gadea",
+        "Yolanda Vives-Gilabert",
+        "José V. Bagán",
+        "José D. Martín-Guerrero"
+      ],
+      "abstract": "Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost exclusively on additive Gaussian noise; we investigate whether quantum noise, traditionally viewed as an obstacle in current quantum computers, can serve as a physically motivated degradation mechanism for generative synthesis. We introduce a quantum-inspired diffusion model whose forward process simulates a pixelwise single-qubit depolarizing channel, and compare it with a Gaussian baseline on oral cancer images. Because this corruption is discrete, stochastic and pixel-dependent, it lacks a separable additive residual, so standard Gaussian samplers do not apply; we therefore adapt two restoration algorithms from the Cold Diffusion framework for the reverse process. To address data scarcity, both models use the same U-Net backbone, pre-trained on 6,266 general intraoral images and fine-tuned on 517 photographs of oral squamous cell carcinoma from 337 patients. Performance is assessed with Fréchet Inception Distance (FID), Kernel Inception Distance (KID) and CLIP Maximum Mean Discrepancy (CMMD) under bootstrap resampling, complemented by qualitative inspection. The classical model obtains better scores on all three metrics (test FID 199.2 vs. 232.0). Nevertheless, the quantum-inspired model resolves the reverse trajectory and generates structurally coherent and chromatically consistent samples in a real, heterogeneous clinical domain, while requiring fewer reverse-process evaluations (1.85 s vs. 3.8 s per image). Since quantum computers are inherently noisy, this forward process is a natural fit for quantum hardware. These results support depolarizing-channel corruption as a viable degradation mechanism for diffusion-style generation in data-scarce medical imaging.",
+      "published": "December 11, 2026",
+      "published_raw": "2026-12-11T16:14:49Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.18757v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.18757v1"
+    },
+    {
+      "id": "2612.18701v1",
+      "title": "OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution",
+      "authors": [
+        "Qingyang Lucas Fang"
+      ],
+      "abstract": "Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, instruction scheduling, and machine-code generation to NVIDIA's closed-source \\texttt{ptxas} assembler. \\textbf{OpenAssembler} is an open-source native compiler (currently support SM80 (NVIDIA A100)) and runtime that eliminates \\texttt{ptxas}, Triton, TorchInductor, and cuBLAS fallbacks from GPU code execution: every instruction executed on the GPU is generated, scheduled, and encoded as 128-bit SM80 SASS by OpenAssembler, spliced into a donor ELF cubin container, and verified by an ownership audit. In brief, OpenAssembler is designed to compile and run your customized ML repository with at least $20\\%$ speed-up comparing to Triton and Inductor. To construct a sound SM80 backend without vendor ISA documentation, we perform systematic black-box recovery across 13,800 observed instruction records (627 templates) and 136 bit-flip fuzzing seeds (17,408 binary mutations). Controlled A100 microbenchmarks measure scalar fixed-pipe latencies (4, 5, and 13 cycles across 42 instruction pairs), clocked \\texttt{HMMA} throughput, six hardware-only concurrency and numeric hazards invisible to functional emulators, and a bit-exact 1,024/1,024-lane tensor-core nominal-exponent accumulation model. On top of this substrate, OpenAssembler applies Z3-proved 32-bit constant integer division, pressure-aware aligned register allocation and spilling, shape-general FP32 model kernels, a stage-pair FP16/BF16 tensor GEMM pipeline with 42 audited (34 nonbaseline, 8 retained) exact shape policies yielding $1.033\\text{--}2.460\\times$ speedups over its own reference, and per-phase/whole-step CUDA-graph replay (cutting \\texttt{causal decoder small} forward host enqueue from $429\\,μ\\text{s}$ to $52\\,μ\\text{s}$). ... see full abstract in paper",
+      "published": "December 11, 2026",
+      "published_raw": "2026-12-11T15:37:48Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.18701v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.18701v1"
+    },
+    {
+      "id": "2612.18035v1",
+      "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
+      "authors": [
+        "Boshi Gao",
+        "Yianan Li",
+        "Yian Zha",
+        "Chenyu Jiang",
+        "Chunyu Wei",
+        "Xin Wang",
+        "Yueguo Chen"
+      ],
+      "abstract": "Deep learning for time series forecasting (TSF) often suffers from performance degradation due to non-stationary distribution shifts. Existing Test-Time Adaptation (TTA) methods, typically limited to local time-domain affine transformations, face two fundamental challenges: (1) Spectral Entanglement, where structural shifts in trend and seasonality are intertwined with noise in the time domain, hindering effective calibration; and (2) Spatial Maladaptation, where channel-independent strategies overlook dynamic correlations among multivariate series. To address these limitations, we propose FreTA (Frequency-domain Test-Time Adapter), a novel parameter-efficient framework that adapts to distribution shifts via global spectral shaping. FreTA utilizes a Legendre Trend Adapter and a Spectrum Shaper to separately model low-order structural corrections and frequency-specific patterns. Furthermore, it incorporates a low-rank Spectral Cross-Variate Mixer to capture inter-channel dependencies while maintaining minimal overhead. Operating as a plug-and-play module, FreTA adapts frozen pre-trained models with negligible computational cost. Extensive experiments across 144 configurations show that FreTA reduces MSE by 9.70% on average over frozen backbones and consistently outperforms existing TSF-TTA baselines.",
+      "published": "December 11, 2026",
+      "published_raw": "2026-12-11T06:24:31Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.18035v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.18035v1"
+    },
+    {
+      "id": "2612.17861v1",
+      "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+      "authors": [
+        "Siddhesh Kulkarni",
+        "Carter Allen",
+        "Miles Xi",
+        "Leon Shi",
+        "Yushi Liu"
+      ],
+      "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
+      "published": "December 11, 2026",
+      "published_raw": "2026-12-11T02:07:01Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.17861v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.17861v1"
+    },
+    {
+      "id": "2612.17825v1",
+      "title": "FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution",
+      "authors": [
+        "Liu Zai",
+        "Iraklis Klampanos"
+      ],
+      "abstract": "Deep learning weather models are usually trained to forecast at one fixed lead time, while the real atmosphere changes continuously. The learned weather trend also remains in their weights, with no mechanisms to encode it in latent space, making it hard to reuse both at other lead times and for other weather-related tasks. We present FourKoopNet, a model that can forecast any moment within the next $48\\,\\text{hours}$. We extend an existing model, FourCastNet, with a layer based on Koopman theory, according to which a nonlinear system evolves linearly in a space of suitable features of its state. For each area, the encoder stores the local weather trend in a latent vector, the Koopman evolution layer moves this latent forward in time, and the decoder turns it into forecasts. We train the model on weather data $6\\,\\text{hours}$ apart, and test it at the hours in between. We then retrain only the decoder to forecast up to $44$ days ahead, and separately add knowledge of climate classes to the latent. At the hours in between, FourKoopNet loses less skill than linear interpolation for quickly changing variables, such as geopotential and wind. For unrolling into subseasonal-to-seasonal leads, it has a small advantage over FourCastNet from day $2$--$5$ to day $15$. For the other task, knowledge of climate classes can be transferred to the latent, with a change in anomaly correlation coefficient (ACC) of at most $0.001$. In exchange, at short leads its ACC is $0.3\\%$ to $2.1\\%$ lower than that of FourCastNet. These results suggest that a latent that holds the weather trend can be reused both at other lead times and for other tasks.",
+      "published": "December 11, 2026",
+      "published_raw": "2026-12-11T01:06:06Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.17825v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.17825v1"
+    },
+    {
+      "id": "2612.17675v1",
+      "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
+      "authors": [
+        "Marvellous O. Ajala"
+      ],
+      "abstract": "Machine-learning virtual screening is routinely judged by accuracy and ROC-AUC on randomly split data, producing two recurring narratives: that deep learning outperforms simple baselines, and that severe class imbalance makes screening models useless. We investigate both narratives rigorously for antimalarial activity prediction on the ChEMBL dataset under a strict structural split. We compare seven classical classifiers over two molecular representations with a pretrained chemical transformer (ChemBERTa-2) and three graph neural networks (GCN, GAT, MPNN), using multi-seed repeats, bootstrap confidence intervals, class-weighted training, enrichment metrics (EF, BEDROC, recall@k), simulated screening campaigns, imbalance sweeps, learning curves, and a random-vs-structural split comparison. Three findings emerge. First, by ROC-AUC neither simple nor deep-learning models dominate: descriptor-based Random Forest, MLP, and XGBoost (AUC $\\approx 0.68$) and the pretrained transformer ChemBERTa (0.683) form a statistically indistinguishable top cluster. This AUC-level tie, however, does not extend to the screening metrics (EF@1\\%, BEDROC and top-1k purity). Second, class weighting raises recall $1.2$--$60\\times$ among models with non-zero unweighted recall with $|Δ\\mathrm{ROC\\text{-} AUC}|$ $\\le 0.02$ loss in every model family, showing that the apparent ``catastrophic recall'' reflects default-threshold, unweighted evaluation rather than model failure. Third, ranking translates into usable screening value: top-1\\% enrichment reaches $5.5\\times$, and a simulated screen recovers 5\\% of all actives by testing $\\sim$1,000 compounds at $\\sim$96\\% top-1k purity. Accuracy is uninformative (all models sit at the 0.827 majority floor) and random-split over-optimism is modest up to +0.054 AUC (and slightly negative, $\\text{-}0.014$ for XGB-desc). The failure mode is the evaluation, not the models.",
+      "published": "December 10, 2026",
+      "published_raw": "2026-12-10T21:08:55Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.17675v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.17675v1"
+    },
     {
       "id": "2612.17247v1",
       "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
@@ -63,6 +169,23 @@
       "published_raw": "2026-12-10T15:22:51Z",
       "pdf_link": "http://arxiv.org/pdf/2612.16920v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.16920v1"
+    },
+    {
+      "id": "2612.17515v1",
+      "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+      "authors": [
+        "Austin C. Houston",
+        "Darel Pates",
+        "Elizabeth Heon",
+        "Utkarsh Pratiush",
+        "Kai Xiao",
+        "Gerd Duscher"
+      ],
+      "abstract": "Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattices and improves model predictions on nonperiodic lattices and defect structures such as boundaries and edges. This new approach in atomic segmentation enables more robust analysis of unidentified atomic structures where interesting scientific phenomena may be present, and which are difficult to analyze reliably by other methods.",
+      "published": "December 10, 2026",
+      "published_raw": "2026-12-10T13:50:48Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.17515v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.17515v1"
     },
     {
       "id": "2612.16752v1",
@@ -187,124 +310,6 @@
       "published_raw": "2026-12-09T12:11:21Z",
       "pdf_link": "http://arxiv.org/pdf/2612.14865v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.14865v1"
-    },
-    {
-      "id": "2612.14667v1",
-      "title": "Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices",
-      "authors": [
-        "Xuan-Phuc Phan-Nguyen",
-        "Khoi Tran-Minh",
-        "Nga Ly-Tu"
-      ],
-      "abstract": "In this paper, we present a deep learning pipeline for multimodal emotion recognition that utilizes Swin Transformers and Dynamic Weighted Gating (SWIN-DWG), where the encoder's mechanism is designed sequentially to alternate between cross-attention and self-attention, thereby enhancing the ability to learn multimodal features from the EEG-AudioVideo (EAV) dataset and achieving a mean accuracy of 79.24%, which represents an 8.38% improvement over a recent pipeline. Next, we propose a non-independent and identically distributed (non-IID) multimodal data partitioning criteria, specifically for the EAV dataset. In addition, with our FedSAP framework of three methods, including FedAvg, FedBN, and FedPer, we illustrate metric improvements compared to the traditional federated learning framework in terms of multimodal learning through two simulation scenarios. Finally, another two deployment cases were conducted on four different NVIDIA edge devices to test the learning capabilities with both personalization and missing modality.",
-      "published": "December 09, 2026",
-      "published_raw": "2026-12-09T09:49:56Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.14667v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.14667v1"
-    },
-    {
-      "id": "2612.14511v1",
-      "title": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
-      "authors": [
-        "Vasileios Klearchos Chatzitolios",
-        "Eleni Panagiotopoulou",
-        "Alberto Moreno",
-        "Eva Ntanasi",
-        "Eirini Mamalaki",
-        "Christopher Papandreou",
-        "Nikolaos Scarmeas",
-        "Elias S. Manolakos"
-      ],
-      "abstract": "Mild cognitive impairment (MCI) is a prodromal stage of dementia for which scalable, low-burden assessment tools remain limited. Wrist actigraphy captures circadian rest-activity patterns associated with cognitive status, yet machine learning approaches based on hand-crafted actigraphy features have achieved only modest MCI discrimination (AUC $\\approx$ 0.70). We investigated whether an actigraphy foundation model could perform comparably without feature engineering and whether its learned representations could be interpreted in terms of circadian patterns relevant to MCI. We fine-tuned the Pretrained Actigraphy Transformer (PAT), pretrained on 29,307 NHANES participants, for binary classification of cognitively normal (NC) versus MCI subjects using six-day wrist-actigraphy recordings from 150 clinically characterized participants in the ALBION cohort. Two fine-tuning strategies were evaluated: a frozen encoder and ULMFiT-style partial adaptation. The model achieved an AUC of approximately 0.70 and a Matthews Correlation Coefficient of approximately 0.49, comparable to feature-engineered baselines evaluated on the same cohort. We used an interpretability framework including Integrated Gradients with a fold-specific healthy-control baseline, learned attention pooling, and occlusion analysis to reveal a polarity-switching circadian sensitivity profile in which both elevated nocturnal activity and daytime hypoactivity contributed toward MCI classification. Partial encoder adaptation refined these representations without substantially altering their temporal organization. As a single-cohort proof of concept, these findings demonstrate that pretrained actigraphy representations transfer to MCI classification and provide interpretable insight into the temporal features underlying deep learning model predictions.",
-      "published": "December 09, 2026",
-      "published_raw": "2026-12-09T07:50:14Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.14511v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.14511v1"
-    },
-    {
-      "id": "2612.14438v1",
-      "title": "Recognizing Male Chimpanzees from Wild Pant-hoot Calls using Artificial Intelligence",
-      "authors": [
-        "Yusuf Brima",
-        "Lara M. Southern",
-        "Ulf Krumnack",
-        "Gunther Heidemann",
-        "Simone Pika"
-      ],
-      "abstract": "Individual recognition is a vital component of social cognition in group-living species, particularly in chimpanzees (Pan troglodytes), which live in dynamic fission--fusion societies. Recent advances in machine learning, and deep learning in particular, have shown that individual identity can be learned from vocalizations across a range of species, including from long-distance chimpanzee pant-hoots. We asked how reliably classifiers could identify known males from travel pant-hoots and which acoustic differences between callers recurred across dates. We analyzed 501 pant-hoot clips from 11 field-identified adult males recorded on 85 dates in Loango National Park, Gabon. On held-out dates, a support vector machine using pretrained Perch 2.0 features achieved 61.7% macro-F1, compared with 40.4% for mel-frequency cepstral coefficients. Perch achieved 60.7% macro-F1 when entire months and a seven-day buffer on either side were excluded from training. We adjusted 29 acoustic measurements for recording date, clip duration, sound level, and the spectrum of quiet frames. Caller differences in spectral shape, median pitch, and peak timing persisted in within-date permutation tests corrected for multiple comparisons. For males recorded on the same day, we used other dates to predict which member of each pair would have the higher value. With dates weighted equally, agreement reached 74.7% for spectral entropy and 69.4% for the proportion of energy between 250 and 500 Hz. Agreement for peak spacing varied with the detection settings. The distribution of energy across frequencies distinguished callers across dates, although recording distance and background sound may have contributed. Playback experiments that vary low-frequency energy while preserving call timing could test whether chimpanzees use this cue to recognize familiar males.",
-      "published": "December 09, 2026",
-      "published_raw": "2026-12-09T06:37:45Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.14438v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.14438v1"
-    },
-    {
-      "id": "2612.14383v1",
-      "title": "Forecast-Guided Interaction Forces for Crowd Simulation",
-      "authors": [
-        "Tengfeng Lin",
-        "Donghyun Kwon",
-        "Chuanbo Hua",
-        "Yegi Yoo",
-        "Majid Sarvi",
-        "Inhi Kim"
-      ],
-      "abstract": "Accurate crowd simulation is crucial for public safety management and emergency evacuation planning. Physics-based models such as the Social Force Model characterize pedestrian interactions through interpretable, hand-crafted rules. Recent physics-guided deep learning frameworks learn interaction dynamics from data and support long-term autoregressive simulation. Despite advances in social, environmental, and macroscopic dynamics modeling, these recent physics-guided frameworks map current and historical crowd states directly to the interaction force, leaving anticipated neighbor motion implicit in their learned representations. Pedestrian decision-making, however, is inherently anticipatory: individuals modulate their motion based on anticipated encounters beyond the instantaneous proximity available at the current step. We propose ForCrowd, a crowd simulation framework that uses trajectory forecasts as internal interaction signals to produce forecast-guided interaction forces. ForCrowd forecasts neighboring trajectories, estimates first-contact time-to-collision (TTC), maps this first-contact TTC to risk energy using an empirically grounded law of pedestrian interactions, and differentiates this energy to obtain an anticipatory force for autoregressive rollout. Extensive experiments on real-world crowd datasets show that ForCrowd achieves state-of-the-art long-term simulation performance. It attains the lowest mean absolute error on UCY, GC, and HOTEL and ties with STDDN on ETH at the reported precision, while matching real-crowd collision levels most closely. Beyond the comparison with prior methods, our ablations attribute these gains to the forecast-to-force mechanism, demonstrating the benefit of explicitly modeling anticipation through trajectory forecasts as internal interaction signals.",
-      "published": "December 09, 2026",
-      "published_raw": "2026-12-09T05:42:57Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.14383v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.14383v1"
-    },
-    {
-      "id": "2612.13660v2",
-      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-      "authors": [
-        "Takuo Hamaguchi"
-      ],
-      "abstract": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.",
-      "published": "December 08, 2026",
-      "published_raw": "2026-12-08T18:41:26Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.13660v2.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.13660v2"
-    },
-    {
-      "id": "2612.12979v1",
-      "title": "Observation-Guided Test-Time Refinement in Singularity Space",
-      "authors": [
-        "Eli Bar-Yosef",
-        "Eli Turkel",
-        "Amir Averbuch"
-      ],
-      "abstract": "Representation choice plays a crucial role in learning-based systems, from training to prediction. Yet more attention is given to the model's architecture than to the representation of its predictions. Deep learning-based systems often generate predictions that are difficult for humans to interpret and correct without retraining or introducing additional learned modules. In this work, we ask two questions: Can a prediction be refined at test time using only the available observation? And does a degraded observation, known only at test time, hold enough information to reliably support the refinement? We study these questions through the inverse reconstruction problem for viscous Burgers shocks, introduced in Singularity Space (arXiv:2607.10930). Singularity Space is a generative framework that represents signals through a compact set of complex-plane singularities. An adaptive coarse-to-fine test-time refinement algorithm is applied to the predicted singularity set in a refinement subspace, indirectly correcting localization and scale errors, without modifying the model. We identify this subspace by applying singular value decomposition to the training singularity sets, without access to the underlying partial differential equation or its parameterization and, through coordinate perturbation, determine how strongly observations guide the refinement. We demonstrate this with 64 observations under 10% noise unseen during training. After refinement, the mean reconstruction error L2 is reduced by 8.7x, an improvement of 1.6x over the Fourier Neural Operator baseline. In the zero-shot setting with 8 observations, the mean error is reduced by 2x. This demonstrates the potential of models with interpretable structured representations to improve reconstruction performance at test time, even under degraded observations unseen during training.",
-      "published": "December 08, 2026",
-      "published_raw": "2026-12-08T11:32:19Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.12979v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.12979v1"
-    },
-    {
-      "id": "2612.12943v1",
-      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
-      "authors": [
-        "Daewoong Kim",
-        "Haehyun Cho",
-        "Changhoon Kim"
-      ],
-      "abstract": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two coupled challenges. First, image resizing discards the high-frequency detail that carries species-level information. Second, only a small subset of image regions contains diagnostic content. We present SEAS (Sequential Evidence Accumulation with anytime-valid Stopping), which reads an image in three stages. The first determines which regions reach the classifier, the second the order in which they do, and the third when reading stops. SEAS decomposes the image into native-resolution patches and scores each by its local standard deviation, which both drops the background patches and sets the reading order. It reduces each patch to a single predicted class and accumulates a log-likelihood ratio for every class until one reaches a boundary set by the target error rate. On our dataset, SEAS raises the accuracy of the same backbone from 92.83% to 97.86%. Relative to running that backbone once on a resized input, passing every patch through it costs 40 times as much, while SEAS costs 1.97 times as much. Code is available at https://github.com/Robust-Perception-Group/SEAS.",
-      "published": "December 08, 2026",
-      "published_raw": "2026-12-08T11:07:19Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.12943v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.12943v1"
-    },
-    {
-      "id": "2612.12899v1",
-      "title": "A Differentiable Polar Histogram Front End for Ultra-Lightweight Medical Image Classification",
-      "authors": [
-        "Shaz Nazar Karumarot"
-      ],
-      "abstract": "Deploying deep learning for medical image classification is often constrained by the size of the networks that lead current benchmarks, yet many diagnostic cues are mostly local edges, texture and structures that need not be learned entirely from scratch. We investigate whether encoding this structure explicitly at the early stage allows a drastically smaller network to remain competitive. We propose the Differentiable Polar Histogram (PolarHist), a trainable front-end in which five learnable $3\\times3$ filters produce responses that are converted into angles and energies which are soft-binned into a dual-spectrum histogram over spatial cells. Combined with a compact separable-convolution body and a prototype classifier on an L2-normalized embedding, the resulting network, PolarHist-Net, requires only 13.7-15.1K parameters and 0.0158 GFLOPs. We evaluate it on 20 datasets spanning radiography, ultrasound, MRI, CT, OCT, histology, cytology, dermoscopy, fundus and microscopy imaging, training from scratch without augmentation, pretraining or imbalance handling. On nine datasets where all baselines were trained from scratch under the same setup, it reaches 93.1% mean accuracy, 1.3 points below DenseNet-121 with roughly $500\\times$ fewer parameters, and ahead of EfficientNet-B0, ResNet-50 and MobileNetV3-Small. On MedMNIST+ ($128\\times128$), against ten pretrained models, it attains 82.3% mean accuracy, exceeding three of them and trailing the rest by 0.9-4.1 points at $500-10,000\\times$ fewer parameters. The PolarHist provides inductive bias with very few parameters, and the prototype head supports exemplar-based inspection of predictions. These results indicate that a differentiable histogram front-end can be an effective route to accurate and efficient medical image classification.",
-      "published": "December 08, 2026",
-      "published_raw": "2026-12-08T10:39:48Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.12899v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.12899v1"
     }
   ]
 }
