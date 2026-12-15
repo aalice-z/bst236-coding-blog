@@ -1,7 +1,258 @@
 {
-  "last_updated": "2026-12-14T11:14:20.775541",
+  "last_updated": "2026-12-15T17:16:42.685440",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.22626v1",
+      "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
+      "authors": [
+        "Johannes Theodoridis",
+        "Johannes Maucher",
+        "Andreas Schilling"
+      ],
+      "abstract": "In this work, we contribute a comprehensive and standardized comparison of deep learning methods for object detection and instance segmentation with a focus on model robustness and out-of-distribution (ood) generalization. More specifically, we are interested in the effect of model architecture and detection framework. Although it has become more common to report such metrics for classification models, data is largely lacking for downstream tasks. Another challenge is that the standard hyperparameters for training and evaluation have evolved in parallel with model development over the years. Instead of simply testing pre-trained models, we therefore revisit the literature and retrain many influential computer vision systems on the MS-COCO dataset using an updated and standardized setup. On average, our models improve the bounding box and mask performance of their respective counterparts in the literature by $+1.85$ and $+2.15$ $mAP$. In comparison, the average incremental improvement between consecutive methods in the literature is only $+0.45$ and $+0.65$ $mAP$, highlighting the importance of baseline tuning. In addition, we evaluate all models on the alternative label sets Sama-COCO and COCO-ReM, compute Boundary IoU scores where applicable and report robustness and ood-performance for NAO, COCO-O, COCO-C and Object-Centric Stylized COCO. For many detection methods, this is the first time that performance on these benchmarks is reported. Notably, we find that a well-designed model architecture can potentially offer similar or even greater gains in robustness and ood-performance than specialized data augmentation or simple model scaling. Finally, we contribute a unique longitudinal perspective by reporting all metrics for the entire training process alongside a corresponding TIDE error analysis. Code, models and wandb runs: https://github.com/JohannesTheo/robust-detection-baselines",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T16:28:05Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.22626v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.22626v1"
+    },
+    {
+      "id": "2612.22377v1",
+      "title": "Wrist2HR-Twin: A Physiology-Centred Inference Pipeline from Wrist Inertial Sensing to Interpretable Personalized Heart-Rate Trajectories",
+      "authors": [
+        "Yaowen Zhang",
+        "Libera Fresiello",
+        "Ying Wang"
+      ],
+      "abstract": "Smartwatches measure daily heart rate (HR) but do not indicate whether it matches activity-induced metabolic demand. We present Wrist2HR-Twin, a three-stage, physiology-centered pipeline that estimates personalized HR trajectories from wrist motion data through metabolic-proxy (Module 1) and oxygen-uptake (VO2; Module 2) estimation to HR estimation with interpretable physiological outputs (Module 3). The pipeline was internally validated on an 8-participant daily-life simulation dataset and externally validated on 33 healthy adults. We assessed accuracy, physiological interpretability and plausibility, and error localization, benchmarking against eight data-driven models. Compared to the pipeline's core deep learning component (multilayer perceptron; MLP), ours achieves identical median HR estimation error internally (MAE: 7.0 vs. 7.0 bpm) but significantly higher error externally (13.8 vs. 8.4 bpm). For plausibility, all HR estimates from Wrist2HR-Twin and benchmark models were physiologically plausible within 40-220 bpm and hold strong positive median Spearman correlation between estimated HR and measured VO2 (rho>0.705). For interpretability, our pipeline additionally outputs VO2, intermediate gas-exchange states and metabolic-hemodynamic parameters, mostly physiologically consistent with prior studies. For error localization, replacing Module 1 outputs with metabolic equivalent of task references reduced externally-validated HR MAE from 13.8 to 5.1 bpm. Its MAE was significantly lower than or competitive with the MET-driven benchmark models except the CNN-LSTM. The current bottleneck highlights the limitations of translating wrist motion-derived mechanical energy into a physiologically meaningful metabolic demand proxy, motivating future development of a dedicated biomechanical-to-metabolic coupling module to bridge these two behavioral and physiological layers.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T14:45:47Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.22377v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.22377v1"
+    },
+    {
+      "id": "2612.22307v1",
+      "title": "Graph Neural Network-based Quantification of the Reserve Capacity of Steel Beams",
+      "authors": [
+        "Sergei Garmaev",
+        "Yasser El Kouhen",
+        "Tianyu Gu",
+        "Dimitrios Lignos",
+        "Olga Fink"
+      ],
+      "abstract": "Steel structures are prone to inelastic local instabilities that cause deterioration in their strength and stiffness. To inform decisions on whether deformed steel members can remain in service in the aftermath of extreme events, this work develops a deep learning-based framework that quantifies the reserve capacity of hot-rolled wide-flange steel beams directly from point cloud data capturing their deformed shapes due to local buckling. A dataset of wide-flange steel beams under monotonic and cyclic loading is generated via physics-based continuum finite element simulations, comprising 14,921 point cloud samples with reserve capacity annotations. The primary failure mode of the steel beams is inelastic local buckling. Geometric feature engineering, including curvature-based descriptors sensitive to local buckling, is used to enhance the structural representation. Several graph neural network architectures are evaluated on the task of predicting the reserve capacity, demonstrating reliable estimates of the reserve capacity with a mean prediction error of only 0.6\\% for beams with reserve capacities above 40\\% relative to their peak resistance. To enable reliable decisions regarding structural repairs, the predictive uncertainty is quantified by modeling both aleatoric and epistemic components: aleatoric uncertainty is learned through an auxiliary variance prediction, and epistemic uncertainty is captured using an ensemble of independently trained models. Overall, the presented work demonstrates that the reserve capacity of steel beams can be accurately inferred from geometric data alone, paving the way for automated, data-driven assessment methods that facilitate the inspection of steel structures.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T14:08:18Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.22307v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.22307v1"
+    },
+    {
+      "id": "2612.22266v1",
+      "title": "Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement",
+      "authors": [
+        "Vatsala Sharma",
+        "Suyash P. Awate"
+      ],
+      "abstract": "Unsupervised learning of deep neural networks (DNNs) for image-quality enhancement can overcome real-world challenges related to the dearth of high-quality training images in many clinical applications. Typical DNNs for weakly-supervised/unsupervised image restoration make strong assumptions that are often infeasible or undesirable in clinical scenarios, e.g., they (a) demand multiple acquired degraded instances per scene, (b) simulate degraded instances using simplistic degradation models, e.g., assuming independent identically-distributed noise per pixel/voxel, (c) demand pre-training large diffusion models on large sets of high-quality images, or (d) ignore estimating uncertainty in their outputs. We propose a brand-new Bayesian DNN learning framework for unsupervised image-quality enhancement incorporating (i) variational/distribution modeling in latent space, (ii) a novel Monte-Carlo expectation maximization of DNN parameters using Langevin sampling in latent space, (iii) a novel statistical framework for low-density sampling to produce stochastic perturbations at multiple stages within the DNN architecture, for regularization and data-driven automatic generation of realistic degraded instances, and (iv) a novel modified Langevin sampler for practically stable low-density sampling. We leverage our Bayesian learning framework for unsupervised image-quality enhancement of images exhibiting spatially-correlated degradations; specifically, for improving the quality of (reconstructed) images resulting from lower doses in X-ray computed tomography, lower doses in positron-emission tomography, and undersampling and noise in magnetic resonance imaging. Results on multiple publicly available datasets demonstrate the benefits of our DNN framework, over several existing methods, on in-distribution and out-of-distribution images.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T13:42:07Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.22266v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.22266v1"
+    },
+    {
+      "id": "2612.22138v1",
+      "title": "Enhancement of Physical Models with Rashomon-Set-Controlled Deep Learning for Robust Inference and Extrapolation",
+      "authors": [
+        "Kai-Hendrik Cohrs",
+        "Gherardo Varando",
+        "Christian Reimers",
+        "Gustau Camps-Valls"
+      ],
+      "abstract": "Physical models offer interpretability and principled extrapolation but are often incomplete. Hybrid models augment a physical component with a flexible data-driven one, yet suffer from equifinality: many distinct decompositions fit the data near-optimally, leading to unstable parameter inference and unreliable extrapolation. We formalize this through the geometry of Rashomon sets over physical parameters and, viewing regularization as a restriction of the auxiliary hypothesis class, prove that the induced Rashomon sets vary upper semi-continuously with the strength of that restriction. This stability justifies seeking the weakest regularization that achieves a prescribed resolution in parameter space, which we realize with a minimal continuation algorithm that requires no tuning against predictive loss. To study equifinality systematically, we introduce a benchmark of 54 semi-parametric problems with scalar physical parameters, spanning additive and multiplicative composition and evaluated across noise levels and sample sizes (486 configurations), with matched extrapolation splits and paired, significance-tested baselines. Across it, hybrid modeling improves physical-parameter recovery and out-of-distribution prediction but not in-distribution accuracy: the operative benefit is robustness and extrapolation, not predictive fit.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T12:37:15Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.22138v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.22138v1"
+    },
+    {
+      "id": "2612.22095v1",
+      "title": "Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest",
+      "authors": [
+        "Nabil Hezil",
+        "Ahmed Bouridane",
+        "Ahcene Bounceur",
+        "Rifat Hamoudi"
+      ],
+      "abstract": "Electroencephalography (EEG) is central to multimodal neuroprognostication after cardiac arrest, yet clinical deep learning deployment is constrained by heterogeneous montages, variable recording durations, missing clinical metadata, and the absence of continuous multi-day recordings. We present a three-level hierarchical self-supervised framework to predict poor neurological outcome from single-timepoint post-ROSC EEG recordings combined with routine clinical variables. At Level 1, a ConvNeXt-1D and Transformer window encoder is pretrained without outcome labels on 8 s EEG windows via dual masked patch reconstruction and patient-level supervised contrastive learning. At Level 2, a sequence Transformer with learnable attention pooling aggregates up to $N \\le 64$ chronological windows into a patient-level EEG embedding. At Level 3, bidirectional cross-attention fuses the EEG embedding with five clinical variables and explicit missingness indicators. In patient-stratified 5-fold cross-validation across $n=518$ quality-controlled patients from five hospitals in the I-CARE v2.1 cohort, the full multimodal model achieves a pooled out-of-fold ROC AUC of 0.7569 (95% CI [0.7132, 0.7995]), PR AUC of 0.8202, and Brier score of 0.1997. Paired patient-level bootstrap comparisons show that clinical-only logistic regression achieves a ROC AUC of 0.7419 ([0.6988, 0.7841]) and EEG-only modeling achieves 0.7402 ([0.6961, 0.7829]), with paired differences ($Δ\\text{AUC}=+0.0149$, $p=0.58$ vs. clinical-only; $Δ\\text{AUC}=+0.0166$, $p=0.36$ vs. EEG-only) spanning zero. Cross-fold analysis reveals substantial inter-fold variance (AUC 0.6629--0.8180) weakly correlated with site outcome mix ($r=0.110$). We highlight key methodological considerations for single-timepoint EEG prognostication, including leakage control, missingness-aware fusion, and paired statistical benchmarking.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T12:11:55Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.22095v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.22095v1"
+    },
+    {
+      "id": "2612.21979v1",
+      "title": "Optimality-Aware Evolutionary Generator for Integer Linear Programming",
+      "authors": [
+        "Ning Li",
+        "Angi Li",
+        "Yan Liu",
+        "Congying Han",
+        "Wenzhao Liu",
+        "Tiande Guo"
+      ],
+      "abstract": "Deep learning methods have shown promising results in solving integer linear programming (ILP) problems. However, the widespread adoption of these data-driven methods critically depends on the availability of labeled data. Existing approaches for obtaining such data typically rely on a ``generate-then-solve\" pipeline, whose computational cost becomes prohibitive as problem size increases. To address this issue, we propose OAEG-ILP, an optimality-aware evolutionary generator that jointly produces ILP instances and high-quality candidate solutions by incorporating solution optimality into the generation process. Specifically, OAEG-ILP first constructs initial instance-label pairs from totally unimodular constraints, and then evolves the instances using two customized mutation operators, namely rotation and translation. The rotation operator tightens the feasible region and enriches the constraint structure, while the translation operator shifts these constraints to adjust instance difficulty. We establish theoretical guarantees for label optimality under strict conditions. Empirical and heuristic strategies further improve generation efficiency by replacing per-instance guarantees with empirically high optimality-preservation rates. Through instantiations for Block-Structured Integer Programming and the Maximum Independent Set problem, OAEG-ILP shows competitive performance across multiple evaluation dimensions, supporting its effectiveness and practical utility. Experiments on MIPLIB instances additionally support its extensibility to general-purpose ILPs. However, OAEG-ILP does not yet support automated operator design for broader problem classes, which will be a focus of future work.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T11:01:08Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.21979v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.21979v1"
+    },
+    {
+      "id": "2612.21899v1",
+      "title": "Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems",
+      "authors": [
+        "Fengjun Zhuo",
+        "Zhenyu Dai",
+        "Mengchao Jiang",
+        "Aurelien Manchon",
+        "Hongxin Yang",
+        "Zhenxiang Cheng"
+      ],
+      "abstract": "Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics. Traditional numerical methods face growing challenges due to high computational costs and limited capabilities for inverse design. This topical review discusses the integration of Physics-Informed Neural Networks (PINNs) and Scientific Machine Learning (SciML) into spintronic research. Recent developments in differentiable micromagnetics, including NeuralMAG, are discussed together with geometric deep-learning foundation models such as DeepH-pack. These approaches enable efficient discovery of magnetic materials and estimation of Hamiltonian parameters from experimental imaging. Moving from modeling to engineering, the review highlights new approaches to inverse design, in which physics-constrained optimization enables the automated development of spintronic devices, including magnonic logic gates and skyrmion-based storage devices. The review also discusses the use of spintronic devices as neuromorphic hardware platforms for implementing physical neural networks and stochastic solvers such as NeuroPDE. Finally, key challenges including spectral bias and stiff dynamics are discussed, together with future directions such as autonomous laboratories and quantum physics-informed learning.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T10:13:51Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.21899v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.21899v1"
+    },
+    {
+      "id": "2612.21457v1",
+      "title": "Correcting Errors, Correctly: Certified Robustness for Error-Correcting Output Codes",
+      "authors": [
+        "Shijie Liu",
+        "Tansu Alpcan",
+        "Christopher Leckie",
+        "Sarah Erfani"
+      ],
+      "abstract": "Error-Correcting Output Codes (ECOC) provide a general foundation for robust structured output encoding, leveraging coding-theoretic redundancy to map class labels into structured codewords rather than fragile one-hot encodings. While this robust encoding paradigm enhances empirical defense in deep learning, it remains a heuristic defense susceptible to adaptive adversaries, and to date no formal certification guarantee exists. We bridge this gap by presenting the first certified robustness framework for ECOC-based models. Leveraging per-bit certification and decoding-aware analysis, we derive closed-form robustness bounds for both hard and soft decoding schemes, enabling efficient and scalable certification for structured multi-class outputs. Extensive experiments show that our approach consistently certifies larger radii and higher certifiable coverage than standard certification of the same model, while significantly increasing resistance to adaptive adversarial attacks. These results establish robust structured output encoding as a principled, verifiable foundation for certified multi-class prediction.",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T04:16:32Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.21457v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.21457v1"
+    },
+    {
+      "id": "2612.21404v1",
+      "title": "Constraint-Guided Training Control: Hierarchical Constraints and Feedback Cooling for Stabilizing Multi-Objective Co-Learning",
+      "authors": [
+        "Yao Zeng",
+        "Zhuo Li",
+        "Mengfei Wang",
+        "Qiang Sun",
+        "Shangbo Du",
+        "Ruipeng Zhang",
+        "Yuehua Li"
+      ],
+      "abstract": "Integrating physical laws into deep learning offers a powerful paradigm for scientifically consistent modeling; however, in supervised settings, enforcing these constraints via physical residuals often introduces stiff gradients that destabilize optimization and drive predictions toward trivial low-magnitude solutions on complex geometries. Existing multi-objective strategies generally perform passive balancing -- mitigating local gradient conflicts without constraining the cumulative, long-horizon influence of auxiliary objectives. To address this limitation, we propose Constraint-Guided Training Control (CGTC), a lightweight training-time controller for robust physics-regularized learning. CGTC combines a supervision-centered safe-cone guard with log-domain feedback and event-triggered corrective actions to regulate both step-level auxiliary influence and long-horizon residual pressure. Extensive experiments on the public Aneumo benchmark against eleven representative PINN optimization and multi-objective learning baselines demonstrate that CGTC effectively prevents flow-field collapse while substantially improving tail-sensitive physical consistency. Across different point-cloud architectures and evaluation settings, CGTC further preserves predictive fidelity and maintains a stable, cost-effective physics-accuracy trade-off. We release our code at https://github.com/AI4Rad-SSPH/CGTC",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T03:14:19Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.21404v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.21404v1"
+    },
+    {
+      "id": "2612.21183v1",
+      "title": "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints",
+      "authors": [
+        "Mohammad Abdul Baseer",
+        "James Mandy",
+        "Prashant Kumar",
+        "Erick Giovani Sperandio Nascimento"
+      ],
+      "abstract": "Accurately forecasting wind power remains challenging, particularly for models that do not incorporate physical constraints. This study introduces a Physics-Informed Transformer Neural Network for Wind (PIT-Wind) that embeds the fundamental wind power equation into a Deep Learning (DL) framework through a data-driven power coefficient (Cp) in the loss function. Physical consistency is evaluated using the ideal gas relationship between pressure and temperature to assess whether predicted power, wind speed and air density align with expected physical behaviour. To assess generalisability, the model is trained on one turbine and tested on an independent turbine. PIT-Wind outperforms a standard Transformer, achieving an average Mean Absolute Error (MAE) of 283.396, Mean Square Error (MSE) of 159435, Root Mean Square Error (RMSE) of 395.482, Pearson R of 0.718, Fac2 of 0.530 and R-squared (R2) of 0.472 across a 6-hour prediction horizon. Statistical tests (Kruskal-Wallis, p = 7.182e-17; Wilcoxon, p-value below 0.001) confirm significant performance differences. Interpretability analysis using SHapley Additive exPlanations (SHAP) identifies wind speed, rotor speed and ambient temperature as the dominant predictors, consistent with physical principles. The Shapiro-Wilk test indicates non-normal residual distributions for both models, highlighting the complexity of multi-step forecasting. Computational efficiency and uncertainty quantification using 95% confidence and prediction intervals (CIs and PIs) further support model trustworthiness and robustness. The proposed PIT-Wind delivers more accurate, interpretable and physically consistent wind power forecasts for reliable grid integration.",
+      "published": "December 13, 2026",
+      "published_raw": "2026-12-13T21:42:02Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.21183v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.21183v1"
+    },
+    {
+      "id": "2612.20710v1",
+      "title": "Self-supervised deep learning methods for medical image analysis",
+      "authors": [
+        "Aiham Taleb"
+      ],
+      "abstract": "Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically relevant use cases. Self-supervised representation learning offers a pertinent solution: it leverages unlabeled data to acquire generic features, enabling downstream tasks to be solved with fewer annotations. Nevertheless, medical images present unique challenges for existing self-supervised approaches, which this thesis addresses: (i) they are multimodal, with modalities such as MRI and CT that are heterogeneous in nature and imbalanced in quantity; (ii) they are often 3D rather than 2D; (iii) disease patterns are numerous and follow a long-tail distribution, so fusing knowledge from other modalities, such as genomics or clinical data, is often essential to capture disease traits comprehensively; and (iv) they usually exhibit more uniform color density distributions than natural images, e.g. dental X-rays. Our proposed self-supervised methods meet these challenges while significantly reducing annotation requirements. We evaluate our methods on a wide array of medical imaging applications and tasks. The results demonstrate gains in both annotation efficiency and performance, with our methods outperforming many approaches from the literature. When fused with genetic modalities, they also enable cross-modal interpretability. This thesis shows not only that self-supervised learning can mitigate manual annotation costs, but also how to better utilize it in medical imaging, helping extend deep learning to clinical scenarios.",
+      "published": "December 13, 2026",
+      "published_raw": "2026-12-13T12:37:07Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.20710v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.20710v1"
+    },
+    {
+      "id": "2612.20682v1",
+      "title": "PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning",
+      "authors": [
+        "Ruofan Wu",
+        "Shangdao Li",
+        "Jae-Won Chung",
+        "Bhargava Gopireddy",
+        "Shlok Agarwal",
+        "Zephan Sanghani",
+        "Jeff J. Ma",
+        "Helen Ngo",
+        "Deepak Narayanan",
+        "Sachin Idgunji",
+        "Mosharaf Chowdhury"
+      ],
+      "abstract": "Modern AI workloads often hit GPU power limits before reaching peak compute throughput or memory bandwidth, forcing the GPU to throttle its clock frequency. In this regime, a kernel with fewer cycles is not necessarily faster; performance depends on both cycle count and operating frequency. Existing deep learning compilers and kernel libraries, however, take a cycle-centric view and optimize for cycle count alone. While cycle count is set by the slowest hardware compute and memory pipeline, power draw, which determines frequency, aggregates activity across all pipelines. As a result, cycle-centric approaches cannot reason about both and often pick kernels that are faster on paper but slower in practice. We present PinBeat, a power-centric kernel optimization and execution system. Its cycle-power cost model accounts for cycle count alongside average and transient power draw, letting an analytical planner optimize for actual execution time without costly on-device autotuning. PinBeat decouples kernel scheduling from operator computation and hardware details, enabling the planner to generalize across operators and GPU generations. After planning, a dynamic in-kernel scheduler executes the chosen plan while adapting at runtime to each GPU instance's physical SM layout. Compared to state-of-the-art libraries and compilers on NVIDIA GB200 and Rubin GPUs, PinBeat improves operator performance by 1.28x on average (up to 5.55x) and reduces end-to-end prefill latency by 1.17x on average (up to 1.42x).",
+      "published": "December 13, 2026",
+      "published_raw": "2026-12-13T11:45:31Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.20682v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.20682v1"
+    },
+    {
+      "id": "2612.20419v1",
+      "title": "Conditional Benefits of Pretraining for Seismic Monitoring: A Systematic Evaluation",
+      "authors": [
+        "Wang Xinghao",
+        "S. Mostafa Mousavi"
+      ],
+      "abstract": "Pretrained foundation models (PFMs) have outperformed conventional deep learning methods in many scientific fields owing to their generality across tasks and data, and the seismology community has begun to apply them to seismic monitoring. However, the contribution of pretraining itself has not yet been evaluated systematically and rigorously. Here we compare each pretrained model with its randomly initialized counterpart of the same architecture and with a no-backbone baseline, on the single-station tasks of phase picking, origin time estimation and epicentral distance estimation. The evaluation covers five adaptation methods, four data levels, and models pretrained on text, speech, time series and seismic waveforms. We find that the value of pretraining is conditional: it helps when downstream labels are scarce, the backbone is frozen, or the test data are out of distribution. With abundant in-distribution labels and a trainable backbone, a randomly initialized model can reach the same performance after adequate training. The same pattern holds across these pretraining modalities, and neither a larger model nor more pretraining leads to better downstream performance. Moreover, an unsuitable macro-architecture affects downstream performance far more than pretraining does, as in origin time estimation, which depends on bidirectional attention. We also find that the common practice of using one learning rate for all models and training them for a fixed step budget distorts the measured pretraining gain. For instance, in more than one third of the settings, the conclusion drawn at an early fixed step differs from the one at convergence. Our results indicate that future seismic foundation models should target low-label transfer and out-of-distribution generalization, adopt an architecture suited to the monitoring tasks, and be validated through strictly controlled comparisons.",
+      "published": "December 13, 2026",
+      "published_raw": "2026-12-13T04:45:38Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.20419v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.20419v1"
+    },
+    {
+      "id": "2612.20243v1",
+      "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
+      "authors": [
+        "Greg Bisbjerg",
+        "Lauren Dominello",
+        "Patrick Li",
+        "Douglas McDonough",
+        "Steven Qian",
+        "Alhassan S. Yasin"
+      ],
+      "abstract": "Intraoperative ultrasound (ioUS) is an inexpensive, real-time alternative to intraoperative MRI for guiding glioma resection, but its images are noisy, contain artifacts, and offer low contrast between healthy and tumorous tissue, which makes automated tumor delineation challenging. Prior work on the Brain Tumor Intraoperative Ultrasound (BraTioUS) dataset has shown that deep learning can segment gliomas in ioUS, reaching a median Dice similarity coefficient (DSC) of 0.90 with nnU-Net. In this study we evaluate three state-of-the-art architectures, YOLO26, nnU-Net, and MedSAM2, on BraTioUS under a patient-level split and investigate model chaining, in which YOLO26 first localizes each tumor with a bounding box that is then used either to prompt MedSAM2 or to crop the input to nnU-Net. Chaining raised the mean DSC of MedSAM2 from 0.572 to 0.908, and its median DSC of 0.939 is 0.039 above the published baseline. A five-fold nnU-Net ensemble reached a median DSC of 0.959 on full images and 0.933 when chained with YOLO26, and nnU-Net trained on cropped images reached its best epoch at epoch 77 instead of 930. The assembled YOLO26, nnU-Net pipeline segments a full image in 1.054 s on average, with YOLO26 and nnU-Net inference taking only 0.051 s and 0.067 s respectively, indicating that model chaining is a viable route to real-time glioma segmentation from ioUS alone.",
+      "published": "December 12, 2026",
+      "published_raw": "2026-12-12T21:02:55Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.20243v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.20243v1"
+    },
+    {
+      "id": "2612.19817v1",
+      "title": "CoastCast: An AI Surrogate for Coastal Storm Surge and Water Level Prediction",
+      "authors": [
+        "Saiful Islam",
+        "Zelin Xu",
+        "Maitane Olabarrieta",
+        "Zhe Jiang",
+        "Atieh Alipour",
+        "Saeed Moghimi",
+        "Soroosh Mani"
+      ],
+      "abstract": "Storm surge and resulting rise in water level are primary contributors to coastal flooding during hurricanes and other extreme weather events, making accurate multi-day forecasting of both critical for flood warning and emergency management. While coastal numerical models provide physically rigorous predictions, their high computational cost limits real-time forecasting and large-scale scenario analysis. Recent deep learning surrogates offer improved time efficiency but remain constrained by limited training data (storm events are rare) and short forecast horizons. To address these limitations, we present CoastCast, a deep learning surrogate trained on eight NVIDIA B200 GPUs over 40 years of NOAA Coastal Ocean Reanalysis (CORA) data in the northeastern U.S. and Atlantic Ocean. Given the initial ocean state and future atmospheric and astronomical forcings together with coastal boundary conditions, CoastCast forecasts hourly water levels over multi-day horizons. Built upon a spatiotemporal window-attention architecture, the model captures both local coastal variability and long-range dependencies across space and time. Extensive experimental evaluations in a 2-year test period show that CoastCast achieves overall RMSEs of 0.008m for storm surge and 0.019m for water level in hindcast mode. It produces a full 132-hour forecast in 4.5 seconds on a single NVIDIA B200 GPU. We also conduct case studies on eight events, evaluating performance at key NOAA gauge locations in coastal areas vulnerable to storm surge.",
+      "published": "December 12, 2026",
+      "published_raw": "2026-12-12T10:07:24Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.19817v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.19817v1"
+    },
     {
       "id": "2612.18874v1",
       "title": "Fully autonomous tuning of a modular spin qubit tile",
@@ -50,266 +301,30 @@
       "arxiv_link": "http://arxiv.org/abs/2612.18701v1"
     },
     {
-      "id": "2612.18035v1",
-      "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
+      "id": "2612.19214v1",
+      "title": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
       "authors": [
-        "Boshi Gao",
-        "Yianan Li",
-        "Yian Zha",
-        "Chenyu Jiang",
-        "Chunyu Wei",
-        "Xin Wang",
-        "Yueguo Chen"
+        "Sachin Saud",
+        "Tulsi Shrestha",
+        "Bipin Shrestha",
+        "Upendra Gautam",
+        "Rabin Kunwar",
+        "Susil Chhetri",
+        "Rachit Rijal",
+        "Brajesh Yadav",
+        "Saugat Kafley",
+        "Rujal Acharya",
+        "Shuvangi Adhikari",
+        "Romik Gosai",
+        "Ken Igeta",
+        "Akio Tanaka",
+        "Amit Regmi"
       ],
-      "abstract": "Deep learning for time series forecasting (TSF) often suffers from performance degradation due to non-stationary distribution shifts. Existing Test-Time Adaptation (TTA) methods, typically limited to local time-domain affine transformations, face two fundamental challenges: (1) Spectral Entanglement, where structural shifts in trend and seasonality are intertwined with noise in the time domain, hindering effective calibration; and (2) Spatial Maladaptation, where channel-independent strategies overlook dynamic correlations among multivariate series. To address these limitations, we propose FreTA (Frequency-domain Test-Time Adapter), a novel parameter-efficient framework that adapts to distribution shifts via global spectral shaping. FreTA utilizes a Legendre Trend Adapter and a Spectrum Shaper to separately model low-order structural corrections and frequency-specific patterns. Furthermore, it incorporates a low-rank Spectral Cross-Variate Mixer to capture inter-channel dependencies while maintaining minimal overhead. Operating as a plug-and-play module, FreTA adapts frozen pre-trained models with negligible computational cost. Extensive experiments across 144 configurations show that FreTA reduces MSE by 9.70% on average over frozen backbones and consistently outperforms existing TSF-TTA baselines.",
+      "abstract": "Cold forging simulation relies on nonlinear FEM to capture large plastic deformations and high contact pressures, but adaptive remeshing breaks the node correspondence that standard sequence models require. We address this by projecting FEM output at every timestep onto a fixed 512 x 512 Eulerian grid via Delaunay triangulation with adaptive alpha-shape filtering and exact barycentric interpolation, converting each remeshed simulation into a temporally consistent spatial sequence. On this representation, we train two independent Transolver-based models on cold forging trajectories generated in ANSYS: a node-type model that predicts the binary metal/air activity mask, and a stress model that predicts the equivalent von Mises stress field. We present a framework that combines fixed-grid projection of an adaptively remeshed simulation with a two-model decomposition treating boundary evolution and stress evolution as separate prediction problems. For cold forging surrogates, this combination has not appeared in prior work to our knowledge. Prior to full model coupling, isolated autoregressive rollouts demonstrate that both models are highly stable: the node-type model sustains IoU above 0.99 across all 2000 simulation timesteps, and the stress model exhibits bounded MAE drift under 2% of peak observed stress with R^2 value of 0.924. When coupled in full cascade, this stability does not transfer, and the joint rollout degrades within the earlier time steps. We identify this coupled autoregressive instability as the central open problem from this work and outline directions for follow-up investigation.",
       "published": "December 11, 2026",
-      "published_raw": "2026-12-11T06:24:31Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.18035v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.18035v1"
-    },
-    {
-      "id": "2612.17861v1",
-      "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
-      "authors": [
-        "Siddhesh Kulkarni",
-        "Carter Allen",
-        "Miles Xi",
-        "Leon Shi",
-        "Yushi Liu"
-      ],
-      "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
-      "published": "December 11, 2026",
-      "published_raw": "2026-12-11T02:07:01Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.17861v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.17861v1"
-    },
-    {
-      "id": "2612.17825v1",
-      "title": "FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution",
-      "authors": [
-        "Liu Zai",
-        "Iraklis Klampanos"
-      ],
-      "abstract": "Deep learning weather models are usually trained to forecast at one fixed lead time, while the real atmosphere changes continuously. The learned weather trend also remains in their weights, with no mechanisms to encode it in latent space, making it hard to reuse both at other lead times and for other weather-related tasks. We present FourKoopNet, a model that can forecast any moment within the next $48\\,\\text{hours}$. We extend an existing model, FourCastNet, with a layer based on Koopman theory, according to which a nonlinear system evolves linearly in a space of suitable features of its state. For each area, the encoder stores the local weather trend in a latent vector, the Koopman evolution layer moves this latent forward in time, and the decoder turns it into forecasts. We train the model on weather data $6\\,\\text{hours}$ apart, and test it at the hours in between. We then retrain only the decoder to forecast up to $44$ days ahead, and separately add knowledge of climate classes to the latent. At the hours in between, FourKoopNet loses less skill than linear interpolation for quickly changing variables, such as geopotential and wind. For unrolling into subseasonal-to-seasonal leads, it has a small advantage over FourCastNet from day $2$--$5$ to day $15$. For the other task, knowledge of climate classes can be transferred to the latent, with a change in anomaly correlation coefficient (ACC) of at most $0.001$. In exchange, at short leads its ACC is $0.3\\%$ to $2.1\\%$ lower than that of FourCastNet. These results suggest that a latent that holds the weather trend can be reused both at other lead times and for other tasks.",
-      "published": "December 11, 2026",
-      "published_raw": "2026-12-11T01:06:06Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.17825v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.17825v1"
-    },
-    {
-      "id": "2612.17675v1",
-      "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
-      "authors": [
-        "Marvellous O. Ajala"
-      ],
-      "abstract": "Machine-learning virtual screening is routinely judged by accuracy and ROC-AUC on randomly split data, producing two recurring narratives: that deep learning outperforms simple baselines, and that severe class imbalance makes screening models useless. We investigate both narratives rigorously for antimalarial activity prediction on the ChEMBL dataset under a strict structural split. We compare seven classical classifiers over two molecular representations with a pretrained chemical transformer (ChemBERTa-2) and three graph neural networks (GCN, GAT, MPNN), using multi-seed repeats, bootstrap confidence intervals, class-weighted training, enrichment metrics (EF, BEDROC, recall@k), simulated screening campaigns, imbalance sweeps, learning curves, and a random-vs-structural split comparison. Three findings emerge. First, by ROC-AUC neither simple nor deep-learning models dominate: descriptor-based Random Forest, MLP, and XGBoost (AUC $\\approx 0.68$) and the pretrained transformer ChemBERTa (0.683) form a statistically indistinguishable top cluster. This AUC-level tie, however, does not extend to the screening metrics (EF@1\\%, BEDROC and top-1k purity). Second, class weighting raises recall $1.2$--$60\\times$ among models with non-zero unweighted recall with $|Δ\\mathrm{ROC\\text{-} AUC}|$ $\\le 0.02$ loss in every model family, showing that the apparent ``catastrophic recall'' reflects default-threshold, unweighted evaluation rather than model failure. Third, ranking translates into usable screening value: top-1\\% enrichment reaches $5.5\\times$, and a simulated screen recovers 5\\% of all actives by testing $\\sim$1,000 compounds at $\\sim$96\\% top-1k purity. Accuracy is uninformative (all models sit at the 0.827 majority floor) and random-split over-optimism is modest up to +0.054 AUC (and slightly negative, $\\text{-}0.014$ for XGB-desc). The failure mode is the evaluation, not the models.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T21:08:55Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.17675v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.17675v1"
-    },
-    {
-      "id": "2612.17247v1",
-      "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
-      "authors": [
-        "Rahul Pemmaraju",
-        "Anshul Voleti",
-        "Aaron D Milstein"
-      ],
-      "abstract": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. On a binary arrhythmia detection task using the MIT-BIH Arrhythmia Database, our model achieves an average area under the receiver-operator curve of 0.914, an improvement of +0.036 over a standard recurrent SNN, while requiring approximately $6\\times$ less energy. HG-RSNN performs comparably to non-spiking baselines while using $2$-$4\\times$ fewer parameters and $40$-$240\\times$ less estimated energy. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring $13.5\\times$ less memory, indicating its potential for on-device learning.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T18:26:17Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.17247v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.17247v1"
-    },
-    {
-      "id": "2612.17192v1",
-      "title": "Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning",
-      "authors": [
-        "Srivatsa Kulkarni",
-        "Abhijit Sen",
-        "Kamlesh Kumar",
-        "Debarag Banerjee"
-      ],
-      "abstract": "We propose a generalizable, interpretable and unsupervised framework for informal settlement detection and boundary delineation using 2D and 3D building morphology that is transferable across developing cities worldwide. We introduce a Grid Score based on building count and median footprint area, extend it into an Entropic Grid Score (EGS) incorporating Shannon entropy, and further extend the framework into the third dimension through quantile-aligned fusion of building morphology and height-adjusted density. The framework is inherently interpretable, as each mathematical component corresponds to a measurable physical characteristic of settlement morphology, rather than relying on implicitly learned feature representations typical of deep learning models. Departing from conventional fixed-threshold detection, we introduce a percentile-driven ranking strategy that identifies informal settlements through relative morphological extremes, allowing score thresholds to adapt naturally to the urban fabric of each city. Selecting the top $20\\%$ of ranked eligible grid cells and validating against the Mumbai Slum Rehabilitation Authority (SRA) reference boundaries, the baseline Grid Score achieves Intersection over Union (IoU) values of 0.496, 0.568, and 0.617 at 50 m, 100 m, and 200 m resolutions, respectively. The Entropic Grid Score yields corresponding IoUs of 0.527, 0.580, and 0.615, while 3D morphology fusion further elevates them to 0.555, 0.606, and 0.636, with recall reaching $72.9\\%$. These IoU values exceed previously reported Sentinel-2 benchmarks for spectral thresholding (0.4389) and supervised learning (0.5445), although evaluation resolutions differ. Furthermore, combining DBSCAN with the Grid Score enables irregular settlement boundary delineation and identifies candidate settlements absent from historical SRA records.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T17:50:36Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.17192v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.17192v1"
-    },
-    {
-      "id": "2612.17143v1",
-      "title": "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection",
-      "authors": [
-        "Miguel Silva",
-        "João Vitorino",
-        "Daniela Pinto",
-        "Ivone Amorim",
-        "Eva Maia",
-        "Isabel Praça"
-      ],
-      "abstract": "As cyber threats continue to evolve, attackers improve their techniques to optimize the effectiveness of their malicious activities. In response, there has been a significant increase in the implementation of Machine Learning (ML) and Deep Learning (DL) in Network Intrusion Detection Systems (NIDS). Choosing high-quality, representative datasets is a critical step in improving detection accuracy; however, many datasets have been available for a long time, some for over two decades, raising questions about the ability of ML and DL models to generalize across different and possibly outdated network scenarios. This study evaluates the generalization capability of models such as LGBM, RF, XGB, and LSTM, particularly in identifying previously unseen attacks. A significant challenge addressed is the inconsistency introduced by different flow exporters, which compute features differently, affecting model reliability. To mitigate this, HERA is used to rebuild datasets directly from original PCAP files. Additionally, we investigated the impact of feature selection on generalization and examined how performance changes when combining different datasets. When evaluated on alternative datasets, however, their behavior diverges, and in some cases, similar traffic patterns allow for reasonable generalization, while in others, the uniqueness of the dataset leads to significant performance drops.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T17:18:53Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.17143v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.17143v1"
-    },
-    {
-      "id": "2612.16920v1",
-      "title": "A Comparative Study of Deep Learning Strategies to Mitigate Simulation-Data Discrepancy in Imaging Atmospheric Cherenkov Telescope Observations: A Case Study with the CTAO LST-1",
-      "authors": [
-        "Michaël Dell'aiera",
-        "Cyann Plard",
-        "Thomas Vuillaume",
-        "Sami Caroff",
-        "Alexandre Benoit"
-      ],
-      "abstract": "The Cherenkov Telescope Array Observatory is the next generation of observatories using the Imaging Atmospheric Cherenkov Technique for the study of very high energy gamma-rays. Its first instrument, the Large-Sized Telescope, is operational and has allowed the detection of new gamma-ray sources. The deployment of deep learning methods for the reconstruction of incident particle physical attributes have evinced promising outcomes when conducted on simulations. However, transferring these approaches to observational data is accompanied by challenges, as machine learning models are sensitive to domain shifts. In this paper, we investigate two approaches to mitigate domain discrepancy between training simulations and telescope acquisitions. First, we introduce Conditional Batch Normalization modules into existing deep learning architectures, allowing additional observational information to be incorporated into the network and improving its robustness to variations in the Night Sky Background light. Second, we investigate the $γ$-PhysNet-Prime, a Transformer-based architecture leveraging masked auto-encoding pre-training to learn more general and transferable representations. We further conduct a comparative study including Unsupervised Domain Adaptation, its conditional version for large label shifts, and the current standard analysis for the detection of the Crab Nebula under moonlight and normal conditions with the LST-1. Each method is compared with the current data adaptation methodology. As a result, we find that data adaptation remains the most reliable approach under real observational conditions in the particular case of the LST-1.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T15:22:51Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.16920v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.16920v1"
-    },
-    {
-      "id": "2612.17515v1",
-      "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
-      "authors": [
-        "Austin C. Houston",
-        "Darel Pates",
-        "Elizabeth Heon",
-        "Utkarsh Pratiush",
-        "Kai Xiao",
-        "Gerd Duscher"
-      ],
-      "abstract": "Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattices and improves model predictions on nonperiodic lattices and defect structures such as boundaries and edges. This new approach in atomic segmentation enables more robust analysis of unidentified atomic structures where interesting scientific phenomena may be present, and which are difficult to analyze reliably by other methods.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T13:50:48Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.17515v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.17515v1"
-    },
-    {
-      "id": "2612.16752v1",
-      "title": "Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials",
-      "authors": [
-        "Long Nguyen",
-        "Cuong Pham",
-        "Kelin Xia",
-        "Binh Nguyen"
-      ],
-      "abstract": "Graph neural networks naturally model pairwise interactions but do not explicitly represent the hierarchy of many-body configurations underlying molecular force fields. Topological deep learning provides higher-order computational domains, but molecular path complex models mainly target invariant prediction, while general equivariant frameworks lack force-field-specific path relations. We introduce EPiC, a force-field-aligned E(3)-equivariant path complex architecture for molecular energy, force, and future position prediction. EPiC lifts a molecular configuration into rank-0 atoms, rank-1 local pairs, rank-2 angle paths, and rank-3 torsion paths, and equips them with typed relations that explicitly encode pairwise, angular, proper-torsion, improper-torsion, selected five-body, and cross-rank interactions. Relation-specific invariant geometry is integrated with path complex message passing, while equivariant coordinate updates preserve translation, rotation, and reflection symmetries. The resulting backbone supports invariant energy prediction with conservative forces and direct equivariant position prediction. We establish the permutation and E(3) symmetry properties of EPiC and characterize the primitive interaction orders induced by its typed path relations. Experiments on MD17, rMD17, chemically diverse force field benchmarks, and molecular future position prediction demonstrate competitive performance, highlighting the benefit of making interaction order, atom roles, and geometric context explicit within a unified higher-order representation.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T13:30:37Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.16752v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.16752v1"
-    },
-    {
-      "id": "2612.16490v1",
-      "title": "Comparing approaches to deep learning in Fortran",
-      "authors": [
-        "Joseph G. Wallwork",
-        "Jack W. Atkinson",
-        "Milan Curcic",
-        "Thorsten Kurth",
-        "Helena Reid",
-        "Joana Rodrigues",
-        "Joshua Romero",
-        "Damian Rouson",
-        "Andrew E. Shao"
-      ],
-      "abstract": "Fortran is widely used for scientific computation in domains such as computational fluid dynamics, plasma physics, nuclear engineering, and weather and climate forecasting. Due to the recent explosion in both the maturity and accessibility of deep learning techniques, scientific model developers increasingly seek to embed deep learning functionality within their models. Until recently, this has been problematic for Fortran model developers because most deep learning libraries are written in Python, meaning that they must implement language inter-operation to expose this in their codes, implying a significant effort and a maintenance burden. Several solutions to this problem have arisen in the past five years, each taking different approaches, ranging from cross-language interfaces for existing tools, to pure Fortran deep learning implementations. In this paper, we conduct a comparison study between six such packages, highlighting relative strengths and weaknesses in different scenarios and demonstrating how to solve a simple problem in each framework. The aim is for this paper to guide the reader towards the package that is best suited for their particular needs and use case.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T10:16:10Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.16490v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.16490v1"
-    },
-    {
-      "id": "2612.16289v1",
-      "title": "ADFR-iSAE Framework for Advanced Persistent Threat (APT) Attack Detection",
-      "authors": [
-        "Gervais Hatungimana",
-        "Abdun Naser Mahmoodb",
-        "Mohammad Jabed Morshed Chowdhuryc"
-      ],
-      "abstract": "Advanced Persistent Threat campaigns continue to challenge cybersecurity programs. While researchers develop machine learning models to enhance defense, recent studies have revealed several limitations, including dependence on highfidelity experimental environments [1][2], limited cross-dataset generalizability [1][2]. Overlapping attack behaviours [3]. These limitations can hinder the reliability of NIDS models when deployed in diverse or previously unseen environments, affecting their generalisation and robustness. In this paper, we address these limitations by developing a new framework that relies exclusively on generalizable behavioural features, avoiding being bound to local environments and specific applications and traffic profiles to ensure a quality baseline. The framework integrates a novel Adaptive Flow Reconstruction (ADFR) technique that transforms network packets into bi-directional flows and an Inverse Stacked Autoencoder (iSAE) Deep Learning model. The framework was evaluated in different environments to assess its generalisation capability under cross-environment conditions, achieving macro-average results of 93.89% recall, 99.96% precision, 96.83% F1-score, and 0.0007 FPR in cross-environments. These results demonstrate the robustness of the proposed framework in detecting most malicious traffic while maintaining high precision and a very low false-positive rate. Compared with CICFlowMeter-based models, the ADFR technique alone improves recall by 60.49% and F1-score by 47.24%, demonstrating its potential for network traffic analysis. In addition, demonstrate how tools used in APT stages generate overlapping signals that may affect model robustness with the default class label. So, we developed an APT dataset with additional attack domain-related attributes that categorise flows by similar signals rather than just class labels and APT-stage activities.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T07:49:43Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.16289v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.16289v1"
-    },
-    {
-      "id": "2612.16205v1",
-      "title": "EEG-Based Four-Level Fear Classification: Protocol-Dependent Performance and Variability in Few-Trial Personalization",
-      "authors": [
-        "Masato Sugata",
-        "Ikuko Eguchi Yairi"
-      ],
-      "abstract": "Although electroencephalography (EEG)-based emotion recognition can achieve high classification performance, generalization to previously unseen trials and subjects remains challenging. The effectiveness and stability of personalization based on only a few trials also remain insufficiently understood. This study evaluated five deep learning models with distinct architectures using window-wise, trial-wise, and leave-one-subject-out (LOSO) cross-validation (CV) on 144 EEG trials from 28 participants. Fear levels were defined using valence, arousal, and dominance ratings from the Database for Emotion Analysis Using Physiological Signals (DEAP). We also conducted few-trial personalization for 16 target subjects by fine-tuning LOSO models with 1-3 calibration trials, measured calibration gains on matched test sets, and examined factors associated with calibration gain across subjects and calibration/test partitions. Macro-F1 scores ranged from 0.8989 to 0.9971 under window-wise CV but declined sharply to 0.2446-0.3667 across all models under trial-wise CV. LOSO CV also yielded low subject-averaged present-class Macro-F1 scores, ranging from 0.2857 to 0.3502. For few-trial personalization, the 1D-CNN and GIN-LSTM models showed positive mean calibration gains for all three calibration sizes. However, MLP showed negative mean calibration gains for all three calibration sizes. Calibration gains also varied substantially across target subjects and calibration/test partitions. The examined EEG feature-based distances showed no consistent association with calibration gain. In contrast, calibration gain was associated with calibration-set label composition for some models. These findings underscore the importance of verifying generalization using appropriate evaluation protocols and assessing the effectiveness and stability of few-trial personalization in EEG-based emotion recognition.",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T06:20:08Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.16205v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.16205v1"
-    },
-    {
-      "id": "2612.16160v1",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "authors": [
-        "Philine L. Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lucic",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Marie-Claire Höhne"
-      ],
-      "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC).",
-      "published": "December 10, 2026",
-      "published_raw": "2026-12-10T05:45:19Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.16160v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.16160v1"
-    },
-    {
-      "id": "2612.15847v1",
-      "title": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
-      "authors": [
-        "Mahdi Ebrahimi Kahou",
-        "Lilia Maliar"
-      ],
-      "abstract": "The optimal growth model with quasi-geometric discounting, as a dynamic game, has resisted reliable computation for a quarter century. We solve it with two ingredients, the best-response gradient and the spectral bias of neural networks. The equilibrium condition, a generalized Euler equation, contains the future self's marginal propensity to invest, the term that reflects the game between the selves. In minimizing the residual of this equation, the best-response gradient takes this term as given, as the current self does. It recovers the closed-form solution where one exists. Ordinary and Chebyshev polynomials and splines oscillate, while neural networks do not, due to their spectral bias. We show the same results hold in another dynamic game, the great fish war.",
-      "published": "December 09, 2026",
-      "published_raw": "2026-12-09T22:17:37Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.15847v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.15847v1"
-    },
-    {
-      "id": "2612.15196v1",
-      "title": "LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles",
-      "authors": [
-        "Cong Chi Nguyen",
-        "Tuan-Cuong Vuong",
-        "Mai Xuan Trang",
-        "Huan Vu",
-        "Vu-Duc Ngo",
-        "Thien Van Luong"
-      ],
-      "abstract": "In recent years, many machine learning and deep learning based intrusion detection systems (IDS) for Unmanned Aerial Vehicle (UAV) networks have been proposed. However, most of these models require large labeled datasets to achieve high performance and struggle to adapt to unseen threats. To address these challenges, our research introduces a novel approach by an instruction-tuned large language model (LLM) for UAV intrusion detection. To the best of our knowledge, this represents the first application of parameter-efficient instruction-tuning for multi-class attack classification on the real-world UAV-ID dataset. To achieve this, we serialize tabular network traffic data, which includes denial-of-service, Replay, Evil Twin, and false data injection threats into descriptive text prompts. These prompts are used to instruction-tune LLM, creating a novel LLM-IDS framework. The resulting LLM-IDS system shows strong data efficiency, achieving an 84.54% F1-score when fine-tuned on a limited training subset of 5,000 labeled samples drawn from the UAV-ID dataset. This performance significantly outperforms state-of-the-art (SOTA) machine learning-based baselines even when these baselines use twice the data. As such, our LLM-IDS establishes a new SOTA benchmark, highlighting the instruction-tuning paradigm for creating data-efficient IDS.",
-      "published": "December 09, 2026",
-      "published_raw": "2026-12-09T15:54:29Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.15196v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.15196v1"
-    },
-    {
-      "id": "2612.14865v1",
-      "title": "VFA: Variance-Feedback Accelerator",
-      "authors": [
-        "Sothea Has",
-        "Hiroshi Horii"
-      ],
-      "abstract": "Training neural networks efficiently while maintaining predictive performance remains a fundamental challenge in deep learning. In this work, we propose the Variance-Feedback Accelerator (VFA), a simple and lightweight approach designed to accelerate gradient-based training without replacing the underlying optimization algorithm. Unlike conventional methods that modify the optimizer itself, VFA acts as a plug-in accelerator that can be combined with existing optimizers, including stochastic gradient descent (SGD) and Adam. The proposed approach uses the temporal evolution of weight variances across network layers as a feedback signal to adaptively adjust the learning rate during training. By incorporating information from weight dynamics into the optimization process, VFA aims to improve training efficiency while preserving or even enhancing predictive performance. We conduct numerical experiments across different regression and classification tasks, neural network architectures, and optimization settings. The results show that VFA can accelerate the training of conventional optimizers by up to 11 times, as measured by the time required to reach 95% of the maximum validation performance achieved by the corresponding conventional optimizer, while maintaining high predictive performance and, in some cases, achieving improved final model performance. Moreover, VFA remains robust to weight initialization scales, accelerating training even with less favorable initializations. These findings highlight the potential of weight-variance feedback as a simple yet effective approach to accelerating neural network training across different optimization algorithms. Furthermore, VFA opens a promising direction for future research into more efficient optimization methods for large language models (LLMs), where reducing training time and computational costs remains a major challenge.",
-      "published": "December 09, 2026",
-      "published_raw": "2026-12-09T12:11:21Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.14865v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.14865v1"
+      "published_raw": "2026-12-11T07:13:52Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.19214v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.19214v1"
     }
   ]
 }
