@@ -1,7 +1,135 @@
 {
-  "last_updated": "2026-12-15T17:16:42.685440",
+  "last_updated": "2026-12-16T10:25:48.459191",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.24797v1",
+      "title": "A Novel Framework for Decentralized Hybrid Federated and Split Learning",
+      "authors": [
+        "Mohammed Elbamby",
+        "Fionn Mc Inerney",
+        "Dimitra Tsigkari"
+      ],
+      "abstract": "Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offload the processing task of a part to a helper, i.e., a computationally-powerful device. This allows clients with limited capabilities to participate in the training. When clients' resources are highly heterogeneous, hybrid federated and split learning (HFSL) supports both modes, i.e., Federated Learning (FL) or SL, while all models and model parts are aggregated in each round. In decentralized environments, i.e., in the absence of central entities such as helpers or an aggregator, several resource allocation challenges arise in HFSL. Specifically, given the network topology and available resources of the different devices, one needs to decide on the client-helper assignment and communication relays needed for aggregation. We propose a novel framework for decentralized HFSL that addresses these challenges. In particular, we formulate these problems and solve them using polynomial-time approximation algorithms. Our numerical evaluations of these algorithms across diverse network topologies and parameters reveal a near-optimal performance (at most 9% suboptimality) and a clear improvement over baselines.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T16:20:23Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.24797v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.24797v1"
+    },
+    {
+      "id": "2612.24395v1",
+      "title": "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition",
+      "authors": [
+        "Zeyu Tao",
+        "Jinxin Huang",
+        "Jianting Feng"
+      ],
+      "abstract": "Conventional statistical signal processing and modern deep learning are usually taught as two separate subjects, and the success of learned classifiers is often read as a refutation of the classical theory. We argue instead that they are two ways of choosing a probability model, and that the Fisher information is the single ruler by which both are measured. Read as an estimation statement it gives the Cramér--Rao inequality; read as a decision statement it gives the matched-filter separation $d'$ and the error $Q(d'/2)$; the two readings are the same quadratic form. The first road assumes the probability model: with Gaussian class-conditional densities the optimal detector is a fixed template, and the entire classifier is ten mean images and one covariance matrix. The second road learns the representation: cross-entropy training provably recovers the posterior, a single neuron recovers the matched filter, and the network reshapes the data until the same ruler reads a larger separation. We measure both roads with the same instrument on handwritten digits. The matched filter separates the $45$ class pairs by $d'=3.95$ on average and delivers $4.05\\%$ pairwise error against a predicted $3.97\\%$; a small convolutional network separates them by $d'=6.48$ and delivers $0.28\\%$ against a predicted $0.13\\%$---the same formula, read on a larger separation. The learned road succeeds by reshaping the representation; the classical road's ceiling is set by its assumed manifold. Finally we show how the ruler can be read inside a network, layer by layer: after training, the linear Fisher information reaching the output rises from $0.8\\%$ to $96.6\\%$ of the input value, and the estimator comes within $1.9\\%$ of the Bayes risk.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T12:43:12Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.24395v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.24395v1"
+    },
+    {
+      "id": "2612.24319v1",
+      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+      "authors": [
+        "Kexuan Zhang",
+        "Feini Huang",
+        "Paolo Frazzetto",
+        "Gustau Camps-Valls",
+        "Yang Tang",
+        "Juergen Kurths"
+      ],
+      "abstract": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T12:00:36Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.24319v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.24319v1"
+    },
+    {
+      "id": "2612.24085v1",
+      "title": "From Label Smoothing to Label Relaxation",
+      "authors": [
+        "Julian Lienen",
+        "Eyke Hüllermeier"
+      ],
+      "abstract": "Regularization of (deep) learning models can be realized at the model, loss, or data level. As a technique somewhere in-between loss and data, label smoothing turns deterministic class labels into probability distributions, for example by uniformly distributing a certain part of the probability mass over all classes. A predictive model is then trained on these distributions as targets, using cross-entropy as loss function. While this method has shown improved performance compared to non-smoothed cross-entropy, we argue that the use of a smoothed though still precise probability distribution as a target can be questioned from a theoretical perspective. As an alternative, we propose a generalized technique called label relaxation, in which the target is a set of probabilities represented in terms of an upper probability distribution. This leads to a genuine relaxation of the target instead of a distortion, thereby reducing the risk of incorporating an undesirable bias in the learning process. Methodically, label relaxation leads to the minimization of a novel type of loss function, for which we propose a suitable closed-form expression for model optimization. The effectiveness of the approach is demonstrated in an empirical study on image data.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T09:30:14Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.24085v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.24085v1"
+    },
+    {
+      "id": "2612.23790v1",
+      "title": "Uncertainty-Aware Reward Modeling for Partial Label Disambiguation",
+      "authors": [
+        "Jinfu Fan",
+        "Xiaowen Yan",
+        "Jiangnan Li",
+        "Xiaohui Zhong",
+        "Xueping Chen",
+        "Ziyi Liu",
+        "Linqing Huang",
+        "Min Gan"
+      ],
+      "abstract": "Partial Label Learning (PLL) addresses the challenging scenario where each training instance is associated with a set of candidate labels, among which only one is correct. Existing methods typically rely on heuristic disambiguation strategies or iterative label refinement, which are prone to error accumulation and often lack reliable uncertainty estimation. To address these limitations, we propose a novel uncertainty-aware reward modeling for partial label disambiguation (UA-PLL), which formulates label selection as a single-step decision-making problem under uncertainty. Specifically, we model the classifier as a Dirichlet-based policy network, enabling principled uncertainty quantification via evidential deep learning. Instead of performing deterministic label disambiguation, our method leverages an Actor-Critic architecture to adaptively select candidate labels for high-uncertainty instances through stochastic policies, thereby mitigating error propagation. To further guide the learning process, we design a unified reward mechanism that combines belief evolution, capturing information gains during prediction updates, and preference-aware evidence, which enforces consistency with partial label constraints while penalizing conflicting predictions. Furthermore, we introduce a KNN-based label refinement module that maximizes mutual information to exploit semantic correlations among instances, enhancing local structural consistency and improving robustness to noisy candidate labels. Finally, we provide theoretical analysis on convergence and bias reduction, and extensive experiments demonstrate the effectiveness and robustness of UA-PLL across diverse PLL scenarios.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T05:49:47Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.23790v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.23790v1"
+    },
+    {
+      "id": "2612.23696v1",
+      "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
+      "authors": [
+        "Geonhee Ryu",
+        "Hyunmin Lee",
+        "Hiromasa Funato",
+        "Masashi Yanagisawa",
+        "Staci J. Kim",
+        "Hyukpyo Hong",
+        "Dae Wook Kim"
+      ],
+      "abstract": "Biophysical systems often evolve under unknown time-varying influences. Learning such non-autonomous dynamics from limited and sparsely sampled observations is particularly challenging, as it requires not only reconstructing nonlinear state dynamics but also resolving how the dynamics themselves change over time. To address this challenge, we combine Koopman theory, which represents nonlinear dynamics as linear evolution in a function space, with hierarchical representation learning. The proposed method, Koopman Identification of Non-autonomous Dynamics (KIND), linearizes and then autonomizes the dynamics across state, Koopman, and latent spaces. This hierarchy yields interpretable low-dimensional representations of non-autonomous dynamics and reconstructs continuous trajectories from a single initial condition. This continuous reconstruction works even over time horizons beyond the training window, as KIND learns the underlying governing dynamics rather than merely interpolating between discrete measurements. We demonstrate the effectiveness of KIND on nonlinear and chaotic systems, including a non-autonomous Lorenz attractor, where it consistently achieves lower reconstruction errors than baseline methods. Finally, we apply KIND to mouse electroencephalography recordings across sleep-state transitions. KIND reveals pronounced non-autonomy during non-rapid eye movement (NREM)-to-REM transitions, which may serve as a macroscopic marker of the progressive shift in cortical activity toward occipital regions. This pattern is consistent across two independent cohorts, supporting its robustness to batch-related variability. Together, our work highlights the potential of combining the flexibility of deep learning with the physical interpretability of Koopman embeddings to characterize non-autonomous dynamics.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T04:13:29Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.23696v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.23696v1"
+    },
+    {
+      "id": "2612.23516v1",
+      "title": "Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling",
+      "authors": [
+        "Zhaobo Zheng",
+        "Navid Salami Pargoo",
+        "Kumar Akash",
+        "Teruhisa Misu"
+      ],
+      "abstract": "Can an individual's internal state be inferred in the absence of direct observation? This question is increasingly critical in multimodal interaction settings where privacy constraints, occlusion, or sensor failure render self-centric sensing unreliable or unavailable. In this paper, we introduce a novel task formulation for multimodal interaction analysis, termed human-as-a-sensor, in which the state of a target individual is inferred exclusively from the multimodal behavior of their teammates. We investigate this problem in the context of group collaboration, focusing on the estimation of individual engagement and emergent leadership. To address the inherent challenges of this setting, we propose a Latent Group State Model (LGSM), a structured framework that first encodes teammates' multimodal signals into a shared latent representation capturing group interaction dynamics, and subsequently performs target-conditioned inference. We evaluate the proposed formulation and model on a multimodal dataset of three-person teams. Our results demonstrate that LGSM significantly outperforms conventional machine learning, deep learning, and vision-language model baselines in the others-only setting. Analyses indicate that performance gains are most pronounced in interaction-dense segments, that multimodal fusion plays a critical role in improvements. Rather than substituting direct sensing, the proposed formulation offers a complementary paradigm for privacy-aware and robust multimodal interaction analysis in scenarios where direct observation is infeasible or intentionally restricted.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T01:02:22Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.23516v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.23516v1"
+    },
+    {
+      "id": "2612.23199v1",
+      "title": "Uncertainty-Aware Bone Age Assessment: Analysis of Conformal and Bayesian Methods",
+      "authors": [
+        "Nadide Bilge Doğan",
+        "Fuat Işıklan",
+        "Mümin Emir Soydal",
+        "Tufan Kumbasar",
+        "Ilkay Oksuz",
+        "Hazım Kemal Ekenel",
+        "Behçet Uğur Töreyin"
+      ],
+      "abstract": "Bone age assessment from pediatric hand radiographs is widely used to evaluate skeletal maturity; yet, most deep learning methods provide only point estimates without indicating their reliability. This limitation is critical in clinical and forensic settings, where incorrect but overconfident estimates can affect downstream decisions. In this work, we present a unified benchmark of uncertainty quantification methods for bone age regression on the RSNA Pediatric Bone Age dataset. We train multi-input models that combine hand radiographs with sex information and evaluate three backbones: EfficientNet-B3, ConvNeXtV2-Tiny, and ViT-B/16, allowing us to assess whether UQ performance is model-agnostic. We compare six uncertainty quantification strategies: vanilla conformal prediction (CP), kNN-based CP (kNN-CP), Random-Forest-based CP (RF-CP), conformalized quantile regression, Monte Carlo Dropout (MCD), and Bayesian Neural Networks (BNNs). Methods are benchmarked through quantitative evaluations of point prediction accuracy and uncertainty quantification metrics across multiple nominal coverage levels, together with a qualitative analysis of the resulting prediction intervals. EfficientNet-B3 achieves the highest prediction accuracy, while RF-CP consistently provides the best coverage-width trade-off by producing adaptive prediction intervals with reliable empirical coverage. Vanilla CP and kNN-CP remain competitive, whereas MCD tends to under-cover, and BNNs produce overly conservative intervals. The source code is available at https://github.com/bilgedogan/boneage_uncertainty .",
+      "published": "December 14, 2026",
+      "published_raw": "2026-12-14T19:12:28Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.23199v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.23199v1"
+    },
     {
       "id": "2612.22626v1",
       "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
@@ -182,149 +310,6 @@
       "published_raw": "2026-12-13T12:37:07Z",
       "pdf_link": "http://arxiv.org/pdf/2612.20710v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.20710v1"
-    },
-    {
-      "id": "2612.20682v1",
-      "title": "PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning",
-      "authors": [
-        "Ruofan Wu",
-        "Shangdao Li",
-        "Jae-Won Chung",
-        "Bhargava Gopireddy",
-        "Shlok Agarwal",
-        "Zephan Sanghani",
-        "Jeff J. Ma",
-        "Helen Ngo",
-        "Deepak Narayanan",
-        "Sachin Idgunji",
-        "Mosharaf Chowdhury"
-      ],
-      "abstract": "Modern AI workloads often hit GPU power limits before reaching peak compute throughput or memory bandwidth, forcing the GPU to throttle its clock frequency. In this regime, a kernel with fewer cycles is not necessarily faster; performance depends on both cycle count and operating frequency. Existing deep learning compilers and kernel libraries, however, take a cycle-centric view and optimize for cycle count alone. While cycle count is set by the slowest hardware compute and memory pipeline, power draw, which determines frequency, aggregates activity across all pipelines. As a result, cycle-centric approaches cannot reason about both and often pick kernels that are faster on paper but slower in practice. We present PinBeat, a power-centric kernel optimization and execution system. Its cycle-power cost model accounts for cycle count alongside average and transient power draw, letting an analytical planner optimize for actual execution time without costly on-device autotuning. PinBeat decouples kernel scheduling from operator computation and hardware details, enabling the planner to generalize across operators and GPU generations. After planning, a dynamic in-kernel scheduler executes the chosen plan while adapting at runtime to each GPU instance's physical SM layout. Compared to state-of-the-art libraries and compilers on NVIDIA GB200 and Rubin GPUs, PinBeat improves operator performance by 1.28x on average (up to 5.55x) and reduces end-to-end prefill latency by 1.17x on average (up to 1.42x).",
-      "published": "December 13, 2026",
-      "published_raw": "2026-12-13T11:45:31Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.20682v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.20682v1"
-    },
-    {
-      "id": "2612.20419v1",
-      "title": "Conditional Benefits of Pretraining for Seismic Monitoring: A Systematic Evaluation",
-      "authors": [
-        "Wang Xinghao",
-        "S. Mostafa Mousavi"
-      ],
-      "abstract": "Pretrained foundation models (PFMs) have outperformed conventional deep learning methods in many scientific fields owing to their generality across tasks and data, and the seismology community has begun to apply them to seismic monitoring. However, the contribution of pretraining itself has not yet been evaluated systematically and rigorously. Here we compare each pretrained model with its randomly initialized counterpart of the same architecture and with a no-backbone baseline, on the single-station tasks of phase picking, origin time estimation and epicentral distance estimation. The evaluation covers five adaptation methods, four data levels, and models pretrained on text, speech, time series and seismic waveforms. We find that the value of pretraining is conditional: it helps when downstream labels are scarce, the backbone is frozen, or the test data are out of distribution. With abundant in-distribution labels and a trainable backbone, a randomly initialized model can reach the same performance after adequate training. The same pattern holds across these pretraining modalities, and neither a larger model nor more pretraining leads to better downstream performance. Moreover, an unsuitable macro-architecture affects downstream performance far more than pretraining does, as in origin time estimation, which depends on bidirectional attention. We also find that the common practice of using one learning rate for all models and training them for a fixed step budget distorts the measured pretraining gain. For instance, in more than one third of the settings, the conclusion drawn at an early fixed step differs from the one at convergence. Our results indicate that future seismic foundation models should target low-label transfer and out-of-distribution generalization, adopt an architecture suited to the monitoring tasks, and be validated through strictly controlled comparisons.",
-      "published": "December 13, 2026",
-      "published_raw": "2026-12-13T04:45:38Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.20419v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.20419v1"
-    },
-    {
-      "id": "2612.20243v1",
-      "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
-      "authors": [
-        "Greg Bisbjerg",
-        "Lauren Dominello",
-        "Patrick Li",
-        "Douglas McDonough",
-        "Steven Qian",
-        "Alhassan S. Yasin"
-      ],
-      "abstract": "Intraoperative ultrasound (ioUS) is an inexpensive, real-time alternative to intraoperative MRI for guiding glioma resection, but its images are noisy, contain artifacts, and offer low contrast between healthy and tumorous tissue, which makes automated tumor delineation challenging. Prior work on the Brain Tumor Intraoperative Ultrasound (BraTioUS) dataset has shown that deep learning can segment gliomas in ioUS, reaching a median Dice similarity coefficient (DSC) of 0.90 with nnU-Net. In this study we evaluate three state-of-the-art architectures, YOLO26, nnU-Net, and MedSAM2, on BraTioUS under a patient-level split and investigate model chaining, in which YOLO26 first localizes each tumor with a bounding box that is then used either to prompt MedSAM2 or to crop the input to nnU-Net. Chaining raised the mean DSC of MedSAM2 from 0.572 to 0.908, and its median DSC of 0.939 is 0.039 above the published baseline. A five-fold nnU-Net ensemble reached a median DSC of 0.959 on full images and 0.933 when chained with YOLO26, and nnU-Net trained on cropped images reached its best epoch at epoch 77 instead of 930. The assembled YOLO26, nnU-Net pipeline segments a full image in 1.054 s on average, with YOLO26 and nnU-Net inference taking only 0.051 s and 0.067 s respectively, indicating that model chaining is a viable route to real-time glioma segmentation from ioUS alone.",
-      "published": "December 12, 2026",
-      "published_raw": "2026-12-12T21:02:55Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.20243v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.20243v1"
-    },
-    {
-      "id": "2612.19817v1",
-      "title": "CoastCast: An AI Surrogate for Coastal Storm Surge and Water Level Prediction",
-      "authors": [
-        "Saiful Islam",
-        "Zelin Xu",
-        "Maitane Olabarrieta",
-        "Zhe Jiang",
-        "Atieh Alipour",
-        "Saeed Moghimi",
-        "Soroosh Mani"
-      ],
-      "abstract": "Storm surge and resulting rise in water level are primary contributors to coastal flooding during hurricanes and other extreme weather events, making accurate multi-day forecasting of both critical for flood warning and emergency management. While coastal numerical models provide physically rigorous predictions, their high computational cost limits real-time forecasting and large-scale scenario analysis. Recent deep learning surrogates offer improved time efficiency but remain constrained by limited training data (storm events are rare) and short forecast horizons. To address these limitations, we present CoastCast, a deep learning surrogate trained on eight NVIDIA B200 GPUs over 40 years of NOAA Coastal Ocean Reanalysis (CORA) data in the northeastern U.S. and Atlantic Ocean. Given the initial ocean state and future atmospheric and astronomical forcings together with coastal boundary conditions, CoastCast forecasts hourly water levels over multi-day horizons. Built upon a spatiotemporal window-attention architecture, the model captures both local coastal variability and long-range dependencies across space and time. Extensive experimental evaluations in a 2-year test period show that CoastCast achieves overall RMSEs of 0.008m for storm surge and 0.019m for water level in hindcast mode. It produces a full 132-hour forecast in 4.5 seconds on a single NVIDIA B200 GPU. We also conduct case studies on eight events, evaluating performance at key NOAA gauge locations in coastal areas vulnerable to storm surge.",
-      "published": "December 12, 2026",
-      "published_raw": "2026-12-12T10:07:24Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.19817v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.19817v1"
-    },
-    {
-      "id": "2612.18874v1",
-      "title": "Fully autonomous tuning of a modular spin qubit tile",
-      "authors": [
-        "Cornelius Carlsson",
-        "Federico Poggiali",
-        "Asser Elsayed",
-        "Barnaby van Straaten",
-        "Damien Crielaard",
-        "Lucas E. A. Stehouwer",
-        "Menno Veldhorst",
-        "Giordano Scappucci",
-        "Natalia Ares"
-      ],
-      "abstract": "Scaling spin-based quantum processors requires statistical insight into qubit performance. Quantifying this performance, which depends intricately on the host material and fabrication processes, necessitates the measurement of large ensembles of quantum devices. Repeated manual measurements, however, are time-consuming and not amenable to fast feedback cycles. Here, we alleviate this bottleneck by introducing a fully autonomous tuning pipeline for existing crossbar chips designed to benchmark semiconductor spin qubits. Using classical computer vision methods, deep learning, and Bayesian optimisation, our pipeline autonomously tunes up a singlet-triplet qubit and a pair of Loss-DiVincenzo qubits. In demonstrating this, we establish the machine learning tools toward high-throughput spin qubit characterisation, providing a route to the accelerated development of quantum computing platforms.",
-      "published": "December 11, 2026",
-      "published_raw": "2026-12-11T17:26:24Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.18874v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.18874v1"
-    },
-    {
-      "id": "2612.18757v1",
-      "title": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
-      "authors": [
-        "Ada Nuévalos-Gadea",
-        "Yolanda Vives-Gilabert",
-        "José V. Bagán",
-        "José D. Martín-Guerrero"
-      ],
-      "abstract": "Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost exclusively on additive Gaussian noise; we investigate whether quantum noise, traditionally viewed as an obstacle in current quantum computers, can serve as a physically motivated degradation mechanism for generative synthesis. We introduce a quantum-inspired diffusion model whose forward process simulates a pixelwise single-qubit depolarizing channel, and compare it with a Gaussian baseline on oral cancer images. Because this corruption is discrete, stochastic and pixel-dependent, it lacks a separable additive residual, so standard Gaussian samplers do not apply; we therefore adapt two restoration algorithms from the Cold Diffusion framework for the reverse process. To address data scarcity, both models use the same U-Net backbone, pre-trained on 6,266 general intraoral images and fine-tuned on 517 photographs of oral squamous cell carcinoma from 337 patients. Performance is assessed with Fréchet Inception Distance (FID), Kernel Inception Distance (KID) and CLIP Maximum Mean Discrepancy (CMMD) under bootstrap resampling, complemented by qualitative inspection. The classical model obtains better scores on all three metrics (test FID 199.2 vs. 232.0). Nevertheless, the quantum-inspired model resolves the reverse trajectory and generates structurally coherent and chromatically consistent samples in a real, heterogeneous clinical domain, while requiring fewer reverse-process evaluations (1.85 s vs. 3.8 s per image). Since quantum computers are inherently noisy, this forward process is a natural fit for quantum hardware. These results support depolarizing-channel corruption as a viable degradation mechanism for diffusion-style generation in data-scarce medical imaging.",
-      "published": "December 11, 2026",
-      "published_raw": "2026-12-11T16:14:49Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.18757v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.18757v1"
-    },
-    {
-      "id": "2612.18701v1",
-      "title": "OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution",
-      "authors": [
-        "Qingyang Lucas Fang"
-      ],
-      "abstract": "Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, instruction scheduling, and machine-code generation to NVIDIA's closed-source \\texttt{ptxas} assembler. \\textbf{OpenAssembler} is an open-source native compiler (currently support SM80 (NVIDIA A100)) and runtime that eliminates \\texttt{ptxas}, Triton, TorchInductor, and cuBLAS fallbacks from GPU code execution: every instruction executed on the GPU is generated, scheduled, and encoded as 128-bit SM80 SASS by OpenAssembler, spliced into a donor ELF cubin container, and verified by an ownership audit. In brief, OpenAssembler is designed to compile and run your customized ML repository with at least $20\\%$ speed-up comparing to Triton and Inductor. To construct a sound SM80 backend without vendor ISA documentation, we perform systematic black-box recovery across 13,800 observed instruction records (627 templates) and 136 bit-flip fuzzing seeds (17,408 binary mutations). Controlled A100 microbenchmarks measure scalar fixed-pipe latencies (4, 5, and 13 cycles across 42 instruction pairs), clocked \\texttt{HMMA} throughput, six hardware-only concurrency and numeric hazards invisible to functional emulators, and a bit-exact 1,024/1,024-lane tensor-core nominal-exponent accumulation model. On top of this substrate, OpenAssembler applies Z3-proved 32-bit constant integer division, pressure-aware aligned register allocation and spilling, shape-general FP32 model kernels, a stage-pair FP16/BF16 tensor GEMM pipeline with 42 audited (34 nonbaseline, 8 retained) exact shape policies yielding $1.033\\text{--}2.460\\times$ speedups over its own reference, and per-phase/whole-step CUDA-graph replay (cutting \\texttt{causal decoder small} forward host enqueue from $429\\,μ\\text{s}$ to $52\\,μ\\text{s}$). ... see full abstract in paper",
-      "published": "December 11, 2026",
-      "published_raw": "2026-12-11T15:37:48Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.18701v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.18701v1"
-    },
-    {
-      "id": "2612.19214v1",
-      "title": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
-      "authors": [
-        "Sachin Saud",
-        "Tulsi Shrestha",
-        "Bipin Shrestha",
-        "Upendra Gautam",
-        "Rabin Kunwar",
-        "Susil Chhetri",
-        "Rachit Rijal",
-        "Brajesh Yadav",
-        "Saugat Kafley",
-        "Rujal Acharya",
-        "Shuvangi Adhikari",
-        "Romik Gosai",
-        "Ken Igeta",
-        "Akio Tanaka",
-        "Amit Regmi"
-      ],
-      "abstract": "Cold forging simulation relies on nonlinear FEM to capture large plastic deformations and high contact pressures, but adaptive remeshing breaks the node correspondence that standard sequence models require. We address this by projecting FEM output at every timestep onto a fixed 512 x 512 Eulerian grid via Delaunay triangulation with adaptive alpha-shape filtering and exact barycentric interpolation, converting each remeshed simulation into a temporally consistent spatial sequence. On this representation, we train two independent Transolver-based models on cold forging trajectories generated in ANSYS: a node-type model that predicts the binary metal/air activity mask, and a stress model that predicts the equivalent von Mises stress field. We present a framework that combines fixed-grid projection of an adaptively remeshed simulation with a two-model decomposition treating boundary evolution and stress evolution as separate prediction problems. For cold forging surrogates, this combination has not appeared in prior work to our knowledge. Prior to full model coupling, isolated autoregressive rollouts demonstrate that both models are highly stable: the node-type model sustains IoU above 0.99 across all 2000 simulation timesteps, and the stress model exhibits bounded MAE drift under 2% of peak observed stress with R^2 value of 0.924. When coupled in full cascade, this stability does not transfer, and the joint rollout degrades within the earlier time steps. We identify this coupled autoregressive instability as the central open problem from this work and outline directions for follow-up investigation.",
-      "published": "December 11, 2026",
-      "published_raw": "2026-12-11T07:13:52Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.19214v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.19214v1"
     }
   ]
 }
