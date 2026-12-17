@@ -1,7 +1,48 @@
 {
-  "last_updated": "2026-12-16T10:25:48.459191",
+  "last_updated": "2026-12-17T03:41:20.747978",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.25667v1",
+      "title": "MITE: Mutual Information Tracking with Event Cameras",
+      "authors": [
+        "David Dirnfeld",
+        "Xiangdong Xie",
+        "Erik Learned-Miller"
+      ],
+      "abstract": "Event cameras are neuromorphic vision devices whose popularity and applications are growing rapidly. Important capabilities include high speed response, low data bandwidth, and high dynamic range, making them ideal for many downstream applications like SLAM and robot navigation. We present a new low-level event camera tracking algorithm, MITE, based on the mutual information between events in a short time window and the spatial brightness gradients of a target patch. We further introduce eMITE, an event-only variant that eliminates the need for intensity frames altogether. Our information theoretic analysis of MITE shows that our novel loss function is strictly more informative than the one used in a popular previous method. We set a new state-of-the-art in accuracy that far exceeds all non-deep learning algorithms, and even outperforms recent deep learning competitors. In addition to superior accuracy, it matches the speed of the fastest available methods. Finally, we provide extensive ablations demonstrating the factors that affect performance.",
+      "published": "December 16, 2026",
+      "published_raw": "2026-12-16T00:13:59Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.25667v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.25667v1"
+    },
+    {
+      "id": "2612.25563v1",
+      "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+      "authors": [
+        "Markus Hisch",
+        "Yi Ren",
+        "Yarin Gal",
+        "Lin Li"
+      ],
+      "abstract": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon and derive a mitigation for the special case of LoRA fine-tuning. In a first-order approximation of fine-tuning dynamics, gradient steps on potentially harmful training examples change the probability of obtaining an aligned response to any other prompt. This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces. Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful training examples.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T22:17:14Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.25563v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.25563v1"
+    },
+    {
+      "id": "2612.25547v1",
+      "title": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+      "authors": [
+        "Subrato Bharati"
+      ],
+      "abstract": "This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This technology will assist patients with motor disabilities, support rehabilitation and diagnosis, and open the path to future human-computer interactions. This paper presents a comprehensive comparative analysis of six different models with the combination of deep learning and traditional machine learning models within a unified processing framework, covering CNN, LSTM, EEGNet, hybrid CNN-LSTM, Random Forest, and SVM models. Extensive experiments on motor-imagery EEG data demonstrate that the hybrid CNN-LSTM achieves superior performance, outperforming all other models in terms of all evaluation metrics. A detailed quantitative and qualitative analysis is performed based on confusion matrices, class-wise error rates, misclassification trends, calibration curves, feature-importance analysis, and model interpretability, providing a robust understanding of model behavior and reliability. This paper also demonstrates a rigorous evaluation pipeline and interpretability-driven insights. Finally, we deploy a FastAPI pipeline to observe reproducibility and compare the testing results of the API with those obtained without the API for all six models used.",
+      "published": "December 15, 2026",
+      "published_raw": "2026-12-15T22:00:47Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.25547v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.25547v1"
+    },
     {
       "id": "2612.24797v1",
       "title": "A Novel Framework for Decentralized Hybrid Federated and Split Learning",
@@ -265,51 +306,6 @@
       "published_raw": "2026-12-14T04:16:32Z",
       "pdf_link": "http://arxiv.org/pdf/2612.21457v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.21457v1"
-    },
-    {
-      "id": "2612.21404v1",
-      "title": "Constraint-Guided Training Control: Hierarchical Constraints and Feedback Cooling for Stabilizing Multi-Objective Co-Learning",
-      "authors": [
-        "Yao Zeng",
-        "Zhuo Li",
-        "Mengfei Wang",
-        "Qiang Sun",
-        "Shangbo Du",
-        "Ruipeng Zhang",
-        "Yuehua Li"
-      ],
-      "abstract": "Integrating physical laws into deep learning offers a powerful paradigm for scientifically consistent modeling; however, in supervised settings, enforcing these constraints via physical residuals often introduces stiff gradients that destabilize optimization and drive predictions toward trivial low-magnitude solutions on complex geometries. Existing multi-objective strategies generally perform passive balancing -- mitigating local gradient conflicts without constraining the cumulative, long-horizon influence of auxiliary objectives. To address this limitation, we propose Constraint-Guided Training Control (CGTC), a lightweight training-time controller for robust physics-regularized learning. CGTC combines a supervision-centered safe-cone guard with log-domain feedback and event-triggered corrective actions to regulate both step-level auxiliary influence and long-horizon residual pressure. Extensive experiments on the public Aneumo benchmark against eleven representative PINN optimization and multi-objective learning baselines demonstrate that CGTC effectively prevents flow-field collapse while substantially improving tail-sensitive physical consistency. Across different point-cloud architectures and evaluation settings, CGTC further preserves predictive fidelity and maintains a stable, cost-effective physics-accuracy trade-off. We release our code at https://github.com/AI4Rad-SSPH/CGTC",
-      "published": "December 14, 2026",
-      "published_raw": "2026-12-14T03:14:19Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.21404v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.21404v1"
-    },
-    {
-      "id": "2612.21183v1",
-      "title": "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints",
-      "authors": [
-        "Mohammad Abdul Baseer",
-        "James Mandy",
-        "Prashant Kumar",
-        "Erick Giovani Sperandio Nascimento"
-      ],
-      "abstract": "Accurately forecasting wind power remains challenging, particularly for models that do not incorporate physical constraints. This study introduces a Physics-Informed Transformer Neural Network for Wind (PIT-Wind) that embeds the fundamental wind power equation into a Deep Learning (DL) framework through a data-driven power coefficient (Cp) in the loss function. Physical consistency is evaluated using the ideal gas relationship between pressure and temperature to assess whether predicted power, wind speed and air density align with expected physical behaviour. To assess generalisability, the model is trained on one turbine and tested on an independent turbine. PIT-Wind outperforms a standard Transformer, achieving an average Mean Absolute Error (MAE) of 283.396, Mean Square Error (MSE) of 159435, Root Mean Square Error (RMSE) of 395.482, Pearson R of 0.718, Fac2 of 0.530 and R-squared (R2) of 0.472 across a 6-hour prediction horizon. Statistical tests (Kruskal-Wallis, p = 7.182e-17; Wilcoxon, p-value below 0.001) confirm significant performance differences. Interpretability analysis using SHapley Additive exPlanations (SHAP) identifies wind speed, rotor speed and ambient temperature as the dominant predictors, consistent with physical principles. The Shapiro-Wilk test indicates non-normal residual distributions for both models, highlighting the complexity of multi-step forecasting. Computational efficiency and uncertainty quantification using 95% confidence and prediction intervals (CIs and PIs) further support model trustworthiness and robustness. The proposed PIT-Wind delivers more accurate, interpretable and physically consistent wind power forecasts for reliable grid integration.",
-      "published": "December 13, 2026",
-      "published_raw": "2026-12-13T21:42:02Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.21183v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.21183v1"
-    },
-    {
-      "id": "2612.20710v1",
-      "title": "Self-supervised deep learning methods for medical image analysis",
-      "authors": [
-        "Aiham Taleb"
-      ],
-      "abstract": "Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically relevant use cases. Self-supervised representation learning offers a pertinent solution: it leverages unlabeled data to acquire generic features, enabling downstream tasks to be solved with fewer annotations. Nevertheless, medical images present unique challenges for existing self-supervised approaches, which this thesis addresses: (i) they are multimodal, with modalities such as MRI and CT that are heterogeneous in nature and imbalanced in quantity; (ii) they are often 3D rather than 2D; (iii) disease patterns are numerous and follow a long-tail distribution, so fusing knowledge from other modalities, such as genomics or clinical data, is often essential to capture disease traits comprehensively; and (iv) they usually exhibit more uniform color density distributions than natural images, e.g. dental X-rays. Our proposed self-supervised methods meet these challenges while significantly reducing annotation requirements. We evaluate our methods on a wide array of medical imaging applications and tasks. The results demonstrate gains in both annotation efficiency and performance, with our methods outperforming many approaches from the literature. When fused with genetic modalities, they also enable cross-modal interpretability. This thesis shows not only that self-supervised learning can mitigate manual annotation costs, but also how to better utilize it in medical imaging, helping extend deep learning to clinical scenarios.",
-      "published": "December 13, 2026",
-      "published_raw": "2026-12-13T12:37:07Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.20710v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.20710v1"
     }
   ]
 }
