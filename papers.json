@@ -1,7 +1,85 @@
 {
-  "last_updated": "2026-12-18T02:55:22.899485",
+  "last_updated": "2026-12-19T02:51:49.948228",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.29033v1",
+      "title": "HyperBeam: Codebook-based beamforming for NextG networks",
+      "authors": [
+        "Drake Lovelady",
+        "Zaid Aljerme",
+        "Benjamin Scott",
+        "Tajana Rosing",
+        "Flavio Ponzina"
+      ],
+      "abstract": "Beamforming is a key control function in NextG terrestrial and non-terrestrial networks, but existing neural beam management methods can be costly for edge and on-board platforms due to their latency, memory traffic, and inference-energy demands. This paper presents HyperBeam, a Hyperdimensional Computing (HDC) framework for digital codebook-based beamforming. HyperBeam encodes radar, channel, or communication features into high-dimensional vectors using Fourier feature encoding, learns beam-class prototypes, and performs beam selection through associative search over the learned codebook representations. We evaluate HyperBeam on terrestrial 6G and satellite beamforming datasets and compare it against MLP, CNN, LSTM, and transformer-based baselines. Experimental results on three datasets show that HyperBeam achieves an average top-1 accuracy within 2% of the strongest deep-learning baseline while improving average top-5 accuracy by more than 1%, requiring only 132 KB and improving CPU/GPU beam-decision latency by 28-2,465x. Despite occasional beam-index errors, HyperBeam incurs only 0.097 b/s/Hz average rate loss, in line with the strongest neural baselines. We further demonstrate the accelerator compatibility of HyperBeam by mapping its complete inference graph to the Qualcomm Snapdragon X Elite Hexagon NPU through ONNX/QNN, achieving 53 us inference latency without CPU fallback. These results demonstrate that the regular vector operations underlying HDC are well suited to commercial inference-oriented accelerators for real-time edge beamforming.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T16:08:43Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.29033v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.29033v1"
+    },
+    {
+      "id": "2612.28650v1",
+      "title": "Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds",
+      "authors": [
+        "Mao Yokoyama",
+        "Minato Akahori",
+        "Tetsuo Okada",
+        "Yasumi Kawamura",
+        "Ginga Hayakawa"
+      ],
+      "abstract": "Accurate estimation of the stress concentration factor (SCF) at weld toes is essential for fatigue assessment of welded structures, but the weld toe radius is difficult to measure reliably. In previous work, the authors proposed a Late-Fusion PointNet that predicts the SCF of cruciform joints directly from cross-section point clouds, trained on 100,000 FEM samples (R2 = 0.998 on noise-free data). This paper examines whether such an end-to-end model still works under the measurement noise of smartphone-based 3D scanning. Gaussian noise with standard deviations of 0.05, 0.1, and 0.2 mm is added to the profile heights, and each level is evaluated by Monte Carlo simulation with 100 noise realizations. The model trained only on clean data collapses even at the smallest level (mean trial R2 = -3.4 at 0.05 mm). Noise-augmented training with the noise level drawn per sample from U[0, 0.2] mm restores R2 to 0.858/0.726/0.543 at the three levels and keeps an R2 of 0.963 on clean data; it also generalizes across noise levels better than fixed-level augmentation. A companion study using a convolutional encoder instead of the PointNet encoder shows that augmentation helps a 0.1 mm sampling pitch far more than a 0.25 mm pitch. The results give quantitative guidance on how accurate the measurement must be for smartphone-based SCF estimation.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T13:26:00Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.28650v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.28650v1"
+    },
+    {
+      "id": "2612.28421v1",
+      "title": "Optimizing Classical Multiresolution B-Spline Registration for Large Respiratory Motion in Lung CT (Learn2Breath)",
+      "authors": [
+        "Hengjie Liu",
+        "Chushu Shen",
+        "Xinyi Fu",
+        "Ke Sheng"
+      ],
+      "abstract": "We present our solution to Learn2Breath, the lung CT registration challenge at Learn2Reg 2026. Our team placed second among 16 teams in the final test phase. Our solution is a straightforward reimplementation of classical multiresolution B-spline registration in PyTorch with GPU acceleration. We used CT intensities alone, without segmentation masks or trained segmentation models. To accommodate large respiratory motion, we optimized the B-spline control points over a five-level image pyramid. To reduce folding, we introduced a non-diffeomorphic volume (NDV) penalty during the final 100 optimization steps. We accelerated registration through convergence-based early stopping, caching of image statistics, and an efficient implementation of the NDV loss using tensor slicing. Our code is available at https://github.com/HengjieLiu/RightPriorDIR. We further share two lessons we learned about evaluating deformable image registration. First, like weakly supervised deep learning methods, optimization-based methods can leverage segmentation labels to achieve high Dice scores. When segmentation labels are unavailable at test time, one can simply train a segmentation network and use its predictions to guide registration. We recommend matching the level of supervision when comparing learning-based and optimization-based methods. We also highlight the risk of circular validation when the same labels are used to guide and evaluate registration, and recommend keeping reference validation labels private. Second, we found that the folding rate and NDV are relatively easy to suppress through targeted loss functions or postprocessing. In our experiments, as few as 20 refinement steps brought both metrics close to zero. However, a fold-free deformation can still exhibit substantial anatomical distortion. How best to evaluate the anatomical plausibility of such deformations remains an open question.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T11:19:08Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.28421v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.28421v1"
+    },
+    {
+      "id": "2612.28179v1",
+      "title": "Compressive Phase-prior Representation for High-fidelity Diffractive Optical Processing",
+      "authors": [
+        "Nanxing Chen",
+        "Yuxiang Sun",
+        "Shuo Wang",
+        "Geyang Qu",
+        "Qingbo Yang",
+        "Kairui Cao",
+        "Jingtian Hu"
+      ],
+      "abstract": "Diffractive optical networks are emerging as versatile wavefront processing tools with applications including computational imaging and machine vision. However, their design by deep-learning-based optimization suffers from slow convergence as the model grows in size because of the massive design space, leading to compromised performances. This paper reports fast, effective optimization of diffractive processors using highly compressive layer representations developed from physics-guided principles, enabling high-fidelity and parameter-efficient designs. Instead of pixel-wise representations, we significantly reduced the parameter space of optimization by representing the phase-modulation layers with the low-order terms inspired by Zernike polynomials. Compared to conventional diffractive networks, the method realized all-optical sparse-point reconstruction using 99% fewer trainable parameters while retaining more than 70% of the baseline performance. We further demonstrated extraordinary wavefront shaping in design tasks ranging from phase-only holography (SSIM up to 0.81) and structured-light generation (modal purity of up to 99.8%). Experiments further validated the machine-learning and wavefront-shaping abilities of the diffractive chip designed by the compressive approach. Overall, our physically-guided training approach provided a fast, effective design technique of optical processors for versatile wavefront control.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T08:31:40Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.28179v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.28179v1"
+    },
+    {
+      "id": "2612.27849v1",
+      "title": "Consensus-Anchored Expansion for Noise-Resilient Re-ranking",
+      "authors": [
+        "Nischal Subedi",
+        "Cencheng Shen"
+      ],
+      "abstract": "Dense retrievers bridge vocabulary gaps but suffer from semantic drift, ranking topically similar passages that are not actually relevant to the query. Sparse retrievers like BM25 are generally less prone to such false positives but miss paraphrases. We observe that these failure modes are complementary, with relevant passages concentrated in regions where both retrievers score highly, while single-retriever confidence proves unreliable. Building on this insight, we propose AgreRank, a re-ranking method that leverages sparse-dense consensus for query expansion. AgreRank identifies anchor documents where both retrievers agree, expands the query through these verified anchors, and applies geometric gating to suppress drift from the original intent. On TREC Deep Learning 2021 and 2022, AgreRank improves over Dense+CE by 3.4-5.7% and over RRF+CE by 3.7-5.6% with the same retrieval and reranking models, achieving nDCG@10 of 0.706 and 0.627 with a lightweight 33M-parameter cross-encoder. These gains require no additional parameters or training, demonstrating that more effective use of retrieval signals offers a practical alternative to model scaling. This extended version adds a statistical analysis of sparse and dense agreement. We express consensus seeding as a joint upper-tail event of the empirical copula of the two retrievers and show that its enrichment for relevance factors into two likelihood ratios and a ratio of class-conditional dependences. We prove that selecting the candidate pool with one retriever attenuates the evidence that retriever carries within the pool, which accounts for the weaker enrichment observed on TREC than on a diagnostic corpus. We also bound the enrichment under the non-random missingness of TREC relevance judgments, and we relate the expansion and fusion steps to contaminated-mean estimation, von Mises-Fisher shrinkage and forecast combination.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T03:46:38Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.27849v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.27849v1"
+    },
     {
       "id": "2612.27718v1",
       "title": "Structured Brain-to-Image Decoding via Manifold Alignment",
@@ -229,85 +307,6 @@
       "published_raw": "2026-12-15T05:49:47Z",
       "pdf_link": "http://arxiv.org/pdf/2612.23790v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.23790v1"
-    },
-    {
-      "id": "2612.23696v1",
-      "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
-      "authors": [
-        "Geonhee Ryu",
-        "Hyunmin Lee",
-        "Hiromasa Funato",
-        "Masashi Yanagisawa",
-        "Staci J. Kim",
-        "Hyukpyo Hong",
-        "Dae Wook Kim"
-      ],
-      "abstract": "Biophysical systems often evolve under unknown time-varying influences. Learning such non-autonomous dynamics from limited and sparsely sampled observations is particularly challenging, as it requires not only reconstructing nonlinear state dynamics but also resolving how the dynamics themselves change over time. To address this challenge, we combine Koopman theory, which represents nonlinear dynamics as linear evolution in a function space, with hierarchical representation learning. The proposed method, Koopman Identification of Non-autonomous Dynamics (KIND), linearizes and then autonomizes the dynamics across state, Koopman, and latent spaces. This hierarchy yields interpretable low-dimensional representations of non-autonomous dynamics and reconstructs continuous trajectories from a single initial condition. This continuous reconstruction works even over time horizons beyond the training window, as KIND learns the underlying governing dynamics rather than merely interpolating between discrete measurements. We demonstrate the effectiveness of KIND on nonlinear and chaotic systems, including a non-autonomous Lorenz attractor, where it consistently achieves lower reconstruction errors than baseline methods. Finally, we apply KIND to mouse electroencephalography recordings across sleep-state transitions. KIND reveals pronounced non-autonomy during non-rapid eye movement (NREM)-to-REM transitions, which may serve as a macroscopic marker of the progressive shift in cortical activity toward occipital regions. This pattern is consistent across two independent cohorts, supporting its robustness to batch-related variability. Together, our work highlights the potential of combining the flexibility of deep learning with the physical interpretability of Koopman embeddings to characterize non-autonomous dynamics.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T04:13:29Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.23696v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.23696v1"
-    },
-    {
-      "id": "2612.23516v1",
-      "title": "Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling",
-      "authors": [
-        "Zhaobo Zheng",
-        "Navid Salami Pargoo",
-        "Kumar Akash",
-        "Teruhisa Misu"
-      ],
-      "abstract": "Can an individual's internal state be inferred in the absence of direct observation? This question is increasingly critical in multimodal interaction settings where privacy constraints, occlusion, or sensor failure render self-centric sensing unreliable or unavailable. In this paper, we introduce a novel task formulation for multimodal interaction analysis, termed human-as-a-sensor, in which the state of a target individual is inferred exclusively from the multimodal behavior of their teammates. We investigate this problem in the context of group collaboration, focusing on the estimation of individual engagement and emergent leadership. To address the inherent challenges of this setting, we propose a Latent Group State Model (LGSM), a structured framework that first encodes teammates' multimodal signals into a shared latent representation capturing group interaction dynamics, and subsequently performs target-conditioned inference. We evaluate the proposed formulation and model on a multimodal dataset of three-person teams. Our results demonstrate that LGSM significantly outperforms conventional machine learning, deep learning, and vision-language model baselines in the others-only setting. Analyses indicate that performance gains are most pronounced in interaction-dense segments, that multimodal fusion plays a critical role in improvements. Rather than substituting direct sensing, the proposed formulation offers a complementary paradigm for privacy-aware and robust multimodal interaction analysis in scenarios where direct observation is infeasible or intentionally restricted.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T01:02:22Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.23516v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.23516v1"
-    },
-    {
-      "id": "2612.23199v1",
-      "title": "Uncertainty-Aware Bone Age Assessment: Analysis of Conformal and Bayesian Methods",
-      "authors": [
-        "Nadide Bilge Doğan",
-        "Fuat Işıklan",
-        "Mümin Emir Soydal",
-        "Tufan Kumbasar",
-        "Ilkay Oksuz",
-        "Hazım Kemal Ekenel",
-        "Behçet Uğur Töreyin"
-      ],
-      "abstract": "Bone age assessment from pediatric hand radiographs is widely used to evaluate skeletal maturity; yet, most deep learning methods provide only point estimates without indicating their reliability. This limitation is critical in clinical and forensic settings, where incorrect but overconfident estimates can affect downstream decisions. In this work, we present a unified benchmark of uncertainty quantification methods for bone age regression on the RSNA Pediatric Bone Age dataset. We train multi-input models that combine hand radiographs with sex information and evaluate three backbones: EfficientNet-B3, ConvNeXtV2-Tiny, and ViT-B/16, allowing us to assess whether UQ performance is model-agnostic. We compare six uncertainty quantification strategies: vanilla conformal prediction (CP), kNN-based CP (kNN-CP), Random-Forest-based CP (RF-CP), conformalized quantile regression, Monte Carlo Dropout (MCD), and Bayesian Neural Networks (BNNs). Methods are benchmarked through quantitative evaluations of point prediction accuracy and uncertainty quantification metrics across multiple nominal coverage levels, together with a qualitative analysis of the resulting prediction intervals. EfficientNet-B3 achieves the highest prediction accuracy, while RF-CP consistently provides the best coverage-width trade-off by producing adaptive prediction intervals with reliable empirical coverage. Vanilla CP and kNN-CP remain competitive, whereas MCD tends to under-cover, and BNNs produce overly conservative intervals. The source code is available at https://github.com/bilgedogan/boneage_uncertainty .",
-      "published": "December 14, 2026",
-      "published_raw": "2026-12-14T19:12:28Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.23199v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.23199v1"
-    },
-    {
-      "id": "2612.22626v1",
-      "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
-      "authors": [
-        "Johannes Theodoridis",
-        "Johannes Maucher",
-        "Andreas Schilling"
-      ],
-      "abstract": "In this work, we contribute a comprehensive and standardized comparison of deep learning methods for object detection and instance segmentation with a focus on model robustness and out-of-distribution (ood) generalization. More specifically, we are interested in the effect of model architecture and detection framework. Although it has become more common to report such metrics for classification models, data is largely lacking for downstream tasks. Another challenge is that the standard hyperparameters for training and evaluation have evolved in parallel with model development over the years. Instead of simply testing pre-trained models, we therefore revisit the literature and retrain many influential computer vision systems on the MS-COCO dataset using an updated and standardized setup. On average, our models improve the bounding box and mask performance of their respective counterparts in the literature by $+1.85$ and $+2.15$ $mAP$. In comparison, the average incremental improvement between consecutive methods in the literature is only $+0.45$ and $+0.65$ $mAP$, highlighting the importance of baseline tuning. In addition, we evaluate all models on the alternative label sets Sama-COCO and COCO-ReM, compute Boundary IoU scores where applicable and report robustness and ood-performance for NAO, COCO-O, COCO-C and Object-Centric Stylized COCO. For many detection methods, this is the first time that performance on these benchmarks is reported. Notably, we find that a well-designed model architecture can potentially offer similar or even greater gains in robustness and ood-performance than specialized data augmentation or simple model scaling. Finally, we contribute a unique longitudinal perspective by reporting all metrics for the entire training process alongside a corresponding TIDE error analysis. Code, models and wandb runs: https://github.com/JohannesTheo/robust-detection-baselines",
-      "published": "December 14, 2026",
-      "published_raw": "2026-12-14T16:28:05Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.22626v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.22626v1"
-    },
-    {
-      "id": "2612.22377v1",
-      "title": "Wrist2HR-Twin: A Physiology-Centred Inference Pipeline from Wrist Inertial Sensing to Interpretable Personalized Heart-Rate Trajectories",
-      "authors": [
-        "Yaowen Zhang",
-        "Libera Fresiello",
-        "Ying Wang"
-      ],
-      "abstract": "Smartwatches measure daily heart rate (HR) but do not indicate whether it matches activity-induced metabolic demand. We present Wrist2HR-Twin, a three-stage, physiology-centered pipeline that estimates personalized HR trajectories from wrist motion data through metabolic-proxy (Module 1) and oxygen-uptake (VO2; Module 2) estimation to HR estimation with interpretable physiological outputs (Module 3). The pipeline was internally validated on an 8-participant daily-life simulation dataset and externally validated on 33 healthy adults. We assessed accuracy, physiological interpretability and plausibility, and error localization, benchmarking against eight data-driven models. Compared to the pipeline's core deep learning component (multilayer perceptron; MLP), ours achieves identical median HR estimation error internally (MAE: 7.0 vs. 7.0 bpm) but significantly higher error externally (13.8 vs. 8.4 bpm). For plausibility, all HR estimates from Wrist2HR-Twin and benchmark models were physiologically plausible within 40-220 bpm and hold strong positive median Spearman correlation between estimated HR and measured VO2 (rho>0.705). For interpretability, our pipeline additionally outputs VO2, intermediate gas-exchange states and metabolic-hemodynamic parameters, mostly physiologically consistent with prior studies. For error localization, replacing Module 1 outputs with metabolic equivalent of task references reduced externally-validated HR MAE from 13.8 to 5.1 bpm. Its MAE was significantly lower than or competitive with the MET-driven benchmark models except the CNN-LSTM. The current bottleneck highlights the limitations of translating wrist motion-derived mechanical energy into a physiologically meaningful metabolic demand proxy, motivating future development of a dedicated biomechanical-to-metabolic coupling module to bridge these two behavioral and physiological layers.",
-      "published": "December 14, 2026",
-      "published_raw": "2026-12-14T14:45:47Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.22377v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.22377v1"
     }
   ]
 }
