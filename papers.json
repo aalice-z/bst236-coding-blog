@@ -1,7 +1,99 @@
 {
-  "last_updated": "2026-12-20T02:35:16.713124",
+  "last_updated": "2026-12-21T02:52:26.996256",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.29844v1",
+      "title": "Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction",
+      "authors": [
+        "Dichang Zhang",
+        "Zhen Wei",
+        "Aobo Yang",
+        "Yiren Shen",
+        "Christian Santoni",
+        "Ali Khosronejad",
+        "Pascal Fua",
+        "Dimitris Samaras"
+      ],
+      "abstract": "High-fidelity fluid dynamics simulations are critical for understanding complex physical phenomena but are often prohibitively expensive to compute. Recent progress in deep learning has shown that neural networks can serve as surrogate models for such simulations, yet their accuracy typically relies on large amounts of high-fidelity training data. We propose a self-supervised framework that leverages inexpensive, domain-specific low-fidelity simulations to pretrain neural networks for downstream high-fidelity prediction. Our approach employs masked pretraining on low-fidelity data to learn representations of flow patterns, followed by fine-tuning with only a small number of high-fidelity examples. We evaluate this strategy on benchmarks including two realistic engineering problems: airfoil and wind-farm flows. With eight high-fidelity training instances, pretraining reduces whole-domain density and energy reconstruction errors in the airfoil problem by 35.19% and 35.94%, respectively. In the wind-farm problem, it reduces whole-domain velocity reconstruction error by 13.22% with only one high-fidelity training instance. Furthermore, under the architectures and training settings evaluated here, the mask-pretrained CNN outperforms the pretrained Transformer in full-field reconstruction. This advantage may reflect the benefits of convolutional inductive biases, such as locality and translational equivariance, for modeling fine-scale flow structures.",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T01:12:44Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.29844v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.29844v1"
+    },
+    {
+      "id": "2612.29835v1",
+      "title": "Understanding Edge of Stability in Rank-1 Linear Models for Binary Classification",
+      "authors": [
+        "Raghav Kapoor",
+        "Rong Ge"
+      ],
+      "abstract": "Recent research in deep learning optimization reveals that many neural network architectures trained using gradient descent with practical step sizes, $η$, exhibit an interesting phenomenon where the top eigenvalue of the Hessian of the loss function, $λ_1^H$, increases to and oscillates about the stability threshold, $\\frac{2}η$. The two parts of the trajectory are referred to as Progressive Sharpening and Edge of Stability. The oscillation in $λ_1^H$ is accompanied by a non-monotonically decreasing training loss. In this work, we study the Edge of Stability phenomenon in a two-layer rank-$1$ linear model for the binary classification task with linearly separable data to minimize logistic loss. By capturing the core training dynamics of our model as a low-dimensional system, we rigorously prove that Edge of Stability behavior is not possible in the simplest one datapoint setting. With two datapoints, empirically we observe that, when the margin between the two points is small, Edge of Stability may occur. The oscillation in loss and sharpness becomes perpetual in the limit where the margin converges to 0. Using bifurcation and normal form analysis of the dynamical system in this asymptotic setting, we provide a sufficient condition under which the dynamical system exhibits perpetual oscillation in both loss and sharpness.",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T00:56:27Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.29835v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.29835v1"
+    },
+    {
+      "id": "2612.29715v1",
+      "title": "Optimizers through the Lens of Fixed-Point Iterations",
+      "authors": [
+        "Tao Jiang",
+        "Tong Yang",
+        "Yuejie Chi",
+        "Ashok Cutkosky",
+        "Dominik Kallusky",
+        "Aaron Defazio",
+        "Lin Xiao"
+      ],
+      "abstract": "The variety of momentum used in deep learning optimizers requires a general framework to understand their effectiveness and develop more powerful schemes. We present a framework of fixed-point iterations---specifically, the inertial Krasnosel'skiĭ--Mann (iKM) iteration---and show that it subsumes many forms of momentum as special cases, including their combinations with different inner optimizers in both single- and double-loop algorithms. In addition, we derive a momentum-of-momentum (M2) optimizer based on the general iKM iteration. We conduct extensive experiments on training large language models and show that the M2 optimizer consistently outperforms specialized momentum methods. We also investigate iteration-dependent hyperparameter scheduling for the M2 optimizer by adapting a near-optimal iKM parameter schedule. The adapted schedule further improves upon the best-tuned constant parameters.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T21:53:46Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.29715v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.29715v1"
+    },
+    {
+      "id": "2612.29714v1",
+      "title": "Delay-Based Detection of Covert Detours for Network Path Validation",
+      "authors": [
+        "Dorine Chagnon",
+        "Gérard Chalhoub",
+        "Kevin Thiry-Atighehchi"
+      ],
+      "abstract": "Path-validation protocols authenticate that packets traverse a specified sequence of routers, but they do not prove the absence of detours. To help detect timing anomalies that may indicate covert detours, most designs embed timestamps in path-validation proofs, and current specifications prescribe checking a trusted delay derived from these timestamps against a threshold, yet there is no analysis of how well such thresholding detects covert detours. We present the first study that evaluates machine learning and deep learning methods for timing-based detour detection. Our approach uses authenticated one-way delays measured at trusted endpoints, together with classification models calibrated for each attested path segment and features that capture delay tails and temporal dependence. To support reproducible evaluation, we construct a labeled dataset from \\textsf{ns-3} simulations parameterized by path length, detour length, and cross-traffic volatility, and we systematically benchmark a suite of methods, including logistic regression, SVM, and deep autoencoders, against a summary-statistics baseline.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T21:53:21Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.29714v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.29714v1"
+    },
+    {
+      "id": "2612.29673v1",
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "authors": [
+        "Alosh Denny",
+        "Poojith Devan",
+        "Karthik Prakash"
+      ],
+      "abstract": "Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural network weights are strongly concentrated around zero and lie within a narrow bounded range, which motivates numeric representations tailored to that structure rather than to general scientific computation. We introduce SuperFloat (SF), a parameter-aware numeric schema in which every member SFx pairs one sign bit with x-1 significand bits and no exponent field. We pair the schema with scale absorption, which folds a layer's quantization scale into the normalization layer feeding it so the value reaching the compute array is an exact grid point with no runtime scale multiply, unlike calibrated formats such as AWQ, GPTQ, and SmoothQuant. Under scale absorption we identify and replicate, across architecture, hardware, and token budget, a precision inversion in which coarser SF members outperform finer ones. We further show that a previously reported large-seed-spread instability in deep networks does not reproduce under a controlled, three-seed re-run at the same depths and precisions, and we separately isolate and fix, via scale absorption, a distinct and well-understood failure mode in which wide layers are quantized fully dead at initialization. Evaluated across convolutional, detection, and transformer architectures, SuperFloat's accuracy impact is negligible for classification, small and characterized for dense localisation, and reversed, exceeding full precision, on a video transformer. We additionally realize the schema in a hardened ASIC datapath and report post-place-and-route signoff results, quantifying the area, timing, and power the exponent-free design buys in silicon.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T21:10:36Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.29673v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.29673v1"
+    },
+    {
+      "id": "2612.29617v1",
+      "title": "Jet tagging with a single qubit",
+      "authors": [
+        "Yvonne Peters",
+        "Ethan Simpson",
+        "Zihan Zhang"
+      ],
+      "abstract": "In high-energy collider experiments, jet tagging identifies the type of particle that initiated a jet. Recent advances in quantum hardware have motivated the exploration of quantum machine learning for jet tagging, in which a jet is typically encoded into a register of multiple qubits. We present a quantum circuit that performs jet tagging using a single qubit. The kinematics of each jet constituent are encoded as rotations of the qubit, allowing the circuit to use all constituents without being limited by the register width of present quantum devices. We demonstrate that our approach outperforms existing quantum machine learning jet taggers in both top quark tagging and quark--gluon tagging. In top quark tagging, our approach also exceeds the published performance of two classical deep-learning jet taggers while using $10^4$ times fewer trainable parameters, making it, to our knowledge, the first quantum jet tagger to exceed the published benchmark performance of classical deep-learning taggers.",
+      "published": "December 17, 2026",
+      "published_raw": "2026-12-17T20:15:47Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.29617v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.29617v1"
+    },
     {
       "id": "2612.29033v1",
       "title": "HyperBeam: Codebook-based beamforming for NextG networks",
@@ -218,95 +310,6 @@
       "published_raw": "2026-12-15T22:17:14Z",
       "pdf_link": "http://arxiv.org/pdf/2612.25563v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.25563v1"
-    },
-    {
-      "id": "2612.25547v1",
-      "title": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
-      "authors": [
-        "Subrato Bharati"
-      ],
-      "abstract": "This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This technology will assist patients with motor disabilities, support rehabilitation and diagnosis, and open the path to future human-computer interactions. This paper presents a comprehensive comparative analysis of six different models with the combination of deep learning and traditional machine learning models within a unified processing framework, covering CNN, LSTM, EEGNet, hybrid CNN-LSTM, Random Forest, and SVM models. Extensive experiments on motor-imagery EEG data demonstrate that the hybrid CNN-LSTM achieves superior performance, outperforming all other models in terms of all evaluation metrics. A detailed quantitative and qualitative analysis is performed based on confusion matrices, class-wise error rates, misclassification trends, calibration curves, feature-importance analysis, and model interpretability, providing a robust understanding of model behavior and reliability. This paper also demonstrates a rigorous evaluation pipeline and interpretability-driven insights. Finally, we deploy a FastAPI pipeline to observe reproducibility and compare the testing results of the API with those obtained without the API for all six models used.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T22:00:47Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.25547v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.25547v1"
-    },
-    {
-      "id": "2612.24797v1",
-      "title": "A Novel Framework for Decentralized Hybrid Federated and Split Learning",
-      "authors": [
-        "Mohammed Elbamby",
-        "Fionn Mc Inerney",
-        "Dimitra Tsigkari"
-      ],
-      "abstract": "Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offload the processing task of a part to a helper, i.e., a computationally-powerful device. This allows clients with limited capabilities to participate in the training. When clients' resources are highly heterogeneous, hybrid federated and split learning (HFSL) supports both modes, i.e., Federated Learning (FL) or SL, while all models and model parts are aggregated in each round. In decentralized environments, i.e., in the absence of central entities such as helpers or an aggregator, several resource allocation challenges arise in HFSL. Specifically, given the network topology and available resources of the different devices, one needs to decide on the client-helper assignment and communication relays needed for aggregation. We propose a novel framework for decentralized HFSL that addresses these challenges. In particular, we formulate these problems and solve them using polynomial-time approximation algorithms. Our numerical evaluations of these algorithms across diverse network topologies and parameters reveal a near-optimal performance (at most 9% suboptimality) and a clear improvement over baselines.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T16:20:23Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.24797v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.24797v1"
-    },
-    {
-      "id": "2612.24395v1",
-      "title": "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition",
-      "authors": [
-        "Zeyu Tao",
-        "Jinxin Huang",
-        "Jianting Feng"
-      ],
-      "abstract": "Conventional statistical signal processing and modern deep learning are usually taught as two separate subjects, and the success of learned classifiers is often read as a refutation of the classical theory. We argue instead that they are two ways of choosing a probability model, and that the Fisher information is the single ruler by which both are measured. Read as an estimation statement it gives the Cramér--Rao inequality; read as a decision statement it gives the matched-filter separation $d'$ and the error $Q(d'/2)$; the two readings are the same quadratic form. The first road assumes the probability model: with Gaussian class-conditional densities the optimal detector is a fixed template, and the entire classifier is ten mean images and one covariance matrix. The second road learns the representation: cross-entropy training provably recovers the posterior, a single neuron recovers the matched filter, and the network reshapes the data until the same ruler reads a larger separation. We measure both roads with the same instrument on handwritten digits. The matched filter separates the $45$ class pairs by $d'=3.95$ on average and delivers $4.05\\%$ pairwise error against a predicted $3.97\\%$; a small convolutional network separates them by $d'=6.48$ and delivers $0.28\\%$ against a predicted $0.13\\%$---the same formula, read on a larger separation. The learned road succeeds by reshaping the representation; the classical road's ceiling is set by its assumed manifold. Finally we show how the ruler can be read inside a network, layer by layer: after training, the linear Fisher information reaching the output rises from $0.8\\%$ to $96.6\\%$ of the input value, and the estimator comes within $1.9\\%$ of the Bayes risk.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T12:43:12Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.24395v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.24395v1"
-    },
-    {
-      "id": "2612.24319v1",
-      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
-      "authors": [
-        "Kexuan Zhang",
-        "Feini Huang",
-        "Paolo Frazzetto",
-        "Gustau Camps-Valls",
-        "Yang Tang",
-        "Juergen Kurths"
-      ],
-      "abstract": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T12:00:36Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.24319v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.24319v1"
-    },
-    {
-      "id": "2612.24085v1",
-      "title": "From Label Smoothing to Label Relaxation",
-      "authors": [
-        "Julian Lienen",
-        "Eyke Hüllermeier"
-      ],
-      "abstract": "Regularization of (deep) learning models can be realized at the model, loss, or data level. As a technique somewhere in-between loss and data, label smoothing turns deterministic class labels into probability distributions, for example by uniformly distributing a certain part of the probability mass over all classes. A predictive model is then trained on these distributions as targets, using cross-entropy as loss function. While this method has shown improved performance compared to non-smoothed cross-entropy, we argue that the use of a smoothed though still precise probability distribution as a target can be questioned from a theoretical perspective. As an alternative, we propose a generalized technique called label relaxation, in which the target is a set of probabilities represented in terms of an upper probability distribution. This leads to a genuine relaxation of the target instead of a distortion, thereby reducing the risk of incorporating an undesirable bias in the learning process. Methodically, label relaxation leads to the minimization of a novel type of loss function, for which we propose a suitable closed-form expression for model optimization. The effectiveness of the approach is demonstrated in an empirical study on image data.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T09:30:14Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.24085v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.24085v1"
-    },
-    {
-      "id": "2612.23790v1",
-      "title": "Uncertainty-Aware Reward Modeling for Partial Label Disambiguation",
-      "authors": [
-        "Jinfu Fan",
-        "Xiaowen Yan",
-        "Jiangnan Li",
-        "Xiaohui Zhong",
-        "Xueping Chen",
-        "Ziyi Liu",
-        "Linqing Huang",
-        "Min Gan"
-      ],
-      "abstract": "Partial Label Learning (PLL) addresses the challenging scenario where each training instance is associated with a set of candidate labels, among which only one is correct. Existing methods typically rely on heuristic disambiguation strategies or iterative label refinement, which are prone to error accumulation and often lack reliable uncertainty estimation. To address these limitations, we propose a novel uncertainty-aware reward modeling for partial label disambiguation (UA-PLL), which formulates label selection as a single-step decision-making problem under uncertainty. Specifically, we model the classifier as a Dirichlet-based policy network, enabling principled uncertainty quantification via evidential deep learning. Instead of performing deterministic label disambiguation, our method leverages an Actor-Critic architecture to adaptively select candidate labels for high-uncertainty instances through stochastic policies, thereby mitigating error propagation. To further guide the learning process, we design a unified reward mechanism that combines belief evolution, capturing information gains during prediction updates, and preference-aware evidence, which enforces consistency with partial label constraints while penalizing conflicting predictions. Furthermore, we introduce a KNN-based label refinement module that maximizes mutual information to exploit semantic correlations among instances, enhancing local structural consistency and improving robustness to noisy candidate labels. Finally, we provide theoretical analysis on convergence and bias reduction, and extensive experiments demonstrate the effectiveness and robustness of UA-PLL across diverse PLL scenarios.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T05:49:47Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.23790v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.23790v1"
     }
   ]
 }
