@@ -1,7 +1,127 @@
 {
-  "last_updated": "2026-12-21T02:52:26.996256",
+  "last_updated": "2026-12-22T04:36:07.542379",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.32973v1",
+      "title": "Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities",
+      "authors": [
+        "Md Saiful Arefin",
+        "S M Asiful Islam Saky",
+        "Mohammad Saiful Islam"
+      ],
+      "abstract": "After deployment, deep learning risk models using electronic health record (EHR) time series may stop receiving laboratory panels, periods of monitoring or entire variables. Clean test performance does not show whether a frozen pipeline still ranks patients well or gives reliable risk probabilities. We present a pipeline-agnostic stress-testing protocol for such missingness shifts. Five removal-only operators delete recorded measurements over prespecified severity grids, the realized removal fraction is recorded, and models, calibrators and scenarios remain fixed. We evaluated ten pipelines on two intensive care tasks, future sepsis (PhysioNet 2019 Challenge) and in-hospital mortality (eICU Collaborative Research Database), with five retraining replicates. At similar removal fractions, losing whole variables reduced the area under the precision-recall curve (AUPRC) more than losing individual entries for every pipeline on both tasks. Training with simulated measurement loss increased the mean-stress AUPRC of the missingness-aware GRU-D network by 0.0097 for sepsis and 0.0398 for mortality, in all five replicates. Without post-hoc calibration, every pipeline had worse log loss than a prevalence-only reference even on clean data, consistent with class-weighted training. Platt scaling fitted on clean data improved probability quality, yet at 90% variable removal the replicate-mean log loss of all ten pipelines exceeded the reference on both tasks, in one case marginally, while AUPRC remained above the prevalence. We recommend that robustness evaluations report severity profiles by loss mechanism, realized removal, worst-case conditions and probability metrics against a reference. All perturbations were synthetic; real-world shifts and clinical utility require separate validation.",
+      "published": "December 20, 2026",
+      "published_raw": "2026-12-20T07:39:50Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.32973v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.32973v1"
+    },
+    {
+      "id": "2612.32665v1",
+      "title": "Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset",
+      "authors": [
+        "Tuga Yousif",
+        "Abdullah Bulbul"
+      ],
+      "abstract": "Accurately assessing intrinsic cognitive load in immersive virtual reality (VR) remains challenging. Many studies treat cognitive load as a single construct, limiting the isolation of mental demands arising from task difficulty. This study focuses on intrinsic cognitive load by systematically manipulating task difficulty while minimizing extraneous demands. The framework incorporates three progressively challenging VR tasks targeting attention, memory, and reasoning. This design enables assessment across different cognitive functions rather than relying on a single task. Eye-tracking and task- performance data were collected from 35 participants. Intrinsic Cognitive load was formulated as a binary classification problem, with task performance serving as an objective proxy. Machine-learning classifiers were evaluated using engineered eye-movement features, while deep-learning models learned temporal representations from raw gaze time series. The best-performing machine-learning configuration, a Random Forest classifier combining correlation-based filtering and ANOVA feature selection, achieved 82.29% accuracy, 80.56% macro-F1, and 0.860 ROC-AUC. The best-performing deep-learning model, a Transformer classifier, achieved 84.53% accuracy, 82.34% macro-F1, and 0.8773 ROC-AUC. These findings demonstrate the potential of eye tracking to estimate intrinsic cognitive load across diverse cognitive tasks and provide a foundation for adaptive VR systems. We also provides an open-source experimental framework and dataset to support reproducibility and future research.",
+      "published": "December 19, 2026",
+      "published_raw": "2026-12-19T23:44:08Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.32665v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.32665v1"
+    },
+    {
+      "id": "2612.32551v1",
+      "title": "Learning to Filter and Control: A Deep FBSDE Approach to Partial Information",
+      "authors": [
+        "Bilal Saleh Husain",
+        "Sebastian Jaimungal"
+      ],
+      "abstract": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies. Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging. Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available. In our approach, a recurrent neural network first learns the filter from simulated paths of the latent factor and the observations. We then use a deep Picard iteration to solve the forward-backward stochastic differential equation that characterizes the optimal control, with the learned filter in place of the exact one. We test the method on two classes of control problems with latent information: multi-asset optimal execution, with both linear and nonlinear filters, and portfolio selection. Through extensive numerical experiments with up to $50$ assets, we demonstrate that the learned policies are close to optimal, with mean relative control errors below 2.5\\% and estimated mean relative value losses below 0.05\\%.",
+      "published": "December 19, 2026",
+      "published_raw": "2026-12-19T20:08:34Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.32551v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.32551v1"
+    },
+    {
+      "id": "2612.31665v1",
+      "title": "When Does Fine-Tuning Help Tabular Foundation Models?",
+      "authors": [
+        "Justin Eduard Hulha",
+        "Alexander Möllers"
+      ],
+      "abstract": "Tabular foundation models have brought transformer-based deep-learning capabilities to the domain of tabular data, which is ubiquitous across industry and science. We investigate when these tabular foundation models benefit from weight updates through full supervised fine-tuning (SFT). Fine-tuning is the standard way to adapt foundation models, but for TFMs it is unclear whether it is worth the extra compute, especially for the newest models. We therefore evaluate eight tabular learners (TabPFNv2, TabPFN-2.5, TabPFN-3, TabPFN-3.5, TabPFN-3.5-Fast, TabICLv2, Mitra and Mitra-v2) with and without prior fine-tuning across 55 classification and regression datasets. Fine-tuning improves performance slightly to moderately on most datasets for all models. The clearest overall gains are observed for Mitra and TabPFNv2, while the gains of the newer TabPFN models are smaller and mostly limited to multiclass and regression tasks. With fine-tuning, the permissively licensed TabICLv2 and TabPFNv2 become more competitive, while the non-commercial TabPFN-3.5 remains ahead. However, gains vary strongly between datasets and every model also loses performance on some of them. Fine-tuning is thus a useful complement to ICL, but its benefit should be checked on validation data for each model and dataset. We release the code, configurations and per-run results at https://github.com/hujuDev/tfm-finetuning",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T21:19:01Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.31665v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.31665v1"
+    },
+    {
+      "id": "2612.31290v1",
+      "title": "Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning",
+      "authors": [
+        "Arunselvan Ramaswamy",
+        "Parav Solanki"
+      ],
+      "abstract": "Training deep neural networks requires navigating complex non-convex loss landscapes shaped by the geometry of the mountain pass theorem. While extensive literature addresses escaping strict saddle points via first- and second-order methods, Anandkumar and Ge established that deterministic lower-order information is fundamentally insufficient to escape higher-order degenerate saddles. Furthermore, existing escape guarantees rarely address the risk of sliding back into unstable saddle regions post-escape. In this paper, we provide an end-to-end theoretical analysis of stochastic gradient descent driven by Fischer Information Matrix--scaled anisotropic additive noise. We prove expected polynomial-time escape from both strict and degenerate saddle points. We formalize a structural \\textit{handoff radius} $r$, establishing that the exit boundary of a saddle neighborhood directly overlaps with a local Polyak-Lojasiewicz or local Kurdyka-Lojasiewicz region. Specifically, we demonstrate how the degree of saddle degeneracy $p$ explicitly governs the handoff radius and dictates the subsequent sub-linear or linear convergence rates. Leveraging Freidlin-Wentzell large deviation theory (via Azizian et al.) and Borkar's stochastic approximation lock-in framework, we prove that post-handover iterates remain locked inside the local minimum basin with high probability, avoiding slidebacks.",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T18:29:24Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.31290v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.31290v1"
+    },
+    {
+      "id": "2612.31148v1",
+      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "authors": [
+        "Sreraman Muralidharan"
+      ],
+      "abstract": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T16:56:19Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.31148v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.31148v1"
+    },
+    {
+      "id": "2612.31135v1",
+      "title": "CLASP: Elastic Shape Clustering of Closed Curves",
+      "authors": [
+        "Samuel V. Singh"
+      ],
+      "abstract": "We introduce CLASP, a novel unified framework for cluster analysis of closed curves, functional data that trace a loop and return to their starting point, arising in applications such as vectorcardiography, cardiac imaging, and spirometry. Our framework features an ambient Gauss-Newton retraction onto the closure manifold, whose Gram matrix we show to be uniformly well conditioned; an FFT-based seed search whose candidate set provably contains the optimal starting point whenever its width bounds the elastic gain, at a fraction of the cost of exhaustive search; and a provably invariant amplitude-phase decomposition that separates the geometry of a curve from its timing. Additionally, we incorporate a compositional clustering layer that combines nine standard feature channels and fuses them without labels through two complementary weighted consensus paths, arbitrated into a single partition using fixed default hyperparameters throughout. We establish the universal approximation property of closure-respecting decoders built on the retraction and the proximal smoothness of the closure manifold, and validate the effectiveness of our framework through extensive experiments on simulated designs, shape-outline benchmarks, and clinical closed-loop datasets.",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T16:47:46Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.31135v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.31135v1"
+    },
+    {
+      "id": "2612.30572v1",
+      "title": "Learning with Small Data by Transferring Marginal Effects from Large Data",
+      "authors": [
+        "Yann Claes",
+        "Pierre Geurts",
+        "Vân Anh Huynh-Thu"
+      ],
+      "abstract": "While current deep learning applications are trained on vast amounts of data, there still exist domains for which only limited amounts of high-quality data are easily available, for example in healthcare or biological applications where acquiring such data can be costly. However, partial information about the input-output relationship could be available in abundance, for instance through pairs of easily measurable features and their corresponding output value on which we can fit a partial model, or through some given model of this partial relationship. In such a setting, we derive a principled approach to learn a model robust to data scarcity, by constraining modulations of this partial model. In particular, on a range of regression problems, we show that our approach consistently yields high-performance models in low-data regimes against several baselines.",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T11:51:44Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.30572v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.30572v1"
+    },
+    {
+      "id": "2612.30291v1",
+      "title": "Real-time structural response reconstruction via window cached attention and structured state-space layer",
+      "authors": [
+        "Zian Deng",
+        "Xiangdong Liu",
+        "Xiaoyu Lang",
+        "Tingxiang Zhang",
+        "Haikuo Liu"
+      ],
+      "abstract": "Deep learning methods have markedly advanced structural response reconstruction. However, most existing approaches rely on the sliding window strategy to process streaming measurements, introducing computational redundancy and latency that are incompatible with real-time requirements. This study proposes WincaS4, a neural network that integrates a novel Window Cached Attention mechanism with the structured state-space (S4) model for real-time response reconstruction. The Window Cached Attention maintains an incrementally updated key-value cache, enabling stepwise processing and reducing redundant computation over historical measurements. Evaluation on simulated and experimental datasets shows that WincaS4 achieves superior reconstruction accuracy while reducing the average inference latency to 0.003 s, thereby meeting real-time constraints under sampling rates up to 90 Hz. These results demonstrate the potential of WincaS4 as an effective solution for real-time structural health monitoring and other latency-sensitive applications.",
+      "published": "December 18, 2026",
+      "published_raw": "2026-12-18T08:27:41Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.30291v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.30291v1"
+    },
     {
       "id": "2612.29844v1",
       "title": "Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction",
@@ -171,145 +291,6 @@
       "published_raw": "2026-12-17T03:46:38Z",
       "pdf_link": "http://arxiv.org/pdf/2612.27849v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.27849v1"
-    },
-    {
-      "id": "2612.27718v1",
-      "title": "Structured Brain-to-Image Decoding via Manifold Alignment",
-      "authors": [
-        "Zhiqi Lin",
-        "Yanning Wu",
-        "Wei Chen",
-        "Delu Zeng",
-        "Qibin Zhao",
-        "Min Chen",
-        "Jonathan M. Garibaldi"
-      ],
-      "abstract": "Decoding visual information from human brain activity into images remains a challenging problem. Existing deep learning approaches often rely on end-to-end regression, which lacks a formalization of the structural assumptions underlying effective decoding. To bridge this gap, this paper presents a structured mathematical formulation of brain-to-image reconstruction based on structured mappings between representation spaces. We model brain activity measurements, latent visual representations, and generative latents as structured representational spaces and analyze their relationships using concepts from differential geometry. Specifically, we formalize the brain observed manifold, latent visual manifold, and latent generative manifold, and study their connections through smooth mappings and local injectivity assumptions motivated by the notion of immersion. This formulation yields a composite mapping interpretation and a local structural consistency result, offering theoretical insight into how and under what modeling assumptions regression-based decoding can be understood as supporting locally well-behaved correspondence between neural and generative representations. After that, we implement Manifold-Aligned Mapper (M2A), which approximates the structured mapping using representation decomposition and regression, followed by lightweight generator adaptation via Low-Rank Adaptation. Experiments demonstrate improved latent prediction accuracy and competitive semantic reconstruction quality compared to prior methods.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T01:19:19Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.27718v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.27718v1"
-    },
-    {
-      "id": "2612.27122v1",
-      "title": "Uncovering the intergalactic medium temperature in quasar proximity zones during reionisation with machine learning",
-      "authors": [
-        "Fiona Sawyer",
-        "James S. Bolton",
-        "Luke Conaboy",
-        "George D. Becker",
-        "Frederick B. Davies",
-        "Martin G. Haehnelt",
-        "Laura C. Keating",
-        "Girish Kulkarni",
-        "Ewald Puchwein"
-      ],
-      "abstract": "The thermal state of the intergalactic medium (IGM) offers a complementary, indirect probe of the timing of reionisation and the spectral shape of the ionising sources. However, measurements of the IGM temperature during hydrogen reionisation are complicated by a lack of Ly$α$ transmission in the general IGM. In this work we therefore develop and test a deep-learning framework to make field-level inferences of the IGM temperature and density within the proximity zones of quasars towards the end of reionisation. Our network can successfully recover these parameters at high resolution and with a precision comparable to earlier work using traditional summary statistics. We also assess the performance of the network when dealing with the range of systematic uncertainties expected in observed spectra and test our modelling assumptions used in the construction of the training dataset. We find that accurate noise modelling is important, whereas continuum errors have only a small effect on our overall predictions. Our tests also highlight the critical need for a wide range of IGM thermal histories within a training dataset before accurate predictions can be made using observational data.",
-      "published": "December 16, 2026",
-      "published_raw": "2026-12-16T18:23:49Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.27122v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.27122v1"
-    },
-    {
-      "id": "2612.26969v1",
-      "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
-      "authors": [
-        "Neha Naik",
-        "Narayan Vetrekar",
-        "R. S. Gad",
-        "Raghavendra Ramachandra"
-      ],
-      "abstract": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone may not reveal subtle differences associated with degreening treatments, highlighting the need for reliable, non-destructive approaches. This study presents a hyperspectral imaging-based framework for distinguishing naturally and artificially degreened lemons. A customized hyperspectral imaging system was developed to acquire surface reflectance images across 23 narrow spectral bands spanning 500-720 nm. Using this system, the Hyperspectral Lemon Degreening (HLD) database was established, comprising 206,080 images from 112 lemons under natural and artificial degreening conditions. The proposed framework combines Binarized Statistical Image Features (BSIF) and Log-Gabor (LG) descriptors across all 23 spectral bands to integrate complementary textural and frequency-oriented information. The fused features are refined using Minimum Redundancy Maximum Relevance (mRMR) feature selection and classified using a deep neural network (DNN). All the experimental evaluation protocol has been clarified to include an 80:20 train-test split, with 10 fold cross-validation performed by random selection of lemons including their samples in the train-test split. The proposed method achieved an highest average classification accuracy of 97.02%. Comparisons with conventional handcrafted and deep-learning-based feature representations assess its classification performance, demonstrating the potential of the proposed framework for non-destructive differentiation between naturally and artificially degreened lemons.",
-      "published": "December 16, 2026",
-      "published_raw": "2026-12-16T17:06:51Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.26969v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.26969v1"
-    },
-    {
-      "id": "2612.26960v1",
-      "title": "Generative Artificial Intelligence",
-      "authors": [
-        "Raphaël Millière",
-        "Cameron Buckner"
-      ],
-      "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.",
-      "published": "December 16, 2026",
-      "published_raw": "2026-12-16T16:59:45Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.26960v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.26960v1"
-    },
-    {
-      "id": "2612.26624v1",
-      "title": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
-      "authors": [
-        "Mustafa Hajij",
-        "Vincent P. Grande",
-        "Theodore Papamarkou",
-        "Tolga Birdal",
-        "Michael T. Schaub"
-      ],
-      "abstract": "Topological deep learning (TDL) is the mathematical and computational framework that studies representation learning on domains equipped with higher-order relational and topological structure. In this book, we establish its foundations as a learning model specified by three coupled mathematical components: the computational domain that encodes the entities and their multi-level relations, the signals (or cochains) defined as functions on the cells of that domain, and the operators or computation that transform and propagate those signals along the domain's structural incidences.",
-      "published": "December 16, 2026",
-      "published_raw": "2026-12-16T14:14:58Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.26624v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.26624v1"
-    },
-    {
-      "id": "2612.26500v1",
-      "title": "Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs",
-      "authors": [
-        "Nimrod Glazer",
-        "Gal Francis",
-        "Gur Masury",
-        "Nir Shlezinger"
-      ],
-      "abstract": "Deep-learning-based receivers have emerged as a promising approach for coping with the increasing complexity of wireless communication systems. However, their practical deployment remains challenging due to the dynamic nature of wireless channels and the tight latency, computational, and energy constraints of communication hardware. While recent studies have proposed online learning mechanisms for adapting neural receivers to changing channel conditions, most approaches rely on iterative gradient-based optimization that are unrealistic for deployment and real-time operation. In this work, we present an embedded demonstration of a real-time continuously adaptive deep-learning-based wireless receiver. Building on recent advances in Bayesian online learning, we cast receiver adaptation as a tracking problem in parameter space and design lightweight online learning via single-step streaming updates. We implement the resulting methodology on an IEEE 802.11g WiFi receiver deployed over a low-cost software-defined radio (SDR) platform, where a compact convolutional neural network augments an analytical channel equalizer and is continuously adapted using information extracted from standard WiFi packets. To enable practical deployment, we develop protocol-aware self-supervised learning mechanisms tailored to WiFi transmissions and introduce a compact Bayesian adaptation rule suitable for embedded operation. Experimental results show rapid online adaptation latencies while maintaining reliable communication performance under varying channel conditions. Specifically, at 10% block error rate, our SDR receiver achieves signal-to-noise ratio improvement of 1.5 dB compared to gradient-based adaptation and 6.33 dB relative to conventional equalization in 64-QAM, while continuously training with load of 20 packets per second.",
-      "published": "December 16, 2026",
-      "published_raw": "2026-12-16T12:45:40Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.26500v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.26500v1"
-    },
-    {
-      "id": "2612.26484v1",
-      "title": "CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling",
-      "authors": [
-        "Ah-Yeong Jeong",
-        "Heung-Il Suk"
-      ],
-      "abstract": "Electroencephalography (EEG) non-invasively records brain activity with millisecond-scale temporal resolution, and advances in deep learning have broadened its use across clinical and brain-computer interface (BCI) applications. Recent EEG foundation models have shown that self-supervised pretraining on large unlabeled corpora yields representations that transfer across diverse downstream tasks. However, most use Transformer backbones, whose computational cost scales quadratically with sequence length. In response, approaches based on structured state-space models (SSMs) have emerged as an efficient alternative for long EEG recordings; however, such approaches either operate on a fixed channel subset or flatten channels into an arbitrary sequence, limiting their ability to explicitly model spatial organization and dynamic interactions across channels. To address these limitations, we introduce CHORD, an EEG foundation model that jointly captures channel-specific temporal dynamics and cross-channel interactions. Its Cross-Channel Low-Rank Coupling (CLC) coordinates recurrent channel states through a dynamically weighted shared core, inducing a diagonal-plus-low-rank transition Jacobian. This structure keeps the resulting recurrence tractable within a Newton-linearized scan, preserving time-parallel computation and supporting scalable pretraining. We pretrain CHORD on a large and heterogeneous EEG corpus and evaluate it on 13 downstream tasks across 17 public datasets. Against a broad range of task-specific methods and EEG foundation models, CHORD achieves state-of-the-art performance on most datasets, demonstrating strong transfer across clinical and BCI settings.",
-      "published": "December 16, 2026",
-      "published_raw": "2026-12-16T12:36:28Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.26484v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.26484v1"
-    },
-    {
-      "id": "2612.25667v1",
-      "title": "MITE: Mutual Information Tracking with Event Cameras",
-      "authors": [
-        "David Dirnfeld",
-        "Xiangdong Xie",
-        "Erik Learned-Miller"
-      ],
-      "abstract": "Event cameras are neuromorphic vision devices whose popularity and applications are growing rapidly. Important capabilities include high speed response, low data bandwidth, and high dynamic range, making them ideal for many downstream applications like SLAM and robot navigation. We present a new low-level event camera tracking algorithm, MITE, based on the mutual information between events in a short time window and the spatial brightness gradients of a target patch. We further introduce eMITE, an event-only variant that eliminates the need for intensity frames altogether. Our information theoretic analysis of MITE shows that our novel loss function is strictly more informative than the one used in a popular previous method. We set a new state-of-the-art in accuracy that far exceeds all non-deep learning algorithms, and even outperforms recent deep learning competitors. In addition to superior accuracy, it matches the speed of the fastest available methods. Finally, we provide extensive ablations demonstrating the factors that affect performance.",
-      "published": "December 16, 2026",
-      "published_raw": "2026-12-16T00:13:59Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.25667v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.25667v1"
-    },
-    {
-      "id": "2612.25563v1",
-      "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
-      "authors": [
-        "Markus Hisch",
-        "Yi Ren",
-        "Yarin Gal",
-        "Lin Li"
-      ],
-      "abstract": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon and derive a mitigation for the special case of LoRA fine-tuning. In a first-order approximation of fine-tuning dynamics, gradient steps on potentially harmful training examples change the probability of obtaining an aligned response to any other prompt. This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces. Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful training examples.",
-      "published": "December 15, 2026",
-      "published_raw": "2026-12-15T22:17:14Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.25563v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.25563v1"
     }
   ]
 }
