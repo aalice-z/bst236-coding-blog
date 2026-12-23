@@ -1,7 +1,111 @@
 {
-  "last_updated": "2026-12-22T04:36:07.542379",
+  "last_updated": "2026-12-23T03:49:07.703060",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.36373v1",
+      "title": "Enhanced Angular Reconstruction with Deep Learning in LHAASO-KM2A",
+      "authors": [
+        "Chenyuan Xu",
+        "Xiangting Liu",
+        "Zhe Li",
+        "Xiaopeng Zhang",
+        "Yunxiang Bai",
+        "Songzhan Chen",
+        "Zhi Wang",
+        "Chang Liu"
+      ],
+      "abstract": "Very-high-energy (VHE) and ultrahigh-energy (UHE) gamma-ray observations probe cosmic-ray acceleration, and the performance of ground-based extensive-air-shower (EAS) arrays depends critically on arrival-direction reconstruction. Although machine learning has been widely used for event classification, systematic investigations of direction reconstruction remain less common. We develop a GNNTransformer for LHAASO-KM2A direction reconstruction from TeV to PeV energies. Using the same detector-level inputs as the conventional reconstruction, our model achieves the best final angular resolution and convergence among the tested architectures. For gamma-ray showers, the 68\\% containment angular resolution improves by 22.1--30.6\\% over the reconstructed-energy range of 4--1000~TeV. The model also improves proton reconstruction and shows no appreciable directional bias for either gamma rays or protons. The resulting relative point-source sensitivity improvement is approximately 28--34\\% in the principal LHAASO source-analysis bands. These results indicate that improved directional reconstruction can enhance the significance of sources within the current analysis region and may enable the source-analysis zenith-angle limit to be extended from $50^\\circ$ to $60^\\circ$ above 25~TeV, including parts of the Galactic-center region. We document the key model-design and training choices as a reference for related EAS reconstruction tasks.",
+      "published": "December 22, 2026",
+      "published_raw": "2026-12-22T06:22:29Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.36373v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.36373v1"
+    },
+    {
+      "id": "2612.35952v1",
+      "title": "Geometric Deep Learning for Molecular Modelling and Design",
+      "authors": [
+        "Chaitanya K. Joshi"
+      ],
+      "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
+      "published": "December 21, 2026",
+      "published_raw": "2026-12-21T22:32:58Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.35952v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.35952v1"
+    },
+    {
+      "id": "2612.35103v1",
+      "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",
+      "authors": [
+        "Tiehang Duan",
+        "Al Zadid Sultan Bin Habib",
+        "Donald A. Adjeroh",
+        "Cui Tao",
+        "Dongxiao Zhu"
+      ],
+      "abstract": "Latest progresses in brain computer interfaces (BCI) highlights the potential of deep learning for accurate interpretation of brain signals. The current challenges for further improvement of decoding performance involve: 1) substantial variability in signal patterns across different subjects which significantly impacts the model's performance on signals from unseen subjects; 2) unidentified sources of noise and corruptions pose challenge towards the robustness and generalization ability of the model; 3) the scale of brain signal datasets is usually limited owing to data gathering and labeling expenses, making it necessary to mitigate overfitting during the training process. Earlier studies employed data augmentation methods to address these challenges, which involves hand-crafted design of the augmentation operations based on human expertise, yielding sub-optimal performance. In this work, we perform parametric modeling of the variance lying in data distributions, and propose to lessen the sensitivity of the decoding model towards such data variance. To this end, we perform parametric modeling of the distributional neighborhood for the training data, and utilize the natural-gradient descent (NGD) for effective parametric estimation of the worst-case data distribution lying in the neighborhood of training data, given the advantages of NGD in tackling high-dimensional optimization problems. The EEG decoding model optimized with this parametrically evolved data distribution improves its robustness and generalization towards unseen noise and data corruptions under real world decoding scenarios. We performed extensive evaluation of the proposed approach on datasets covering both motor imagery and emotion recognition tasks, with different types of robustness settings. The model significantly outperforms competitive state-of-the-art comparison methods on these challenging decoding benchmarks.",
+      "published": "December 21, 2026",
+      "published_raw": "2026-12-21T16:08:23Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.35103v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.35103v1"
+    },
+    {
+      "id": "2612.34688v1",
+      "title": "Quantum Machine-Learning Heads on DeepVariant Representations: Accuracy, Attribution and the Path to Quantum Hardware",
+      "authors": [
+        "Javier Lazaro",
+        "Nicolás Fernández-Otero",
+        "Jorge Vázquez-Pérez",
+        "José Daniel Viqueira"
+      ],
+      "abstract": "Before quantum machine learning (QML) can be useful in genomics, it has to work inside the pipelines that produce genomic results. Yet it is often evaluated on isolated benchmarks. We measure what a quantum component adds when it is attached to DeepVariant, a mature deep-learning variant caller, and what changes when it is moved from simulation to a quantum computer. Internal DeepVariant representations from Illumina and Oxford Nanopore Technologies (ONT) data are classified by hybrid variational quantum classifiers (VQCs) and by quantum-kernel models, and compared with classical heads trained on the same inputs. On a held-out individual, a 5-qubit VQC falls within the range of a classical head across five training seeds, whereas a 3-qubit VQC makes clearly more errors. Multimodal quantum kernels reduce errors relative to DeepVariant by a similar amount as a classical kernel and a classical fusion head trained on the same data; the gain therefore arises from the representation and from multimodal fusion, not from the quantum component. Finally, we follow the VQC heads through finite-shot training, a calibrated noise model and execution on the QMIO quantum computer. In emulation, finite shots cause no appreciable loss, and neither does simulated noise when the model is trained with it. On the quantum computer the outcome differs. Under three increasingly strict versions of the protocol, the same 3-qubit model misclassifies between 518 and 868 of 999 candidates, whereas with the noise model built from the calibration in force it misclassifies 2 or 3, and a model trained without noise makes fewer errors on the device than the model trained with the noise model. These results provide a realistic assessment of where QML currently stands in a genomic workflow. They do not show a quantum advantage, but they provide a reusable protocol for evaluating future quantum models in genomic pipelines.",
+      "published": "December 21, 2026",
+      "published_raw": "2026-12-21T12:47:06Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.34688v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.34688v1"
+    },
+    {
+      "id": "2612.34393v1",
+      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
+      "authors": [
+        "Tao Xia",
+        "Qiangqiang Gu"
+      ],
+      "abstract": "Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an equivariant framework that learns the Kohn--Sham potential through atom-centered multipole expansions and charge-conserving long-range electrostatics. We show that this formulation eliminates error amplification due to an ill-conditioned overlap matrix, providing a principled route to spectrally stable electronic structure learning. Trained exclusively on small-cell plane-wave calculations, DeePTB-V transfers across electronic basis sets without retraining, reproduces relativistic topological surface states in $\\mathrm{Bi_2Se_3}$, and resolves sub-meV moiré flat bands in 2,382-atom twisted bilayer $\\mathrm{MoS_2}$. Furthermore, analytic differentiation of the statically learned potential yields accurate electron--phonon couplings and Eliashberg spectra without derivative training labels.",
+      "published": "December 21, 2026",
+      "published_raw": "2026-12-21T09:37:44Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.34393v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.34393v1"
+    },
+    {
+      "id": "2612.33438v1",
+      "title": "Interpretable Function Approximation with Gaussian Processes in Value-Based Model-Free Reinforcement Learning",
+      "authors": [
+        "Matthijs van der Lende",
+        "Matthia Sabatelli",
+        "Juan Cardenas-Cartagena"
+      ],
+      "abstract": "Estimating value functions in Reinforcement Learning (RL) for continuous spaces is challenging. While traditional function approximators, such as linear models, offer interpretability, they are limited in their representation capabilities. In contrast, Deep Neural Networks (DNN) can model more complex functions but are less interpretable. Gaussian Process (GP) models bridge this gap by offering interpretable uncertainty estimates while modelling complex nonlinear functions. This work introduces a Bayesian nonparametric framework using GPs, including Sparse Variational (SVGP) and Deep GPs (DGP), for off-policy and on-policy learning. Results on popular classic control environments show that SVGPs/DGPs outperform linear models but converge slower than their DNN counterparts. Nevertheless, they do provide valuable insights when it comes to uncertainty estimation and interpretability for RL.",
+      "published": "December 20, 2026",
+      "published_raw": "2026-12-20T16:14:07Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.33438v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.33438v1"
+    },
+    {
+      "id": "2612.33258v1",
+      "title": "The Heavy Tail Behavior of Adam: Sharp Rates and a Phase Transition at $p=6/5$",
+      "authors": [
+        "Ruinan Jin",
+        "Hao Zhou",
+        "Xuefeng Bai",
+        "Zhiyong Wang"
+      ],
+      "abstract": "Gradient noise in deep learning produces more extremes than light-tailed models predict; finite $p$-moment models permit infinite variance for $1<p<2$. We characterize the expected average squared gradient norm of unmodified coordinatewise Adam under a classical finite-horizon parameter setting. For smooth objectives bounded below and adapted, conditionally centered noise with a bounded conditional full-vector $p$-moment, chord cancellation controls normalization bias through realized second-moment increments. An exact auxiliary-iterate identity and conditional control of stepsize variation handle arbitrary fixed momentum. For unit smoothness, unit initial gap, and a fixed positive noise budget, we obtain matching upper and lower bounds over all constant base stepsizes: the minimax rate is $Θ(1)$ for $1<p\\le 6/5$, $Θ(T^{3/p-5/2})$ for $6/5<p<4/3$, $Θ(\\sqrt{\\log(eT)}\\,T^{1/p-1})$ for $4/3\\le p<2$, and $Θ(T^{-1/2})$ at $p=2$. These orders hold in every fixed dimension, including one, with all model parameters fixed. Scalar hard instances combine persistent normalization memory with uphill motion; a smooth staircase proves that the square-root logarithm is necessary. Thus $p=6/5$ exactly separates uniform stationarity decay from nonvanishing minimax risk for this parameter family.",
+      "published": "December 20, 2026",
+      "published_raw": "2026-12-20T13:45:01Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.33258v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.33258v1"
+    },
     {
       "id": "2612.32973v1",
       "title": "Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities",
@@ -185,112 +289,6 @@
       "published_raw": "2026-12-17T21:53:21Z",
       "pdf_link": "http://arxiv.org/pdf/2612.29714v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.29714v1"
-    },
-    {
-      "id": "2612.29673v1",
-      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
-      "authors": [
-        "Alosh Denny",
-        "Poojith Devan",
-        "Karthik Prakash"
-      ],
-      "abstract": "Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural network weights are strongly concentrated around zero and lie within a narrow bounded range, which motivates numeric representations tailored to that structure rather than to general scientific computation. We introduce SuperFloat (SF), a parameter-aware numeric schema in which every member SFx pairs one sign bit with x-1 significand bits and no exponent field. We pair the schema with scale absorption, which folds a layer's quantization scale into the normalization layer feeding it so the value reaching the compute array is an exact grid point with no runtime scale multiply, unlike calibrated formats such as AWQ, GPTQ, and SmoothQuant. Under scale absorption we identify and replicate, across architecture, hardware, and token budget, a precision inversion in which coarser SF members outperform finer ones. We further show that a previously reported large-seed-spread instability in deep networks does not reproduce under a controlled, three-seed re-run at the same depths and precisions, and we separately isolate and fix, via scale absorption, a distinct and well-understood failure mode in which wide layers are quantized fully dead at initialization. Evaluated across convolutional, detection, and transformer architectures, SuperFloat's accuracy impact is negligible for classification, small and characterized for dense localisation, and reversed, exceeding full precision, on a video transformer. We additionally realize the schema in a hardened ASIC datapath and report post-place-and-route signoff results, quantifying the area, timing, and power the exponent-free design buys in silicon.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T21:10:36Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.29673v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.29673v1"
-    },
-    {
-      "id": "2612.29617v1",
-      "title": "Jet tagging with a single qubit",
-      "authors": [
-        "Yvonne Peters",
-        "Ethan Simpson",
-        "Zihan Zhang"
-      ],
-      "abstract": "In high-energy collider experiments, jet tagging identifies the type of particle that initiated a jet. Recent advances in quantum hardware have motivated the exploration of quantum machine learning for jet tagging, in which a jet is typically encoded into a register of multiple qubits. We present a quantum circuit that performs jet tagging using a single qubit. The kinematics of each jet constituent are encoded as rotations of the qubit, allowing the circuit to use all constituents without being limited by the register width of present quantum devices. We demonstrate that our approach outperforms existing quantum machine learning jet taggers in both top quark tagging and quark--gluon tagging. In top quark tagging, our approach also exceeds the published performance of two classical deep-learning jet taggers while using $10^4$ times fewer trainable parameters, making it, to our knowledge, the first quantum jet tagger to exceed the published benchmark performance of classical deep-learning taggers.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T20:15:47Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.29617v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.29617v1"
-    },
-    {
-      "id": "2612.29033v1",
-      "title": "HyperBeam: Codebook-based beamforming for NextG networks",
-      "authors": [
-        "Drake Lovelady",
-        "Zaid Aljerme",
-        "Benjamin Scott",
-        "Tajana Rosing",
-        "Flavio Ponzina"
-      ],
-      "abstract": "Beamforming is a key control function in NextG terrestrial and non-terrestrial networks, but existing neural beam management methods can be costly for edge and on-board platforms due to their latency, memory traffic, and inference-energy demands. This paper presents HyperBeam, a Hyperdimensional Computing (HDC) framework for digital codebook-based beamforming. HyperBeam encodes radar, channel, or communication features into high-dimensional vectors using Fourier feature encoding, learns beam-class prototypes, and performs beam selection through associative search over the learned codebook representations. We evaluate HyperBeam on terrestrial 6G and satellite beamforming datasets and compare it against MLP, CNN, LSTM, and transformer-based baselines. Experimental results on three datasets show that HyperBeam achieves an average top-1 accuracy within 2% of the strongest deep-learning baseline while improving average top-5 accuracy by more than 1%, requiring only 132 KB and improving CPU/GPU beam-decision latency by 28-2,465x. Despite occasional beam-index errors, HyperBeam incurs only 0.097 b/s/Hz average rate loss, in line with the strongest neural baselines. We further demonstrate the accelerator compatibility of HyperBeam by mapping its complete inference graph to the Qualcomm Snapdragon X Elite Hexagon NPU through ONNX/QNN, achieving 53 us inference latency without CPU fallback. These results demonstrate that the regular vector operations underlying HDC are well suited to commercial inference-oriented accelerators for real-time edge beamforming.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T16:08:43Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.29033v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.29033v1"
-    },
-    {
-      "id": "2612.28650v1",
-      "title": "Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds",
-      "authors": [
-        "Mao Yokoyama",
-        "Minato Akahori",
-        "Tetsuo Okada",
-        "Yasumi Kawamura",
-        "Ginga Hayakawa"
-      ],
-      "abstract": "Accurate estimation of the stress concentration factor (SCF) at weld toes is essential for fatigue assessment of welded structures, but the weld toe radius is difficult to measure reliably. In previous work, the authors proposed a Late-Fusion PointNet that predicts the SCF of cruciform joints directly from cross-section point clouds, trained on 100,000 FEM samples (R2 = 0.998 on noise-free data). This paper examines whether such an end-to-end model still works under the measurement noise of smartphone-based 3D scanning. Gaussian noise with standard deviations of 0.05, 0.1, and 0.2 mm is added to the profile heights, and each level is evaluated by Monte Carlo simulation with 100 noise realizations. The model trained only on clean data collapses even at the smallest level (mean trial R2 = -3.4 at 0.05 mm). Noise-augmented training with the noise level drawn per sample from U[0, 0.2] mm restores R2 to 0.858/0.726/0.543 at the three levels and keeps an R2 of 0.963 on clean data; it also generalizes across noise levels better than fixed-level augmentation. A companion study using a convolutional encoder instead of the PointNet encoder shows that augmentation helps a 0.1 mm sampling pitch far more than a 0.25 mm pitch. The results give quantitative guidance on how accurate the measurement must be for smartphone-based SCF estimation.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T13:26:00Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.28650v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.28650v1"
-    },
-    {
-      "id": "2612.28421v1",
-      "title": "Optimizing Classical Multiresolution B-Spline Registration for Large Respiratory Motion in Lung CT (Learn2Breath)",
-      "authors": [
-        "Hengjie Liu",
-        "Chushu Shen",
-        "Xinyi Fu",
-        "Ke Sheng"
-      ],
-      "abstract": "We present our solution to Learn2Breath, the lung CT registration challenge at Learn2Reg 2026. Our team placed second among 16 teams in the final test phase. Our solution is a straightforward reimplementation of classical multiresolution B-spline registration in PyTorch with GPU acceleration. We used CT intensities alone, without segmentation masks or trained segmentation models. To accommodate large respiratory motion, we optimized the B-spline control points over a five-level image pyramid. To reduce folding, we introduced a non-diffeomorphic volume (NDV) penalty during the final 100 optimization steps. We accelerated registration through convergence-based early stopping, caching of image statistics, and an efficient implementation of the NDV loss using tensor slicing. Our code is available at https://github.com/HengjieLiu/RightPriorDIR. We further share two lessons we learned about evaluating deformable image registration. First, like weakly supervised deep learning methods, optimization-based methods can leverage segmentation labels to achieve high Dice scores. When segmentation labels are unavailable at test time, one can simply train a segmentation network and use its predictions to guide registration. We recommend matching the level of supervision when comparing learning-based and optimization-based methods. We also highlight the risk of circular validation when the same labels are used to guide and evaluate registration, and recommend keeping reference validation labels private. Second, we found that the folding rate and NDV are relatively easy to suppress through targeted loss functions or postprocessing. In our experiments, as few as 20 refinement steps brought both metrics close to zero. However, a fold-free deformation can still exhibit substantial anatomical distortion. How best to evaluate the anatomical plausibility of such deformations remains an open question.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T11:19:08Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.28421v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.28421v1"
-    },
-    {
-      "id": "2612.28179v1",
-      "title": "Compressive Phase-prior Representation for High-fidelity Diffractive Optical Processing",
-      "authors": [
-        "Nanxing Chen",
-        "Yuxiang Sun",
-        "Shuo Wang",
-        "Geyang Qu",
-        "Qingbo Yang",
-        "Kairui Cao",
-        "Jingtian Hu"
-      ],
-      "abstract": "Diffractive optical networks are emerging as versatile wavefront processing tools with applications including computational imaging and machine vision. However, their design by deep-learning-based optimization suffers from slow convergence as the model grows in size because of the massive design space, leading to compromised performances. This paper reports fast, effective optimization of diffractive processors using highly compressive layer representations developed from physics-guided principles, enabling high-fidelity and parameter-efficient designs. Instead of pixel-wise representations, we significantly reduced the parameter space of optimization by representing the phase-modulation layers with the low-order terms inspired by Zernike polynomials. Compared to conventional diffractive networks, the method realized all-optical sparse-point reconstruction using 99% fewer trainable parameters while retaining more than 70% of the baseline performance. We further demonstrated extraordinary wavefront shaping in design tasks ranging from phase-only holography (SSIM up to 0.81) and structured-light generation (modal purity of up to 99.8%). Experiments further validated the machine-learning and wavefront-shaping abilities of the diffractive chip designed by the compressive approach. Overall, our physically-guided training approach provided a fast, effective design technique of optical processors for versatile wavefront control.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T08:31:40Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.28179v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.28179v1"
-    },
-    {
-      "id": "2612.27849v1",
-      "title": "Consensus-Anchored Expansion for Noise-Resilient Re-ranking",
-      "authors": [
-        "Nischal Subedi",
-        "Cencheng Shen"
-      ],
-      "abstract": "Dense retrievers bridge vocabulary gaps but suffer from semantic drift, ranking topically similar passages that are not actually relevant to the query. Sparse retrievers like BM25 are generally less prone to such false positives but miss paraphrases. We observe that these failure modes are complementary, with relevant passages concentrated in regions where both retrievers score highly, while single-retriever confidence proves unreliable. Building on this insight, we propose AgreRank, a re-ranking method that leverages sparse-dense consensus for query expansion. AgreRank identifies anchor documents where both retrievers agree, expands the query through these verified anchors, and applies geometric gating to suppress drift from the original intent. On TREC Deep Learning 2021 and 2022, AgreRank improves over Dense+CE by 3.4-5.7% and over RRF+CE by 3.7-5.6% with the same retrieval and reranking models, achieving nDCG@10 of 0.706 and 0.627 with a lightweight 33M-parameter cross-encoder. These gains require no additional parameters or training, demonstrating that more effective use of retrieval signals offers a practical alternative to model scaling. This extended version adds a statistical analysis of sparse and dense agreement. We express consensus seeding as a joint upper-tail event of the empirical copula of the two retrievers and show that its enrichment for relevance factors into two likelihood ratios and a ratio of class-conditional dependences. We prove that selecting the candidate pool with one retriever attenuates the evidence that retriever carries within the pool, which accounts for the weaker enrichment observed on TREC than on a diagnostic corpus. We also bound the enrichment under the non-random missingness of TREC relevance judgments, and we relate the expansion and fusion steps to contaminated-mean estimation, von Mises-Fisher shrinkage and forecast combination.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T03:46:38Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.27849v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.27849v1"
     }
   ]
 }
