@@ -1,7 +1,94 @@
 {
-  "last_updated": "2026-12-23T03:49:07.703060",
+  "last_updated": "2026-12-24T03:52:29.854034",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.38506v1",
+      "title": "How Models Memorize vs. Generalize: Intervening via Features and Labels",
+      "authors": [
+        "Rishi Singhal",
+        "Jung-Eun Kim"
+      ],
+      "abstract": "Although deep learning is widely adopted for its capability to fit training data effectively, it often memorizes outliers and/or mislabeled instances, a phenomenon known as label memorization. Despite this, there has been no clear distinction between memorization and generalization at the feature level, and how they interact with label memorization. Hence, in this paper, first, we precisely distinguish feature memorization from feature generalization and define the conditions under which they occur. Second, we investigate the interactions among feature memorization, feature generalization, and label memorization, revealing that label memorization suppresses feature memorization while causing feature generalization. These findings offer a systematic understanding of memorization and generalization in deep neural networks.",
+      "published": "December 23, 2026",
+      "published_raw": "2026-12-23T07:47:52Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.38506v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.38506v1"
+    },
+    {
+      "id": "2612.38049v1",
+      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+      "authors": [
+        "Jakob Johnson",
+        "Tolga Tasdizen"
+      ],
+      "abstract": "Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\\mathrm{U}_{3}\\mathrm{O}_{8}$ precipitation routes. Evaluated on nuclear materials specific benchmarks spanning near-, moderate, and far-OOD shifts, ViM outperforms the prior k-NN density estimation approach across all dataset groups. We also introduce AveViM, a multi-view extension that aggregates virtual logits across multiple SEM magnifications of the same sample. On the hardest near-OOD shifts, AveViM raises AUROC to 95.0, compared with 91.6 for single-view ViM and 84.9 for k-NN. These results show that pairing class-boundary awareness with subspace-based feature analysis yields more reliable OOD detection, a key step toward trustworthy machine learning in nuclear forensics.",
+      "published": "December 22, 2026",
+      "published_raw": "2026-12-22T23:21:45Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.38049v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.38049v1"
+    },
+    {
+      "id": "2612.37994v1",
+      "title": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+      "authors": [
+        "Rahul Agarwal",
+        "Mustafa A. Mohamad"
+      ],
+      "abstract": "Thermoacoustic instability poses a major challenge to the reliable operation of combustion systems, yet many existing prediction approaches rely on system-specific training data and therefore require retraining or calibration when applied to new configurations. Here, we present two frameworks for instability prediction, both based on phase-space reconstruction of scalar pressure measurements, and evaluate them on two distinct experimental setups: an annular combustor fueled with a hydrogen-methane blend exhibiting isolated instability episodes, and a small-scale methane-air combustor exhibiting rapidly recurring instability events. A cluster-based anomaly detection framework serves as a data-driven baseline by computing a probabilistic atlas of the system attractor directly from experimental data. A convolutional neural network trained on synthetic data consisting of 766 labeled recurrence matrices generated from a reduced-order model is evaluated zero-shot on both configurations. On the annular combustor, the deep learning approach achieves a mean warning time of 11.1 seconds, compared to 7.8 seconds for the cluster-based baseline on the same holdout set. On the small-scale combustor, the deep learning approach yields a mean warning time of 1.692 seconds, compared to 0.119 seconds for the baseline. The results indicate that recurrence structure encodes precursor patterns that remain informative across synthetic and experimental combustor dynamics, supporting zero-shot instability prediction without combustor-specific retraining.",
+      "published": "December 22, 2026",
+      "published_raw": "2026-12-22T22:17:01Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.37994v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.37994v1"
+    },
+    {
+      "id": "2612.37993v1",
+      "title": "StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics",
+      "authors": [
+        "Sepehr Salem Ghahfarokhi",
+        "Mohammed Nayeem Uddin",
+        "M. Moein Esfahani",
+        "Amir Sabbaghziarani",
+        "Armin Mikler",
+        "Raj Sunderraman",
+        "Murray Patterson",
+        "Mohammed Alser"
+      ],
+      "abstract": "Attribution-based explanation methods are widely used to identify relevant sequence features in genomic deep learning models. However, accurate motif localization does not necessarily reflect a model's ability to learn relationships between genomic features. In this work, we present StrandXAI, a systematic empirical investigation of motif localization, spacing generalization, and reverse-complement robustness in genomic models. Across 12 matched experimental configurations, increasing the convolutional receptive field from 25 to 71 bp through dilation improves incorrect-spacing rejection from 19.0% to 89.0% under identical training budgets. Despite this substantial difference, in silico mutagenesis identifies both motifs in 85.1% of positive-example evaluations of the smaller-field model, while uniform-baseline Integrated Gradients favors this model in 11 of 12 localization comparisons. Experiments with pretrained DNA encoders further reveal that accurate motif localization can coexist with spacing-related prediction errors. In a complementary clinical evaluation involving 7,949 country-held-out rifampicin-resistance isolates, reverse-complement augmentation improves prediction agreement from 38.09% to 97.60% with minimal change in forward AUROC. These findings highlight the limitations of motif localization as a criterion for model selection and motivate the independent evaluation of relational generalization, predictive discrimination, and strand consistency in genomic explainable artificial intelligence.",
+      "published": "December 22, 2026",
+      "published_raw": "2026-12-22T22:16:31Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.37993v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.37993v1"
+    },
+    {
+      "id": "2612.37983v1",
+      "title": "Deep learning for continuous lead-time prediction of thermoacoustic instabilities in an annular combustor",
+      "authors": [
+        "Géraud Ponchet de Langlade",
+        "Mustafa A. Mohamad"
+      ],
+      "abstract": "This paper introduces a deep-learning approach for forecasting thermoacoustic instability (TAI) onset as a continuous lead-time regression problem from raw pressure signals. Rather than detecting instability or predicting its occurrence at a fixed future horizon, the proposed framework estimates the remaining time-to-onset directly from short windows of multi-sensor pressure data. The models are trained on synthetic trajectories generated by a stochastic reduced-order model of an annular combustor and are evaluated zero-shot on experimental ramp data using three pressure sensor channels. Two sequence models are considered under the same protocol: a transformer and a long short-term memory (LSTM) network. Training and evaluation are performed on the final 2 s before onset. Quantitative evaluation on 13 experimental ramps shows that deep sequential models trained exclusively on synthetic annular reduced-order trajectories retain predictive value under zero-shot transfer to experimental combustor data. These results indicate that pre-onset structure learned from ROM-generated signals generalizes to experimental systems and supports ROM-based training as a viable route toward continuous lead-time forecasting of thermoacoustic instability.",
+      "published": "December 22, 2026",
+      "published_raw": "2026-12-22T22:04:08Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.37983v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.37983v1"
+    },
+    {
+      "id": "2612.37530v1",
+      "title": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
+      "authors": [
+        "Ethan T. Xiong",
+        "Nishan Sapkota",
+        "James Tordiff",
+        "Timothy A. Sipkens",
+        "Steven N. Rogak"
+      ],
+      "abstract": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, we present CarboSAMY, two-stage deep-learning technique combining You Only Look Once (YOLO) with the Segment Anything Model for Microscopy ($μ$SAM) to address these challenges in TEM image analysis. YOLO identifies particle-containing regions of interest and classifies objects (e.g., tar balls and aggregates), after which CarboSAM, a $μ$SAM model fine-tuned for nanoparticle aggregates, generates binary segmentation masks. CarboSAMY is implemented at two levels, namely CarboSAMY-agg and CarboSAMY-pp. CarboSAMY-agg segments the images at the aggregate level with a mean intersection-over-union (IoU) score of ~93\\% on carbon film grids and ~89\\% on lacey carbon grids. CarboSAMY-pp segments individual primary particles with a mean bias of 11\\% in primary particle diameter relative to manual measurements, compared to 40\\% and 57\\% for the CHT and SAGE, respectively. The novel 2-stages workflow appears to be adaptable to other nanoparticle systems with complex morphologies, such as welding fumes and metal oxide nanoparticles, with modest additional training data.",
+      "published": "December 22, 2026",
+      "published_raw": "2026-12-22T17:24:00Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.37530v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.37530v1"
+    },
     {
       "id": "2612.36373v1",
       "title": "Enhanced Angular Reconstruction with Deep Learning in LHAASO-KM2A",
@@ -195,100 +282,6 @@
       "published_raw": "2026-12-18T16:47:46Z",
       "pdf_link": "http://arxiv.org/pdf/2612.31135v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.31135v1"
-    },
-    {
-      "id": "2612.30572v1",
-      "title": "Learning with Small Data by Transferring Marginal Effects from Large Data",
-      "authors": [
-        "Yann Claes",
-        "Pierre Geurts",
-        "Vân Anh Huynh-Thu"
-      ],
-      "abstract": "While current deep learning applications are trained on vast amounts of data, there still exist domains for which only limited amounts of high-quality data are easily available, for example in healthcare or biological applications where acquiring such data can be costly. However, partial information about the input-output relationship could be available in abundance, for instance through pairs of easily measurable features and their corresponding output value on which we can fit a partial model, or through some given model of this partial relationship. In such a setting, we derive a principled approach to learn a model robust to data scarcity, by constraining modulations of this partial model. In particular, on a range of regression problems, we show that our approach consistently yields high-performance models in low-data regimes against several baselines.",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T11:51:44Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.30572v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.30572v1"
-    },
-    {
-      "id": "2612.30291v1",
-      "title": "Real-time structural response reconstruction via window cached attention and structured state-space layer",
-      "authors": [
-        "Zian Deng",
-        "Xiangdong Liu",
-        "Xiaoyu Lang",
-        "Tingxiang Zhang",
-        "Haikuo Liu"
-      ],
-      "abstract": "Deep learning methods have markedly advanced structural response reconstruction. However, most existing approaches rely on the sliding window strategy to process streaming measurements, introducing computational redundancy and latency that are incompatible with real-time requirements. This study proposes WincaS4, a neural network that integrates a novel Window Cached Attention mechanism with the structured state-space (S4) model for real-time response reconstruction. The Window Cached Attention maintains an incrementally updated key-value cache, enabling stepwise processing and reducing redundant computation over historical measurements. Evaluation on simulated and experimental datasets shows that WincaS4 achieves superior reconstruction accuracy while reducing the average inference latency to 0.003 s, thereby meeting real-time constraints under sampling rates up to 90 Hz. These results demonstrate the potential of WincaS4 as an effective solution for real-time structural health monitoring and other latency-sensitive applications.",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T08:27:41Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.30291v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.30291v1"
-    },
-    {
-      "id": "2612.29844v1",
-      "title": "Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction",
-      "authors": [
-        "Dichang Zhang",
-        "Zhen Wei",
-        "Aobo Yang",
-        "Yiren Shen",
-        "Christian Santoni",
-        "Ali Khosronejad",
-        "Pascal Fua",
-        "Dimitris Samaras"
-      ],
-      "abstract": "High-fidelity fluid dynamics simulations are critical for understanding complex physical phenomena but are often prohibitively expensive to compute. Recent progress in deep learning has shown that neural networks can serve as surrogate models for such simulations, yet their accuracy typically relies on large amounts of high-fidelity training data. We propose a self-supervised framework that leverages inexpensive, domain-specific low-fidelity simulations to pretrain neural networks for downstream high-fidelity prediction. Our approach employs masked pretraining on low-fidelity data to learn representations of flow patterns, followed by fine-tuning with only a small number of high-fidelity examples. We evaluate this strategy on benchmarks including two realistic engineering problems: airfoil and wind-farm flows. With eight high-fidelity training instances, pretraining reduces whole-domain density and energy reconstruction errors in the airfoil problem by 35.19% and 35.94%, respectively. In the wind-farm problem, it reduces whole-domain velocity reconstruction error by 13.22% with only one high-fidelity training instance. Furthermore, under the architectures and training settings evaluated here, the mask-pretrained CNN outperforms the pretrained Transformer in full-field reconstruction. This advantage may reflect the benefits of convolutional inductive biases, such as locality and translational equivariance, for modeling fine-scale flow structures.",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T01:12:44Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.29844v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.29844v1"
-    },
-    {
-      "id": "2612.29835v1",
-      "title": "Understanding Edge of Stability in Rank-1 Linear Models for Binary Classification",
-      "authors": [
-        "Raghav Kapoor",
-        "Rong Ge"
-      ],
-      "abstract": "Recent research in deep learning optimization reveals that many neural network architectures trained using gradient descent with practical step sizes, $η$, exhibit an interesting phenomenon where the top eigenvalue of the Hessian of the loss function, $λ_1^H$, increases to and oscillates about the stability threshold, $\\frac{2}η$. The two parts of the trajectory are referred to as Progressive Sharpening and Edge of Stability. The oscillation in $λ_1^H$ is accompanied by a non-monotonically decreasing training loss. In this work, we study the Edge of Stability phenomenon in a two-layer rank-$1$ linear model for the binary classification task with linearly separable data to minimize logistic loss. By capturing the core training dynamics of our model as a low-dimensional system, we rigorously prove that Edge of Stability behavior is not possible in the simplest one datapoint setting. With two datapoints, empirically we observe that, when the margin between the two points is small, Edge of Stability may occur. The oscillation in loss and sharpness becomes perpetual in the limit where the margin converges to 0. Using bifurcation and normal form analysis of the dynamical system in this asymptotic setting, we provide a sufficient condition under which the dynamical system exhibits perpetual oscillation in both loss and sharpness.",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T00:56:27Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.29835v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.29835v1"
-    },
-    {
-      "id": "2612.29715v1",
-      "title": "Optimizers through the Lens of Fixed-Point Iterations",
-      "authors": [
-        "Tao Jiang",
-        "Tong Yang",
-        "Yuejie Chi",
-        "Ashok Cutkosky",
-        "Dominik Kallusky",
-        "Aaron Defazio",
-        "Lin Xiao"
-      ],
-      "abstract": "The variety of momentum used in deep learning optimizers requires a general framework to understand their effectiveness and develop more powerful schemes. We present a framework of fixed-point iterations---specifically, the inertial Krasnosel'skiĭ--Mann (iKM) iteration---and show that it subsumes many forms of momentum as special cases, including their combinations with different inner optimizers in both single- and double-loop algorithms. In addition, we derive a momentum-of-momentum (M2) optimizer based on the general iKM iteration. We conduct extensive experiments on training large language models and show that the M2 optimizer consistently outperforms specialized momentum methods. We also investigate iteration-dependent hyperparameter scheduling for the M2 optimizer by adapting a near-optimal iKM parameter schedule. The adapted schedule further improves upon the best-tuned constant parameters.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T21:53:46Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.29715v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.29715v1"
-    },
-    {
-      "id": "2612.29714v1",
-      "title": "Delay-Based Detection of Covert Detours for Network Path Validation",
-      "authors": [
-        "Dorine Chagnon",
-        "Gérard Chalhoub",
-        "Kevin Thiry-Atighehchi"
-      ],
-      "abstract": "Path-validation protocols authenticate that packets traverse a specified sequence of routers, but they do not prove the absence of detours. To help detect timing anomalies that may indicate covert detours, most designs embed timestamps in path-validation proofs, and current specifications prescribe checking a trusted delay derived from these timestamps against a threshold, yet there is no analysis of how well such thresholding detects covert detours. We present the first study that evaluates machine learning and deep learning methods for timing-based detour detection. Our approach uses authenticated one-way delays measured at trusted endpoints, together with classification models calibrated for each attested path segment and features that capture delay tails and temporal dependence. To support reproducible evaluation, we construct a labeled dataset from \\textsf{ns-3} simulations parameterized by path length, detour length, and cross-traffic volatility, and we systematically benchmark a suite of methods, including logistic regression, SVM, and deep autoencoders, against a summary-statistics baseline.",
-      "published": "December 17, 2026",
-      "published_raw": "2026-12-17T21:53:21Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.29714v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.29714v1"
     }
   ]
 }
