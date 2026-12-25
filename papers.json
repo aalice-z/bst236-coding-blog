@@ -1,7 +1,123 @@
 {
-  "last_updated": "2026-12-24T03:52:29.854034",
+  "last_updated": "2026-12-25T03:37:57.653146",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.40773v1",
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "authors": [
+        "Meh Jabeen",
+        "Kinza Sardar",
+        "Daniyal Sabir",
+        "Usama Bin Khalid",
+        "Ali Umair",
+        "Ahmad Din",
+        "Tianjun Ma"
+      ],
+      "abstract": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and agricultural decision assistance. The proposed technique comprises three complementary feature-learning components: ResNet50 for visual feature extraction, persistent homology (PH) for topological representation, and a graph neural network (GNN) for learning spatial correlations in image data. The model predicts plant disease classes by fusing the obtained representations. In addition to classifying images, PlantTaxa incorporates meteorological data and AI-assisted plant care recommendations to facilitate context-aware decision-making. The framework aims to assess classification performance, computational cost, and system functioning, in addition to the individual and combined contributions of its feature extraction branches using ablation experiments. PlantTaxa provides a unified platform for investigating hybrid visual learning and context-aware agricultural support.",
+      "published": "December 24, 2026",
+      "published_raw": "2026-12-24T11:05:05Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.40773v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.40773v1"
+    },
+    {
+      "id": "2612.40380v1",
+      "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
+      "authors": [
+        "Yingda Fan",
+        "Chonghao Qiu",
+        "Rongchao Dong",
+        "Yuan Zhang",
+        "Dajun Zhang",
+        "Runlong Yu",
+        "Yiqun Xie",
+        "Xiaowei Jia"
+      ],
+      "abstract": "Deep learning-based approaches in scientific modeling, including end-to-end models, self-supervised encoders, and time-series foundation models, use embeddings as compact representations intended to capture the underlying state of a physical system. Yet, whether these embeddings actually preserve the information needed to characterize that state remains largely untested. We present a benchmark for frozen embeddings across three environmental systems, including 509 U.S. river basins from CAMELSH (daily, 1985-2024), the ocean from a 3,000-year iCESM climate-model simulation, and soil methane uptake measured at 793 chamber sites worldwide, with most variability occurring across sites. Each embedding is tested on (a) predicting the current and future target, (b) the physics of its decoded state and the predictability of its latent dynamics, (c) corruption of the embedding or the inputs, and (d) training constraints on the decoded physics or the latent dynamics. We compare 13 methods, including reconstruction, contrastive (TS2Vec, CEBRA, CoST), and joint-embedding (JEPA) models and frozen foundation models (Time-MoE, Chronos-2). Our results reveal substantial differences in how well different methods capture the physical states of environmental systems. Our findings highlight the importance of evaluating scientific embeddings not only by their predictive performance, but also by the physical information they preserve, their robustness, and the consistency of their decoded states.",
+      "published": "December 24, 2026",
+      "published_raw": "2026-12-24T05:56:24Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.40380v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.40380v1"
+    },
+    {
+      "id": "2612.40275v1",
+      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+      "authors": [
+        "Huanran Chen",
+        "Kaiyue Wen",
+        "Haodong Wen",
+        "Ke Shen",
+        "Kaifeng Lyu",
+        "Jun Zhu"
+      ],
+      "abstract": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimization. We identify four striking phenomena: (i) the learning rate multiplied by the maximal Hessian eigenvalue can remain far above the classical stability threshold of 2, while its directional counterpart continues to oscillate around 2; (ii) projecting out the leading Hessian eigenvector to suppress oscillations either triggers severe loss spikes or fails to accelerate optimization; (iii) moving along the leading Hessian eigenvector achieves surprisingly little loss reduction; and (iv) model merging fails to replace learning rate decay despite its superior asymptotic convergence rate on noisy quadratic models. To understand these phenomena, we turn to one of the simplest nonquadratic models, logistic regression with only two training examples. We prove that gradient descent can sustain arbitrarily large supercritical sharpness over any prescribed horizon while more than halving the loss. The key insight is that while sharpness remains high, the samples dominating the local curvature change at every step, inducing dramatic Hessian rotation. We further discover a strong dependence of Hessian rotation on the learning rate in LLM pretraining. Under full-batch gradient descent, the sharpest Hessian eigendirection remains nearly fixed at small learning rates but rotates by up to $79.2^\\circ$ per step at large learning rates. We conjecture that rapid Hessian rotation at large learning rates poses a fundamental challenge to developing second-order optimizers that outperform large-step first-order methods.",
+      "published": "December 24, 2026",
+      "published_raw": "2026-12-24T04:09:08Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.40275v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.40275v1"
+    },
+    {
+      "id": "2612.40160v1",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "authors": [
+        "Levi Harris",
+        "Danish Mansoor",
+        "Auroop Ganguly"
+      ],
+      "abstract": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.",
+      "published": "December 24, 2026",
+      "published_raw": "2026-12-24T01:45:32Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.40160v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.40160v1"
+    },
+    {
+      "id": "2612.40004v1",
+      "title": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
+      "authors": [
+        "Bryce Ma",
+        "Taida Li"
+      ],
+      "abstract": "Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection. We hypothesized that restricting the input signal to certain frequency bands which have been established to link to dementia would improve the model's performance. We discovered that a simple preprocessing step, applying a 1--13 Hz bandpass filter covering the delta, theta, and alpha bands, substantially improved performance over raw input signals, yielding a 9.6\\% increase in subject-level macro F1.",
+      "published": "December 23, 2026",
+      "published_raw": "2026-12-23T21:33:31Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.40004v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.40004v1"
+    },
+    {
+      "id": "2612.39629v1",
+      "title": "Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training",
+      "authors": [
+        "Ya Zhou",
+        "Mengyu Duan",
+        "Xiangjie Li",
+        "Zhaohong Sun",
+        "Huaibing Cheng",
+        "Jing Yuan"
+      ],
+      "abstract": "Deep learning has substantially advanced automated electrocardiogram (ECG) analysis, with recent approaches increasingly leveraging large-scale pretraining. However, large-scale pretraining often requires substantial training data and computational resources. In this work, we propose ELA-ECG, a two-stage framework that combines expert learning and aggregation for ECG classification without relying on large-scale pretraining. In the first stage, we develop tailored training strategies for xresnet1d-based ECG models to obtain strong ECG-specific experts. In the second stage, we develop an expert aggregation network that integrates multiple experts using dense and sparse aggregation strategies. Extensive experiments on the PTB-XL and EchoNext benchmarks, comprising 21,799 and 82,543 ECG recordings, respectively, demonstrate the effectiveness of ELA-ECG. The dense variant, with 9.6 million active parameters, achieves state-of-the-art performance among 14 recent methods on six of the seven evaluated multi-label classification tasks, while the sparse variant ranks among the top three methods with approximately 1 million active parameters. These results demonstrate the potential of expert learning and aggregation as an alternative to large-scale pretraining for effective ECG classification.",
+      "published": "December 23, 2026",
+      "published_raw": "2026-12-23T18:00:47Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.39629v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.39629v1"
+    },
+    {
+      "id": "2612.38970v1",
+      "title": "Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning",
+      "authors": [
+        "Ruben Pascual",
+        "Inés Hernández",
+        "Salvador Gutiérrez",
+        "Javier Tardaguila",
+        "Pedro Melo-Pinto",
+        "Daniel Paternain",
+        "Mikel Galar"
+      ],
+      "abstract": "Limited access to annotated field images constrains deep learning for plant disease classification. Diffusion models offer a promising approach to expanding training datasets, but pretrained models may struggle to reproduce specialized disease symptoms without domain-specific adaptation. In this work, we propose DB3T, a three-level multi-token fine-tuning strategy for diffusion-based data augmentation in grapevine disease classification. The strategy assigns separate conditioning tokens to shared grapevine leaf characteristics, health conditions, and instance-specific morphology. This design learns all target classes within a single diffusion model and supports class-conditioned generation with diverse leaf appearances. We evaluate DB3T against single-token and two-level diffusion fine-tuning strategies, classical augmentation methods, GAN-based generation, and the diffusion-based dataset generation method DataDream, using convolutional and transformer-based classifiers at three input resolutions. Experiments cover healthy leaves and leaves affected by downy mildew or spider mite, with evaluation restricted to held-out leaf crops extracted from field-acquired canopy images. Training exclusively on synthetic images yields lower balanced accuracy than training on real images, whereas adding DB3T-generated samples to the real training set at a 1:1 ratio improves balanced accuracy with both classifiers (by 0.020 to 0.034 with ResNet-18 and by 0.009 to 0.011 with ViT-Tiny) and at all evaluated resolutions, outperforming all other evaluated augmentation methods. These results support the jointly trained three-level conditioning as an effective approach to generating complementary training data for grapevine disease classification.",
+      "published": "December 23, 2026",
+      "published_raw": "2026-12-23T12:17:57Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.38970v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.38970v1"
+    },
     {
       "id": "2612.38506v1",
       "title": "How Models Memorize vs. Generalize: Intervening via Features and Labels",
@@ -192,96 +308,6 @@
       "published_raw": "2026-12-20T13:45:01Z",
       "pdf_link": "http://arxiv.org/pdf/2612.33258v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.33258v1"
-    },
-    {
-      "id": "2612.32973v1",
-      "title": "Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities",
-      "authors": [
-        "Md Saiful Arefin",
-        "S M Asiful Islam Saky",
-        "Mohammad Saiful Islam"
-      ],
-      "abstract": "After deployment, deep learning risk models using electronic health record (EHR) time series may stop receiving laboratory panels, periods of monitoring or entire variables. Clean test performance does not show whether a frozen pipeline still ranks patients well or gives reliable risk probabilities. We present a pipeline-agnostic stress-testing protocol for such missingness shifts. Five removal-only operators delete recorded measurements over prespecified severity grids, the realized removal fraction is recorded, and models, calibrators and scenarios remain fixed. We evaluated ten pipelines on two intensive care tasks, future sepsis (PhysioNet 2019 Challenge) and in-hospital mortality (eICU Collaborative Research Database), with five retraining replicates. At similar removal fractions, losing whole variables reduced the area under the precision-recall curve (AUPRC) more than losing individual entries for every pipeline on both tasks. Training with simulated measurement loss increased the mean-stress AUPRC of the missingness-aware GRU-D network by 0.0097 for sepsis and 0.0398 for mortality, in all five replicates. Without post-hoc calibration, every pipeline had worse log loss than a prevalence-only reference even on clean data, consistent with class-weighted training. Platt scaling fitted on clean data improved probability quality, yet at 90% variable removal the replicate-mean log loss of all ten pipelines exceeded the reference on both tasks, in one case marginally, while AUPRC remained above the prevalence. We recommend that robustness evaluations report severity profiles by loss mechanism, realized removal, worst-case conditions and probability metrics against a reference. All perturbations were synthetic; real-world shifts and clinical utility require separate validation.",
-      "published": "December 20, 2026",
-      "published_raw": "2026-12-20T07:39:50Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.32973v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.32973v1"
-    },
-    {
-      "id": "2612.32665v1",
-      "title": "Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset",
-      "authors": [
-        "Tuga Yousif",
-        "Abdullah Bulbul"
-      ],
-      "abstract": "Accurately assessing intrinsic cognitive load in immersive virtual reality (VR) remains challenging. Many studies treat cognitive load as a single construct, limiting the isolation of mental demands arising from task difficulty. This study focuses on intrinsic cognitive load by systematically manipulating task difficulty while minimizing extraneous demands. The framework incorporates three progressively challenging VR tasks targeting attention, memory, and reasoning. This design enables assessment across different cognitive functions rather than relying on a single task. Eye-tracking and task- performance data were collected from 35 participants. Intrinsic Cognitive load was formulated as a binary classification problem, with task performance serving as an objective proxy. Machine-learning classifiers were evaluated using engineered eye-movement features, while deep-learning models learned temporal representations from raw gaze time series. The best-performing machine-learning configuration, a Random Forest classifier combining correlation-based filtering and ANOVA feature selection, achieved 82.29% accuracy, 80.56% macro-F1, and 0.860 ROC-AUC. The best-performing deep-learning model, a Transformer classifier, achieved 84.53% accuracy, 82.34% macro-F1, and 0.8773 ROC-AUC. These findings demonstrate the potential of eye tracking to estimate intrinsic cognitive load across diverse cognitive tasks and provide a foundation for adaptive VR systems. We also provides an open-source experimental framework and dataset to support reproducibility and future research.",
-      "published": "December 19, 2026",
-      "published_raw": "2026-12-19T23:44:08Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.32665v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.32665v1"
-    },
-    {
-      "id": "2612.32551v1",
-      "title": "Learning to Filter and Control: A Deep FBSDE Approach to Partial Information",
-      "authors": [
-        "Bilal Saleh Husain",
-        "Sebastian Jaimungal"
-      ],
-      "abstract": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies. Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging. Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available. In our approach, a recurrent neural network first learns the filter from simulated paths of the latent factor and the observations. We then use a deep Picard iteration to solve the forward-backward stochastic differential equation that characterizes the optimal control, with the learned filter in place of the exact one. We test the method on two classes of control problems with latent information: multi-asset optimal execution, with both linear and nonlinear filters, and portfolio selection. Through extensive numerical experiments with up to $50$ assets, we demonstrate that the learned policies are close to optimal, with mean relative control errors below 2.5\\% and estimated mean relative value losses below 0.05\\%.",
-      "published": "December 19, 2026",
-      "published_raw": "2026-12-19T20:08:34Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.32551v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.32551v1"
-    },
-    {
-      "id": "2612.31665v1",
-      "title": "When Does Fine-Tuning Help Tabular Foundation Models?",
-      "authors": [
-        "Justin Eduard Hulha",
-        "Alexander Möllers"
-      ],
-      "abstract": "Tabular foundation models have brought transformer-based deep-learning capabilities to the domain of tabular data, which is ubiquitous across industry and science. We investigate when these tabular foundation models benefit from weight updates through full supervised fine-tuning (SFT). Fine-tuning is the standard way to adapt foundation models, but for TFMs it is unclear whether it is worth the extra compute, especially for the newest models. We therefore evaluate eight tabular learners (TabPFNv2, TabPFN-2.5, TabPFN-3, TabPFN-3.5, TabPFN-3.5-Fast, TabICLv2, Mitra and Mitra-v2) with and without prior fine-tuning across 55 classification and regression datasets. Fine-tuning improves performance slightly to moderately on most datasets for all models. The clearest overall gains are observed for Mitra and TabPFNv2, while the gains of the newer TabPFN models are smaller and mostly limited to multiclass and regression tasks. With fine-tuning, the permissively licensed TabICLv2 and TabPFNv2 become more competitive, while the non-commercial TabPFN-3.5 remains ahead. However, gains vary strongly between datasets and every model also loses performance on some of them. Fine-tuning is thus a useful complement to ICL, but its benefit should be checked on validation data for each model and dataset. We release the code, configurations and per-run results at https://github.com/hujuDev/tfm-finetuning",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T21:19:01Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.31665v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.31665v1"
-    },
-    {
-      "id": "2612.31290v1",
-      "title": "Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning",
-      "authors": [
-        "Arunselvan Ramaswamy",
-        "Parav Solanki"
-      ],
-      "abstract": "Training deep neural networks requires navigating complex non-convex loss landscapes shaped by the geometry of the mountain pass theorem. While extensive literature addresses escaping strict saddle points via first- and second-order methods, Anandkumar and Ge established that deterministic lower-order information is fundamentally insufficient to escape higher-order degenerate saddles. Furthermore, existing escape guarantees rarely address the risk of sliding back into unstable saddle regions post-escape. In this paper, we provide an end-to-end theoretical analysis of stochastic gradient descent driven by Fischer Information Matrix--scaled anisotropic additive noise. We prove expected polynomial-time escape from both strict and degenerate saddle points. We formalize a structural \\textit{handoff radius} $r$, establishing that the exit boundary of a saddle neighborhood directly overlaps with a local Polyak-Lojasiewicz or local Kurdyka-Lojasiewicz region. Specifically, we demonstrate how the degree of saddle degeneracy $p$ explicitly governs the handoff radius and dictates the subsequent sub-linear or linear convergence rates. Leveraging Freidlin-Wentzell large deviation theory (via Azizian et al.) and Borkar's stochastic approximation lock-in framework, we prove that post-handover iterates remain locked inside the local minimum basin with high probability, avoiding slidebacks.",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T18:29:24Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.31290v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.31290v1"
-    },
-    {
-      "id": "2612.31148v1",
-      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
-      "authors": [
-        "Sreraman Muralidharan"
-      ],
-      "abstract": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T16:56:19Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.31148v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.31148v1"
-    },
-    {
-      "id": "2612.31135v1",
-      "title": "CLASP: Elastic Shape Clustering of Closed Curves",
-      "authors": [
-        "Samuel V. Singh"
-      ],
-      "abstract": "We introduce CLASP, a novel unified framework for cluster analysis of closed curves, functional data that trace a loop and return to their starting point, arising in applications such as vectorcardiography, cardiac imaging, and spirometry. Our framework features an ambient Gauss-Newton retraction onto the closure manifold, whose Gram matrix we show to be uniformly well conditioned; an FFT-based seed search whose candidate set provably contains the optimal starting point whenever its width bounds the elastic gain, at a fraction of the cost of exhaustive search; and a provably invariant amplitude-phase decomposition that separates the geometry of a curve from its timing. Additionally, we incorporate a compositional clustering layer that combines nine standard feature channels and fuses them without labels through two complementary weighted consensus paths, arbitrated into a single partition using fixed default hyperparameters throughout. We establish the universal approximation property of closure-respecting decoders built on the retraction and the proximal smoothness of the closure manifold, and validate the effectiveness of our framework through extensive experiments on simulated designs, shape-outline benchmarks, and clinical closed-loop datasets.",
-      "published": "December 18, 2026",
-      "published_raw": "2026-12-18T16:47:46Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.31135v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.31135v1"
     }
   ]
 }
