@@ -1,7 +1,104 @@
 {
-  "last_updated": "2026-12-28T03:38:12.194652",
+  "last_updated": "2026-12-29T05:05:03.438170",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.43112v1",
+      "title": "General-purpose tabular foundation models outperform domain specific-models for critical heat flux prediction across fluids and geometries",
+      "authors": [
+        "Doyeong Lim"
+      ],
+      "abstract": "In this study, general-purpose tabular foundation models were evaluated for critical heat flux (CHF) prediction and compared with CHF-PT, a foundation model trained on CHF data. The weights of the general-purpose models stay frozen, and the CHF data are supplied as context. Nine such models, CHF-PT and 14 tuned conventional and deep-learning models were tested on the CHF-PT database (32,271 points, seven fluids, 15 geometries). All nine general-purpose models had a lower mean absolute percentage error (MAPE) than CHF-PT over the 3,219 test points. The model selected on validation data, Nori 1.5, reduced the MAPE from 7.5% to 4.0% over all test points and from 19.6% to 9.0% averaged over 19 fluid-geometry domains, whereas the best tuned model, a Gaussian process, reached 5.6% and 10.4%, respectively. When complete water-tube data sets were withheld, Nori achieved a MAPE of 12.9%, compared with a published 15.4% for CHF-PT and 23-32% for six tuned models. Its 90% prediction intervals covered 89.6% of the test points without calibration, with a median relative width of 5.4%, compared with 15.6% for CHF-PT. Additionally, 282 rows with displaced columns were found in the public database, and the advantage over CHF-PT remained without them. However, no model was reliable for an unseen geometry without target data, and the effect of heated length was underestimated. These results indicate that supplying CHF data to a general-purpose foundation model is more effective than training a specific one, and new measurements can be added without retraining.",
+      "published": "December 27, 2026",
+      "published_raw": "2026-12-27T01:39:46Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.43112v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.43112v1"
+    },
+    {
+      "id": "2612.42862v1",
+      "title": "Temporal Encoder Selection for Attention-Based Multivariate Sensor Data Imputation: Accuracy, Robustness, and Computational Complexity",
+      "authors": [
+        "Ammara Laeeq",
+        "Jie Li",
+        "Usman Adeel",
+        "Muhammad Laeeq Aslam"
+      ],
+      "abstract": "Missing data remains a significant challenge in Internet of Things (IoT)-based environmental monitoring systems, where sensor failures, communication interruptions, and maintenance constraints frequently result in incomplete time-series observations. Although attention-based hybrid deep learning architectures have demonstrated strong performance for time-series imputation, the relative contributions of temporal encoders and attention mechanisms remain insufficiently understood. This study presents a controlled comparative evaluation of LSTM-, GRU-, and CNN-based temporal encoders integrated within a unified multi-head attention framework. Eleven architectural configurations were evaluated on four real-world environmental IoT datasets under missingness levels ranging from 10% to 90%. Performance was assessed using Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and coefficient of determination, parameter count, and FLOPs. Results show that shallow CNN encoders with kernel sizes of 5 or 7 can match or surpass recurrent architectures on selected datasets while reducing model complexity. In contrast, deeper CNN variants consistently degrade predictive performance and fail to provide computational advantages. GRU architectures offer modest parameter reductions but generally exhibit lower imputation accuracy than LSTM. Overall, the findings demonstrate that the effectiveness of attention-based imputation models depends strongly on the interaction between temporal feature extraction and attention mechanisms, providing practical guidance for selecting efficient architectures in resource-constrained environmental IoT deployments.",
+      "published": "December 26, 2026",
+      "published_raw": "2026-12-26T15:02:29Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.42862v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.42862v1"
+    },
+    {
+      "id": "2612.42690v1",
+      "title": "Deep Learning of Kinetics-Preserving Reaction Coordinates",
+      "authors": [
+        "Vahid Nateghi",
+        "Hao Wu",
+        "Feliks Nüske"
+      ],
+      "abstract": "Coarse-graining is widely used to simulate large biomolecules where atomistic simulations are infeasible. Defining a coarse-grained (CG) model requires both a set of reaction coordinates (RCs), which serve as reduced state space, and effective equations of motion on the reaction coordinates. Identifying appropriate RCs, however, remains a difficult step. Here, we propose a deep learning-based approach to learn the RCs while preserving the kinetic properties of the full-space dynamics. As ensuring kinetic consistency of the CG dynamics can result in a non-trivial diffusion, we introduce a secondary objective to enforce a constant diffusivity in RC space. This turns the CG model into a simple (overdamped) Langevin dynamics, which is easier to interpret and analyze. We demonstrate the proposed method using a two-dimensional model system and molecular dynamics simulation of deca alanine and the NTL9 protein.",
+      "published": "December 26, 2026",
+      "published_raw": "2026-12-26T10:03:59Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.42690v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.42690v1"
+    },
+    {
+      "id": "2612.42503v1",
+      "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
+      "authors": [
+        "Yan Chen",
+        "Yunmei Liu"
+      ],
+      "abstract": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust their car following to surrounding vehicles. Existing hybrid CF models do not attribute the influence of surrounding vehicles to each factor through an interpretable behavioral parameter, and they are trained with one simulated vehicle following a recorded leader, whereas in simulation vehicles follow simulated leaders. This paper proposes the Dynamic Perception Model (DPM), a hybrid CF model in which perceivable surrounding traffic factors adjust the desired time headway of the Intelligent Driver Model (IDM) with Shapley attribution to each factor, and the perceived gap and speed difference pass gradually to a new leader. DPM is trained in closed loop with whole lanes simulated. On NGSIM I-80 and US-101 data, the learned effects agree with empirical findings on the anticipation and relaxation around lane changes. In whole-lane simulations, DPM achieves the lowest NRMSE on both sites, 15% to 22% lower than that of the IDM and PERL, and 0.7% and 1.6% of the followers of recorded cut-ins brake harder than 3 m/s$^2$, against 4.5% to 11.0% for both baselines. This research offers a direction for microscopic traffic simulation and driving-behavior modeling in which learned models remain empirically verifiable and support reliable evaluations of traffic management and automated driving.",
+      "published": "December 26, 2026",
+      "published_raw": "2026-12-26T03:20:57Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.42503v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.42503v1"
+    },
+    {
+      "id": "2612.41928v1",
+      "title": "FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space",
+      "authors": [
+        "Gan Hu",
+        "Yuexing Han"
+      ],
+      "abstract": "While data augmentation is crucial in small-sample deep learning scenarios, existing methods often fail to produce sufficiently diverse and semantically consistent samples from limited data. To address the limitation, we propose a Feature Augmentation framework on Divergent Geodesic Surface in the Pre-Shape Space (FADGS-PSS) for the small-sample deep learning and machine learning. Our method introduces a controllable divergence factor to explore regions beyond the original data distribution and increase feature diversity. The divergence factor flexibly balances augmentation diversity and downstream confidence, which is a key trade-off in small-sample regimes. To ensure sample quality, a dual feature selection mechanism is also designed to prune low-confidence outliers and diversity-guided representative selection for downstream tasks. To the best of our knowledge, the proposed framework is the first work that systematically integrates the Geodesic surfaces with controllable divergence into general deep learning pipelines. Extensive experiments on multiple benchmarks demonstrate that incorporating the FADGS-PSS improves the performance of various deep architectures and classifiers in small-sample scenarios and outperforms existing feature augmentation methods. Visualizations further suggest that the augmented feature vectors retain semantic information from the original samples while exhibiting greater diversity.",
+      "published": "December 25, 2026",
+      "published_raw": "2026-12-25T08:22:19Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.41928v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.41928v1"
+    },
+    {
+      "id": "2612.41504v1",
+      "title": "Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix",
+      "authors": [
+        "Sajan Bhujel",
+        "Fuhao Li",
+        "Jielun Zhang",
+        "Musabbir Al Momit",
+        "Yutian Pang",
+        "Jueming Hu"
+      ],
+      "abstract": "Uncrewed Aerial Vehicles (UAVs) rely heavily on Global Positioning System (GPS) measurements for safe navigation, making them vulnerable to spoofing attacks. Most existing spoofing detectors are trained for specific flight tasks and may degrade on trajectories with different flight dynamics due to trajectory-induced domain shift. To address this limitation, this paper proposes TA-UAV, a deep learning-based trajectory-adaptive GPS spoofing detector that formulates cross-trajectory spoofing detection as an unsupervised Domain Adaptation (DA) problem. TA-UAV integrates a Gated Recurrent Unit (GRU) feature extractor and Domain-Adversarial Neural Network (DANN) objectives to facilitate knowledge transfer from labeled source-domain trajectories to unlabeled target-domain trajectories. In addition, TA-UAV introduces a learnable alignment matrix that rotates, rescales, and mixes the coordinates of each target-domain GPS window to facilitate domain alignment. TA-UAV is evaluated under random, replay, and stealth attacks and achieves the highest F1-score across all source-target trajectory-domain pairs under each attack. Compared with DANN alone, it improves the F1-score by 7.4, 33.6, and 20.9 percentage points. TA-UAV also maintains high F1-scores under persistent attacks and is further evaluated across different training and testing attack rates. Moreover, it reduces the average source-target Wasserstein distance by approximately 64.6% compared with the source-only GRU. Our results further show that the TA-UAV framework can be readily extended to other DA methods, such as Correlation Alignment (CORAL), Maximum Mean Discrepancy (MMD), and Joint Adaptation Network (JAN), improving their F1-scores under all three attacks.",
+      "published": "December 24, 2026",
+      "published_raw": "2026-12-24T19:55:13Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.41504v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.41504v1"
+    },
+    {
+      "id": "2612.41475v1",
+      "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+      "authors": [
+        "Stephen Chung",
+        "Wenyu Du"
+      ],
+      "abstract": "Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free alternative that treats each stochastic binary neuron as a reinforcement-learning (RL) agent rewarded for increasing its outgoing weights. However, it has been shown to work only with two hidden layers on toy RL tasks, and suffers from stability issues when scaling to deeper networks. We propose Adaptive Noise Control (ANC), a local mechanism that stabilizes WM for deep networks by regulating the output variance of each neuron, preventing variance from compounding across layers. Our experiments show that, applied to an eight-layer neural network, WM with ANC reaches 100.8% of backpropagation's return on MinAtar and 97.4% across five raw-pixel Atari games, significantly improving upon vanilla WM. We further evaluate WM with ANC on three supervised learning tasks, showing that it reaches 99.4% of the performance of backpropagation in deep networks. These results suggest that the general idea of neuron-as-agent can scale to train deep neural networks with proper local rewards and stabilizing mechanisms while remaining free of a backward phase.",
+      "published": "December 24, 2026",
+      "published_raw": "2026-12-24T19:01:49Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.41475v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.41475v1"
+    },
     {
       "id": "2612.40773v1",
       "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
@@ -204,110 +301,6 @@
       "published_raw": "2026-12-22T17:24:00Z",
       "pdf_link": "http://arxiv.org/pdf/2612.37530v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.37530v1"
-    },
-    {
-      "id": "2612.36373v1",
-      "title": "Enhanced Angular Reconstruction with Deep Learning in LHAASO-KM2A",
-      "authors": [
-        "Chenyuan Xu",
-        "Xiangting Liu",
-        "Zhe Li",
-        "Xiaopeng Zhang",
-        "Yunxiang Bai",
-        "Songzhan Chen",
-        "Zhi Wang",
-        "Chang Liu"
-      ],
-      "abstract": "Very-high-energy (VHE) and ultrahigh-energy (UHE) gamma-ray observations probe cosmic-ray acceleration, and the performance of ground-based extensive-air-shower (EAS) arrays depends critically on arrival-direction reconstruction. Although machine learning has been widely used for event classification, systematic investigations of direction reconstruction remain less common. We develop a GNNTransformer for LHAASO-KM2A direction reconstruction from TeV to PeV energies. Using the same detector-level inputs as the conventional reconstruction, our model achieves the best final angular resolution and convergence among the tested architectures. For gamma-ray showers, the 68\\% containment angular resolution improves by 22.1--30.6\\% over the reconstructed-energy range of 4--1000~TeV. The model also improves proton reconstruction and shows no appreciable directional bias for either gamma rays or protons. The resulting relative point-source sensitivity improvement is approximately 28--34\\% in the principal LHAASO source-analysis bands. These results indicate that improved directional reconstruction can enhance the significance of sources within the current analysis region and may enable the source-analysis zenith-angle limit to be extended from $50^\\circ$ to $60^\\circ$ above 25~TeV, including parts of the Galactic-center region. We document the key model-design and training choices as a reference for related EAS reconstruction tasks.",
-      "published": "December 22, 2026",
-      "published_raw": "2026-12-22T06:22:29Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.36373v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.36373v1"
-    },
-    {
-      "id": "2612.35952v1",
-      "title": "Geometric Deep Learning for Molecular Modelling and Design",
-      "authors": [
-        "Chaitanya K. Joshi"
-      ],
-      "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
-      "published": "December 21, 2026",
-      "published_raw": "2026-12-21T22:32:58Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.35952v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.35952v1"
-    },
-    {
-      "id": "2612.35103v1",
-      "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",
-      "authors": [
-        "Tiehang Duan",
-        "Al Zadid Sultan Bin Habib",
-        "Donald A. Adjeroh",
-        "Cui Tao",
-        "Dongxiao Zhu"
-      ],
-      "abstract": "Latest progresses in brain computer interfaces (BCI) highlights the potential of deep learning for accurate interpretation of brain signals. The current challenges for further improvement of decoding performance involve: 1) substantial variability in signal patterns across different subjects which significantly impacts the model's performance on signals from unseen subjects; 2) unidentified sources of noise and corruptions pose challenge towards the robustness and generalization ability of the model; 3) the scale of brain signal datasets is usually limited owing to data gathering and labeling expenses, making it necessary to mitigate overfitting during the training process. Earlier studies employed data augmentation methods to address these challenges, which involves hand-crafted design of the augmentation operations based on human expertise, yielding sub-optimal performance. In this work, we perform parametric modeling of the variance lying in data distributions, and propose to lessen the sensitivity of the decoding model towards such data variance. To this end, we perform parametric modeling of the distributional neighborhood for the training data, and utilize the natural-gradient descent (NGD) for effective parametric estimation of the worst-case data distribution lying in the neighborhood of training data, given the advantages of NGD in tackling high-dimensional optimization problems. The EEG decoding model optimized with this parametrically evolved data distribution improves its robustness and generalization towards unseen noise and data corruptions under real world decoding scenarios. We performed extensive evaluation of the proposed approach on datasets covering both motor imagery and emotion recognition tasks, with different types of robustness settings. The model significantly outperforms competitive state-of-the-art comparison methods on these challenging decoding benchmarks.",
-      "published": "December 21, 2026",
-      "published_raw": "2026-12-21T16:08:23Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.35103v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.35103v1"
-    },
-    {
-      "id": "2612.34688v1",
-      "title": "Quantum Machine-Learning Heads on DeepVariant Representations: Accuracy, Attribution and the Path to Quantum Hardware",
-      "authors": [
-        "Javier Lazaro",
-        "Nicolás Fernández-Otero",
-        "Jorge Vázquez-Pérez",
-        "José Daniel Viqueira"
-      ],
-      "abstract": "Before quantum machine learning (QML) can be useful in genomics, it has to work inside the pipelines that produce genomic results. Yet it is often evaluated on isolated benchmarks. We measure what a quantum component adds when it is attached to DeepVariant, a mature deep-learning variant caller, and what changes when it is moved from simulation to a quantum computer. Internal DeepVariant representations from Illumina and Oxford Nanopore Technologies (ONT) data are classified by hybrid variational quantum classifiers (VQCs) and by quantum-kernel models, and compared with classical heads trained on the same inputs. On a held-out individual, a 5-qubit VQC falls within the range of a classical head across five training seeds, whereas a 3-qubit VQC makes clearly more errors. Multimodal quantum kernels reduce errors relative to DeepVariant by a similar amount as a classical kernel and a classical fusion head trained on the same data; the gain therefore arises from the representation and from multimodal fusion, not from the quantum component. Finally, we follow the VQC heads through finite-shot training, a calibrated noise model and execution on the QMIO quantum computer. In emulation, finite shots cause no appreciable loss, and neither does simulated noise when the model is trained with it. On the quantum computer the outcome differs. Under three increasingly strict versions of the protocol, the same 3-qubit model misclassifies between 518 and 868 of 999 candidates, whereas with the noise model built from the calibration in force it misclassifies 2 or 3, and a model trained without noise makes fewer errors on the device than the model trained with the noise model. These results provide a realistic assessment of where QML currently stands in a genomic workflow. They do not show a quantum advantage, but they provide a reusable protocol for evaluating future quantum models in genomic pipelines.",
-      "published": "December 21, 2026",
-      "published_raw": "2026-12-21T12:47:06Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.34688v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.34688v1"
-    },
-    {
-      "id": "2612.34393v1",
-      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
-      "authors": [
-        "Tao Xia",
-        "Qiangqiang Gu"
-      ],
-      "abstract": "Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an equivariant framework that learns the Kohn--Sham potential through atom-centered multipole expansions and charge-conserving long-range electrostatics. We show that this formulation eliminates error amplification due to an ill-conditioned overlap matrix, providing a principled route to spectrally stable electronic structure learning. Trained exclusively on small-cell plane-wave calculations, DeePTB-V transfers across electronic basis sets without retraining, reproduces relativistic topological surface states in $\\mathrm{Bi_2Se_3}$, and resolves sub-meV moiré flat bands in 2,382-atom twisted bilayer $\\mathrm{MoS_2}$. Furthermore, analytic differentiation of the statically learned potential yields accurate electron--phonon couplings and Eliashberg spectra without derivative training labels.",
-      "published": "December 21, 2026",
-      "published_raw": "2026-12-21T09:37:44Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.34393v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.34393v1"
-    },
-    {
-      "id": "2612.33438v1",
-      "title": "Interpretable Function Approximation with Gaussian Processes in Value-Based Model-Free Reinforcement Learning",
-      "authors": [
-        "Matthijs van der Lende",
-        "Matthia Sabatelli",
-        "Juan Cardenas-Cartagena"
-      ],
-      "abstract": "Estimating value functions in Reinforcement Learning (RL) for continuous spaces is challenging. While traditional function approximators, such as linear models, offer interpretability, they are limited in their representation capabilities. In contrast, Deep Neural Networks (DNN) can model more complex functions but are less interpretable. Gaussian Process (GP) models bridge this gap by offering interpretable uncertainty estimates while modelling complex nonlinear functions. This work introduces a Bayesian nonparametric framework using GPs, including Sparse Variational (SVGP) and Deep GPs (DGP), for off-policy and on-policy learning. Results on popular classic control environments show that SVGPs/DGPs outperform linear models but converge slower than their DNN counterparts. Nevertheless, they do provide valuable insights when it comes to uncertainty estimation and interpretability for RL.",
-      "published": "December 20, 2026",
-      "published_raw": "2026-12-20T16:14:07Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.33438v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.33438v1"
-    },
-    {
-      "id": "2612.33258v1",
-      "title": "The Heavy Tail Behavior of Adam: Sharp Rates and a Phase Transition at $p=6/5$",
-      "authors": [
-        "Ruinan Jin",
-        "Hao Zhou",
-        "Xuefeng Bai",
-        "Zhiyong Wang"
-      ],
-      "abstract": "Gradient noise in deep learning produces more extremes than light-tailed models predict; finite $p$-moment models permit infinite variance for $1<p<2$. We characterize the expected average squared gradient norm of unmodified coordinatewise Adam under a classical finite-horizon parameter setting. For smooth objectives bounded below and adapted, conditionally centered noise with a bounded conditional full-vector $p$-moment, chord cancellation controls normalization bias through realized second-moment increments. An exact auxiliary-iterate identity and conditional control of stepsize variation handle arbitrary fixed momentum. For unit smoothness, unit initial gap, and a fixed positive noise budget, we obtain matching upper and lower bounds over all constant base stepsizes: the minimax rate is $Θ(1)$ for $1<p\\le 6/5$, $Θ(T^{3/p-5/2})$ for $6/5<p<4/3$, $Θ(\\sqrt{\\log(eT)}\\,T^{1/p-1})$ for $4/3\\le p<2$, and $Θ(T^{-1/2})$ at $p=2$. These orders hold in every fixed dimension, including one, with all model parameters fixed. Scalar hard instances combine persistent normalization memory with uphill motion; a smooth staircase proves that the square-root logarithm is necessary. Thus $p=6/5$ exactly separates uniform stationarity decay from nonvanishing minimax risk for this parameter family.",
-      "published": "December 20, 2026",
-      "published_raw": "2026-12-20T13:45:01Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.33258v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.33258v1"
     }
   ]
 }
