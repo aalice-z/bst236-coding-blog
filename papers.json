@@ -1,7 +1,159 @@
 {
-  "last_updated": "2026-12-29T05:05:03.438170",
+  "last_updated": "2026-12-30T03:54:55.929960",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.46388v1",
+      "title": "An Empirical Study of Machine Unlearning in Visual Malware Family Classification",
+      "authors": [
+        "Muhammed Shafi KP",
+        "Hadeel Ismail",
+        "Rasha Ubaid",
+        "Vinod P.",
+        "Serena Nicolazzo",
+        "Antonino Nocera"
+      ],
+      "abstract": "Deep learning-based visual malware analysis has improved significantly by leveraging image representations of executable binaries. However, the growing demand for privacy-preserving and trustworthy Machine Learning (ML) has necessitated the requirement for models that can selectively forget previously learned information without needing complete retraining. Although Machine Unlearning (MU) has achieved considerable attention in recent years, its application to the visual malware analysis domain remains mostly unexplored, specifically in adversarial settings involving poisoned training samples. This paper investigates the applicability and effectiveness of Machine Unlearning in deep learning-based visual malware classification using the NegGrad and NegGrad+ algorithms. We first evaluate class-wise unlearning to understand the ability of these methods to selectively remove knowledge associated with the targeted malware class without adversely affecting the utility of retained classes. We further extend the study to adversarial environments by injecting noise into high-confidence training samples from each malware family to assess whether the influence of poisoned data can be eliminated via machine unlearning. We analyze classification performance, confusion matrices, prediction confidence distributions, and layer-wise weight variations to evaluate the effectiveness of the approach. Experimental results reveal that both NegGrad and NegGrad+ substantially suppress the model's predictive performance on the targeted poisoned forget set by reducing forget accuracy. However, NegGrad+ preserves higher model utility by improving test accuracy from 68.35% to 87.99% and retaining accuracy from 68.90% to 87.65% while the forgetting level is slightly better than NegGrad.",
+      "published": "December 29, 2026",
+      "published_raw": "2026-12-29T11:05:09Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.46388v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.46388v1"
+    },
+    {
+      "id": "2612.45769v1",
+      "title": "Moodist: GPU Collectives as CPU-Driven Compiled Plans",
+      "authors": [
+        "Vegard Mella",
+        "Thu Ngoc Le",
+        "Jacob Kahn"
+      ],
+      "abstract": "Modern deep learning workloads in large-scale pre-training and reinforcement learning (RL) are sharded over large GPU clusters with high-performance network fabrics. Communication remains a significant contributor to overall training overhead even with considerable attention paid to optimizing both software and hardware. High-performance computing (HPC) primitives for data transfer between accelerators are typically provided by collective communications libraries, which implement an established set of operations. We introduce moodist, a collective communications library that competes with and often outperforms leading libraries for NVIDIA GPUs. moodist uses zero-copy, CPU-driven orchestration, rail-aligned hierarchical collectives, compiled plans with on-the-fly kernel generation, and a lightweight runtime that can plan and execute communication via efficient coroutines. On GB300, moodist achieves geometric-mean speedups of 1.44-1.98x over NCCL's fastest mode per configuration, up to 4.98x, and transfers a 671B-parameter model in 0.5 s, 32x faster than PyTorch DTensor. moodist is open source and available for use at https://github.com/facebookresearch/moodist.",
+      "published": "December 29, 2026",
+      "published_raw": "2026-12-29T02:01:40Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.45769v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.45769v1"
+    },
+    {
+      "id": "2612.45731v1",
+      "title": "Energy-efficient SDN routing with deep learning for data center networks",
+      "authors": [
+        "Jaime Lloret",
+        "Oscar Romero",
+        "Antonio Leon"
+      ],
+      "abstract": "The exponential growth of cloud storage services has led to a sharp increase in energy consumption across data center networks. To address this challenge, we propose a Software-Defined Networking (SDN)-based architecture focused on energy-efficient routing. The core of the system is a novel routing algorithm that combines Shortest Path First (SPF) principles with a deep learning decision module to dynamically select low-energy paths while maintaining quality of service. Network devices exchange status information using a custom extension of the OpenFlow protocol, allowing the SDN controller to make data-driven routing decisions based on real-time energy and performance metrics. The proposed architecture is validated through simulations and experiments on real network topologies, demonstrating energy savings under both synthetic and production-like traffic conditions. Experimental validation using both simulated and real network topologies shows that the proposed GMPC approach reduces energy consumption compared to standard OSPF routing, achieving energy savings of up to 7% in simulated mesh topologies and approximately 5% in real network environments, while maintaining QoS within acceptable thresholds.",
+      "published": "December 29, 2026",
+      "published_raw": "2026-12-29T01:05:54Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.45731v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.45731v1"
+    },
+    {
+      "id": "2612.45550v1",
+      "title": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
+      "authors": [
+        "Michael Galsim",
+        "Keyi Wang",
+        "Robert Mieth",
+        "Ahmed Aziz Ezzat"
+      ],
+      "abstract": "The growing integration of renewable energy resources into power systems has led to more frequent occurrences of renewable generation curtailment. Accurate, day-ahead curtailment forecasts can support operational planning and market decisions, but their usefulness depends on being generated prior to market closure, using only information available at forecast issuance. This study investigates the extent to which machine learning methods can directly forecast day-ahead renewable generation curtailment events using publicly accessible power-system, market, calendar and weather information, with application to the California Independent System Operator (CAISO). We formulate the curtailment forecasting task as a rolling-window classification problem, defining a curtailment event as hourly curtailed generation exceeding a prespecified fraction of total scheduled generation. Prior to market closure (10:00 a.m. on the day before delivery for CAISO), 24 hourly curtailment predictions are generated for the following day (00:00-23:00) using only information available at forecast issuance. Statistical, ensemble, and deep learning classifiers are trained on publicly accessible generation, load, price, weather, and calendar data from CAISO. A full year of out-of-sample testing shows that tree-and ensemble-based models achieve accuracy above 90%, outperforming threshold-based policies that compare system load and generation levels.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T20:49:23Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.45550v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.45550v1"
+    },
+    {
+      "id": "2612.45011v1",
+      "title": "Collective Modes of Expert Differentiation in Mixture-of-Experts Models",
+      "authors": [
+        "Xinyu Zhang"
+      ],
+      "abstract": "An important problem in the theory of deep learning is to relate the microscopic origin of a collective instability to its growth rate and observable signatures. In mixtures of experts, the router distributes the training signal among the experts, whose outputs in turn influence the router gradient. We show that this feedback can amplify differences between initially identical experts even when the experts and the router are separately stable. For gradient descent with a fixed learning rate and preconditioner in each sector, the expert and router response times along a single critical mode add to set the time scale of growth and relaxation as its restoring force vanishes. Permutation symmetry can hide this growth from the combined output to first order. With the mean expert and router parameters fixed, we construct two tasks with identical parameter trajectories and full-batch mean losses along a split into two equal groups but different numbers of unstable groups. We trace this difference to a cubic interaction that vanishes along the split and derive its coefficient from the training signal at duplication. If this coefficient is fixed and nonzero, its sign selects the unstable group near onset for a given direction of separation. Measurements in a replicated language-model layer support the additive law and confirm the predicted selection. In a pretrained sparse layer, a scalar approximation to the coupling accurately predicts measured short-term distances between trajectories yet admits learning rates that a directional curvature test rules out for the linearized update at the checkpoint.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T15:29:49Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.45011v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.45011v1"
+    },
+    {
+      "id": "2612.44934v1",
+      "title": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
+      "authors": [
+        "Giuseppe Antonio Motisi",
+        "Gianmarco Tiddia",
+        "Francesca Lizzi",
+        "Francesca Mainas",
+        "Sara Calderoni",
+        "Alessandra Retico",
+        "Piernicola Oliva"
+      ],
+      "abstract": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated with alterations in both brain morphology, structure and functional connectivity. Magnetic Resonance Imaging (MRI) is well suited to identifying candidate biomarkers of ASD, because its multiparametric nature allows both aspects to be studied. It has been shown that a joint fusion approach improves classification performance, and that post-hoc explainability methods identify biological meaningful alterations in functional connectivity and structural features. Since then, attention-based architectures (Transformers) and graph neural networks (GNNs) have emerged as promising approaches in neuroimaging, offering both improved classification performance and model-intrinsic interpretability. Here, we introduce a joint fusion model that evaluates the integration of transformers and GNNs for binary ASD classification. We use a Feature Tokenizer Transformer for the structural branch, and a Graph Attention Network for analysing the functional connectivity as a sparsified graph, showing that such approach significantly improves classification performance, achieving an AUC of 0.83 $\\pm$ 0.03. Additionally, we compared post-hoc explanation with respect to the previous joint fusion implementation.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T14:39:20Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.44934v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.44934v1"
+    },
+    {
+      "id": "2612.44772v1",
+      "title": "Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN",
+      "authors": [
+        "Sainey Danso",
+        "Amavi Dossa",
+        "El Mehdi Amhoud"
+      ],
+      "abstract": "The increasing heterogeneity of jamming and interference behaviors poses a growing challenge to the security of LoRaWAN networks. Most existing approaches treat jamming as a binary problem or rely on coarse network-layer indicators, limiting their ability to characterize diverse attack strategies. This paper proposes a lightweight DL-based multi-class physical-layer interference classification framework that operates directly on raw in-phase and quadrature samples. By learning waveform level representations, the proposed model accurately distinguishes between packet collisions and several jamming types (constant, random, reactive, and deceptive jamming) within nominal LoRa packets under realistic channel conditions. The findings demonstrate that our proposed lightweight deep learning architecture achieves high classification accuracy while maintaining low latency and minimal resource usage. Its compact model size of 0.04 MB makes it suitable for real-time deployment on embedded IoT devices. This work contributes to a practical solution for physical-layer interference awareness, with performance gains primarily driven by the proposed lightweight architecture.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T12:40:01Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.44772v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.44772v1"
+    },
+    {
+      "id": "2612.44591v1",
+      "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
+      "authors": [
+        "Mingyu Gao",
+        "Yijun Liu",
+        "Changhong Cai",
+        "Youxin Jiang",
+        "Yilin Wang",
+        "Qingfu Zhu",
+        "Wanxiang Che"
+      ],
+      "abstract": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multiplies cross-batch persistence by directional scale, large-scale noise can outrank weak steady signals and damping raw momentum suppresses the wrong modes. AdaPolar follows one principle: equalize gradient scales first, then shape the singular spectrum. Short-axis preconditioning ($k = \\min(m,n)$) removes scale skew without $\\mathcal{O}(m^2)$ states, turning selective polar shrinkage from hurting raw momentum into improving whitened updates even under optimized learning-rate schedules. Across basis refreshes, one scalar per row keeps rotated moments realizable, while our order-preserving quintic and online noise floor combine implicit and adaptive shrinkage into two tall polar GEMMs under one shared base learning rate. Pretraining LLaMA-1.2B (25.2B tokens), AdaPolar reaches 2.4460 validation loss, matches AdamW using 35% fewer tokens ($1.53\\times$) and 32% less wall time ($1.48\\times$; +3.7% full-run overhead), and transfers with unchanged defaults across heavy-tail noise, vision, 4 kHz nanopore decoding, and LoRA.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T10:10:20Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.44591v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.44591v1"
+    },
+    {
+      "id": "2612.44201v1",
+      "title": "Predicting Individual Decision-Making Via In-Context Learning",
+      "authors": [
+        "Ruxi Gu",
+        "Yi-Long Lu",
+        "Hang Zhang",
+        "Yizhou Wang",
+        "Zilei Wang",
+        "Wei Wang"
+      ],
+      "abstract": "Human decision-making encompasses a wide spectrum--from routine choices to high-stakes decision--often modeled as risky gambles with probabilistic payoffs. Empirical studies show that individuals' choices frequently diverge from the objective optimum, highlighting the importance of modeling subjective beliefs in risky decision-making. Existing psychological models are often limited by pre-defined functional forms, while machine learning approaches often focus on population-level predictions and struggle with individual-level generalization. Here, we introduce PsyPFN, a meta-learned model designed to predict individual risky decisions. By leveraging large-scale synthetic datasets to acquire diverse decision-making behaviors, PsyPFN constructs individual decision models via in-context learning. We demonstrate that PsyPFN achieves superior predictive accuracy for unseen individuals using only a small number of individuals' historical data. Notably, the model autonomously recovers behavioral signatures consistent with established empirical findings, thereby reconciling the robust predictive power of deep learning with the interpretability of cognitive modeling.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T04:01:32Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.44201v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.44201v1"
+    },
+    {
+      "id": "2612.43566v1",
+      "title": "Deep Learning: A Case-Based Handbook",
+      "authors": [
+        "Zhuoran Zheng",
+        "Runci Bai"
+      ],
+      "abstract": "This case-based handbook teaches deep learning problem-first, from a single training loop to agents, foundation models, and edge deployment. It spans thirteen parts and 159 chapters across two volumes. Volume I is the core path to building, training, and evaluating models: tensors, backbones, optimization, the training loop, losses, gradients, and supervision. Volume II groups advanced material by goal -- representation, metric, graph, and multimodal learning; generative, physical, and probabilistic models; efficient adaptation, compression, and serving; reinforcement learning, alignment, and foundation models; interpretability, robustness, and security; cloud-edge and federated deployment; causality, evaluation, and transfer; capstone cases; ethics and governance; and autonomous agents and self-improvement. Each chapter follows one shape: an opening scene, a one-sentence statement of the problem, why the method exists, how it works as mathematics plus minimal runnable PyTorch, explicit conditions under which it fails, a comparison table, and exercises. The thread running through all of it is three questions -- why does this mechanism exist, what does it assume, and when does it fail? -- so the reader can diagnose a broken run and know what to try next. A marked minimum core of about twenty chapters carries first-time readers to two complete training cases; the rest serves as reference.",
+      "published": "December 27, 2026",
+      "published_raw": "2026-12-27T13:48:27Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.43566v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.43566v1"
+    },
     {
       "id": "2612.43112v1",
       "title": "General-purpose tabular foundation models outperform domain specific-models for critical heat flux prediction across fluids and geometries",
@@ -13,6 +165,20 @@
       "published_raw": "2026-12-27T01:39:46Z",
       "pdf_link": "http://arxiv.org/pdf/2612.43112v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.43112v1"
+    },
+    {
+      "id": "2612.43018v1",
+      "title": "SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting",
+      "authors": [
+        "Ido Faran",
+        "Nathan S. Netanyahu",
+        "Maxim Shoshany"
+      ],
+      "abstract": "Forecasting vegetation dynamics over decades requires learning from both seasonal cycles and long-term trends. Accurate forecasting over such timescales is challenging because ecosystems carry legacy effects of past disturbances, climatic variability, and recovery that shape future vegetation responses. However, existing deep learning methods for satellite image time series operate on short temporal windows of weeks to months. They do not capture the multidecadal patterns that encode this ecological memory. We present Seasonal Vision Transformer (SeasonalViT), a transformer-based model that processes 140 seasonal Landsat NDVI observations per location, collected over 35 years. The model separates vegetation dynamics into two temporal scales: within-year phenological transitions and across-year trends spanning decades. Rather than predicting absolute NDVI values, it forecasts deviations from the most recent same-season observation. The prediction horizon is flexible, ranging from one season to multiple years. This anchoring reduces sensitivity to differences among the four Landsat sensors. Training combines masked reconstruction pretraining with self-supervised forecasting fine-tuning, requiring no manual annotations. Alongside the model, we introduce Global Seasonal NDVI Archive, a dataset of 250,000 globally distributed locations with seasonal NDVI composites covering 1990-2024 at 30[m] resolution. We evaluate against eight baselines spanning statistical, machine learning, and deep spatio-temporal methods. SeasonalViT achieves the best performance under spatial, temporal, and combined distribution shift. The advantage is the greatest for land covers with structured interannual dynamics, such as forests and cropland.",
+      "published": "December 26, 2026",
+      "published_raw": "2026-12-26T20:14:00Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.43018v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.43018v1"
     },
     {
       "id": "2612.42862v1",
@@ -135,172 +301,6 @@
       "published_raw": "2026-12-24T05:56:24Z",
       "pdf_link": "http://arxiv.org/pdf/2612.40380v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.40380v1"
-    },
-    {
-      "id": "2612.40275v1",
-      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
-      "authors": [
-        "Huanran Chen",
-        "Kaiyue Wen",
-        "Haodong Wen",
-        "Ke Shen",
-        "Kaifeng Lyu",
-        "Jun Zhu"
-      ],
-      "abstract": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimization. We identify four striking phenomena: (i) the learning rate multiplied by the maximal Hessian eigenvalue can remain far above the classical stability threshold of 2, while its directional counterpart continues to oscillate around 2; (ii) projecting out the leading Hessian eigenvector to suppress oscillations either triggers severe loss spikes or fails to accelerate optimization; (iii) moving along the leading Hessian eigenvector achieves surprisingly little loss reduction; and (iv) model merging fails to replace learning rate decay despite its superior asymptotic convergence rate on noisy quadratic models. To understand these phenomena, we turn to one of the simplest nonquadratic models, logistic regression with only two training examples. We prove that gradient descent can sustain arbitrarily large supercritical sharpness over any prescribed horizon while more than halving the loss. The key insight is that while sharpness remains high, the samples dominating the local curvature change at every step, inducing dramatic Hessian rotation. We further discover a strong dependence of Hessian rotation on the learning rate in LLM pretraining. Under full-batch gradient descent, the sharpest Hessian eigendirection remains nearly fixed at small learning rates but rotates by up to $79.2^\\circ$ per step at large learning rates. We conjecture that rapid Hessian rotation at large learning rates poses a fundamental challenge to developing second-order optimizers that outperform large-step first-order methods.",
-      "published": "December 24, 2026",
-      "published_raw": "2026-12-24T04:09:08Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.40275v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.40275v1"
-    },
-    {
-      "id": "2612.40160v1",
-      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-      "authors": [
-        "Levi Harris",
-        "Danish Mansoor",
-        "Auroop Ganguly"
-      ],
-      "abstract": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.",
-      "published": "December 24, 2026",
-      "published_raw": "2026-12-24T01:45:32Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.40160v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.40160v1"
-    },
-    {
-      "id": "2612.40004v1",
-      "title": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
-      "authors": [
-        "Bryce Ma",
-        "Taida Li"
-      ],
-      "abstract": "Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection. We hypothesized that restricting the input signal to certain frequency bands which have been established to link to dementia would improve the model's performance. We discovered that a simple preprocessing step, applying a 1--13 Hz bandpass filter covering the delta, theta, and alpha bands, substantially improved performance over raw input signals, yielding a 9.6\\% increase in subject-level macro F1.",
-      "published": "December 23, 2026",
-      "published_raw": "2026-12-23T21:33:31Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.40004v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.40004v1"
-    },
-    {
-      "id": "2612.39629v1",
-      "title": "Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training",
-      "authors": [
-        "Ya Zhou",
-        "Mengyu Duan",
-        "Xiangjie Li",
-        "Zhaohong Sun",
-        "Huaibing Cheng",
-        "Jing Yuan"
-      ],
-      "abstract": "Deep learning has substantially advanced automated electrocardiogram (ECG) analysis, with recent approaches increasingly leveraging large-scale pretraining. However, large-scale pretraining often requires substantial training data and computational resources. In this work, we propose ELA-ECG, a two-stage framework that combines expert learning and aggregation for ECG classification without relying on large-scale pretraining. In the first stage, we develop tailored training strategies for xresnet1d-based ECG models to obtain strong ECG-specific experts. In the second stage, we develop an expert aggregation network that integrates multiple experts using dense and sparse aggregation strategies. Extensive experiments on the PTB-XL and EchoNext benchmarks, comprising 21,799 and 82,543 ECG recordings, respectively, demonstrate the effectiveness of ELA-ECG. The dense variant, with 9.6 million active parameters, achieves state-of-the-art performance among 14 recent methods on six of the seven evaluated multi-label classification tasks, while the sparse variant ranks among the top three methods with approximately 1 million active parameters. These results demonstrate the potential of expert learning and aggregation as an alternative to large-scale pretraining for effective ECG classification.",
-      "published": "December 23, 2026",
-      "published_raw": "2026-12-23T18:00:47Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.39629v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.39629v1"
-    },
-    {
-      "id": "2612.38970v1",
-      "title": "Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning",
-      "authors": [
-        "Ruben Pascual",
-        "Inés Hernández",
-        "Salvador Gutiérrez",
-        "Javier Tardaguila",
-        "Pedro Melo-Pinto",
-        "Daniel Paternain",
-        "Mikel Galar"
-      ],
-      "abstract": "Limited access to annotated field images constrains deep learning for plant disease classification. Diffusion models offer a promising approach to expanding training datasets, but pretrained models may struggle to reproduce specialized disease symptoms without domain-specific adaptation. In this work, we propose DB3T, a three-level multi-token fine-tuning strategy for diffusion-based data augmentation in grapevine disease classification. The strategy assigns separate conditioning tokens to shared grapevine leaf characteristics, health conditions, and instance-specific morphology. This design learns all target classes within a single diffusion model and supports class-conditioned generation with diverse leaf appearances. We evaluate DB3T against single-token and two-level diffusion fine-tuning strategies, classical augmentation methods, GAN-based generation, and the diffusion-based dataset generation method DataDream, using convolutional and transformer-based classifiers at three input resolutions. Experiments cover healthy leaves and leaves affected by downy mildew or spider mite, with evaluation restricted to held-out leaf crops extracted from field-acquired canopy images. Training exclusively on synthetic images yields lower balanced accuracy than training on real images, whereas adding DB3T-generated samples to the real training set at a 1:1 ratio improves balanced accuracy with both classifiers (by 0.020 to 0.034 with ResNet-18 and by 0.009 to 0.011 with ViT-Tiny) and at all evaluated resolutions, outperforming all other evaluated augmentation methods. These results support the jointly trained three-level conditioning as an effective approach to generating complementary training data for grapevine disease classification.",
-      "published": "December 23, 2026",
-      "published_raw": "2026-12-23T12:17:57Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.38970v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.38970v1"
-    },
-    {
-      "id": "2612.38506v1",
-      "title": "How Models Memorize vs. Generalize: Intervening via Features and Labels",
-      "authors": [
-        "Rishi Singhal",
-        "Jung-Eun Kim"
-      ],
-      "abstract": "Although deep learning is widely adopted for its capability to fit training data effectively, it often memorizes outliers and/or mislabeled instances, a phenomenon known as label memorization. Despite this, there has been no clear distinction between memorization and generalization at the feature level, and how they interact with label memorization. Hence, in this paper, first, we precisely distinguish feature memorization from feature generalization and define the conditions under which they occur. Second, we investigate the interactions among feature memorization, feature generalization, and label memorization, revealing that label memorization suppresses feature memorization while causing feature generalization. These findings offer a systematic understanding of memorization and generalization in deep neural networks.",
-      "published": "December 23, 2026",
-      "published_raw": "2026-12-23T07:47:52Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.38506v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.38506v1"
-    },
-    {
-      "id": "2612.38049v1",
-      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
-      "authors": [
-        "Jakob Johnson",
-        "Tolga Tasdizen"
-      ],
-      "abstract": "Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\\mathrm{U}_{3}\\mathrm{O}_{8}$ precipitation routes. Evaluated on nuclear materials specific benchmarks spanning near-, moderate, and far-OOD shifts, ViM outperforms the prior k-NN density estimation approach across all dataset groups. We also introduce AveViM, a multi-view extension that aggregates virtual logits across multiple SEM magnifications of the same sample. On the hardest near-OOD shifts, AveViM raises AUROC to 95.0, compared with 91.6 for single-view ViM and 84.9 for k-NN. These results show that pairing class-boundary awareness with subspace-based feature analysis yields more reliable OOD detection, a key step toward trustworthy machine learning in nuclear forensics.",
-      "published": "December 22, 2026",
-      "published_raw": "2026-12-22T23:21:45Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.38049v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.38049v1"
-    },
-    {
-      "id": "2612.37994v1",
-      "title": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
-      "authors": [
-        "Rahul Agarwal",
-        "Mustafa A. Mohamad"
-      ],
-      "abstract": "Thermoacoustic instability poses a major challenge to the reliable operation of combustion systems, yet many existing prediction approaches rely on system-specific training data and therefore require retraining or calibration when applied to new configurations. Here, we present two frameworks for instability prediction, both based on phase-space reconstruction of scalar pressure measurements, and evaluate them on two distinct experimental setups: an annular combustor fueled with a hydrogen-methane blend exhibiting isolated instability episodes, and a small-scale methane-air combustor exhibiting rapidly recurring instability events. A cluster-based anomaly detection framework serves as a data-driven baseline by computing a probabilistic atlas of the system attractor directly from experimental data. A convolutional neural network trained on synthetic data consisting of 766 labeled recurrence matrices generated from a reduced-order model is evaluated zero-shot on both configurations. On the annular combustor, the deep learning approach achieves a mean warning time of 11.1 seconds, compared to 7.8 seconds for the cluster-based baseline on the same holdout set. On the small-scale combustor, the deep learning approach yields a mean warning time of 1.692 seconds, compared to 0.119 seconds for the baseline. The results indicate that recurrence structure encodes precursor patterns that remain informative across synthetic and experimental combustor dynamics, supporting zero-shot instability prediction without combustor-specific retraining.",
-      "published": "December 22, 2026",
-      "published_raw": "2026-12-22T22:17:01Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.37994v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.37994v1"
-    },
-    {
-      "id": "2612.37993v1",
-      "title": "StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics",
-      "authors": [
-        "Sepehr Salem Ghahfarokhi",
-        "Mohammed Nayeem Uddin",
-        "M. Moein Esfahani",
-        "Amir Sabbaghziarani",
-        "Armin Mikler",
-        "Raj Sunderraman",
-        "Murray Patterson",
-        "Mohammed Alser"
-      ],
-      "abstract": "Attribution-based explanation methods are widely used to identify relevant sequence features in genomic deep learning models. However, accurate motif localization does not necessarily reflect a model's ability to learn relationships between genomic features. In this work, we present StrandXAI, a systematic empirical investigation of motif localization, spacing generalization, and reverse-complement robustness in genomic models. Across 12 matched experimental configurations, increasing the convolutional receptive field from 25 to 71 bp through dilation improves incorrect-spacing rejection from 19.0% to 89.0% under identical training budgets. Despite this substantial difference, in silico mutagenesis identifies both motifs in 85.1% of positive-example evaluations of the smaller-field model, while uniform-baseline Integrated Gradients favors this model in 11 of 12 localization comparisons. Experiments with pretrained DNA encoders further reveal that accurate motif localization can coexist with spacing-related prediction errors. In a complementary clinical evaluation involving 7,949 country-held-out rifampicin-resistance isolates, reverse-complement augmentation improves prediction agreement from 38.09% to 97.60% with minimal change in forward AUROC. These findings highlight the limitations of motif localization as a criterion for model selection and motivate the independent evaluation of relational generalization, predictive discrimination, and strand consistency in genomic explainable artificial intelligence.",
-      "published": "December 22, 2026",
-      "published_raw": "2026-12-22T22:16:31Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.37993v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.37993v1"
-    },
-    {
-      "id": "2612.37983v1",
-      "title": "Deep learning for continuous lead-time prediction of thermoacoustic instabilities in an annular combustor",
-      "authors": [
-        "Géraud Ponchet de Langlade",
-        "Mustafa A. Mohamad"
-      ],
-      "abstract": "This paper introduces a deep-learning approach for forecasting thermoacoustic instability (TAI) onset as a continuous lead-time regression problem from raw pressure signals. Rather than detecting instability or predicting its occurrence at a fixed future horizon, the proposed framework estimates the remaining time-to-onset directly from short windows of multi-sensor pressure data. The models are trained on synthetic trajectories generated by a stochastic reduced-order model of an annular combustor and are evaluated zero-shot on experimental ramp data using three pressure sensor channels. Two sequence models are considered under the same protocol: a transformer and a long short-term memory (LSTM) network. Training and evaluation are performed on the final 2 s before onset. Quantitative evaluation on 13 experimental ramps shows that deep sequential models trained exclusively on synthetic annular reduced-order trajectories retain predictive value under zero-shot transfer to experimental combustor data. These results indicate that pre-onset structure learned from ROM-generated signals generalizes to experimental systems and supports ROM-based training as a viable route toward continuous lead-time forecasting of thermoacoustic instability.",
-      "published": "December 22, 2026",
-      "published_raw": "2026-12-22T22:04:08Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.37983v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.37983v1"
-    },
-    {
-      "id": "2612.37530v1",
-      "title": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
-      "authors": [
-        "Ethan T. Xiong",
-        "Nishan Sapkota",
-        "James Tordiff",
-        "Timothy A. Sipkens",
-        "Steven N. Rogak"
-      ],
-      "abstract": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, we present CarboSAMY, two-stage deep-learning technique combining You Only Look Once (YOLO) with the Segment Anything Model for Microscopy ($μ$SAM) to address these challenges in TEM image analysis. YOLO identifies particle-containing regions of interest and classifies objects (e.g., tar balls and aggregates), after which CarboSAM, a $μ$SAM model fine-tuned for nanoparticle aggregates, generates binary segmentation masks. CarboSAMY is implemented at two levels, namely CarboSAMY-agg and CarboSAMY-pp. CarboSAMY-agg segments the images at the aggregate level with a mean intersection-over-union (IoU) score of ~93\\% on carbon film grids and ~89\\% on lacey carbon grids. CarboSAMY-pp segments individual primary particles with a mean bias of 11\\% in primary particle diameter relative to manual measurements, compared to 40\\% and 57\\% for the CHT and SAGE, respectively. The novel 2-stages workflow appears to be adaptable to other nanoparticle systems with complex morphologies, such as welding fumes and metal oxide nanoparticles, with modest additional training data.",
-      "published": "December 22, 2026",
-      "published_raw": "2026-12-22T17:24:00Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.37530v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.37530v1"
     }
   ]
 }
