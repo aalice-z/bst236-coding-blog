@@ -1,7 +1,95 @@
 {
-  "last_updated": "2026-12-30T03:54:55.929960",
+  "last_updated": "2026-12-31T04:01:09.845105",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.48250v1",
+      "title": "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
+      "authors": [
+        "Rachid El Montassir",
+        "Olivier Pannekoucke",
+        "Corentin Lapeyre"
+      ],
+      "abstract": "This work proposes a hybrid approach that combines Physics and Artificial Intelligence (AI) for cloud cover nowcasting. It addresses the limitations of traditional deep learning methods in producing realistic and physically consistent results that can generalise to unseen data. The proposed approach, named HyPhAICC, enforces a physical behaviour. In the first model, denoted HyPhAICC-1, a multi-level advection dynamics is considered as a hard constraint for a trained U-Net model. Our experiments show that the hybrid formulation outperforms not only traditional deep learning methods, but also the EUMETSAT Extrapolated Imagery model (EXIM) in terms of both qualitative and quantitative results. In particular, we illustrate that the hybrid model preserves more details and achieves higher scores based on similarity metrics in comparison to the U-Net. Remarkably, these improvements are achieved while using only one-third of the data required by the other models. Another model, denoted HyPhAICC-2, adds a source term to the advection equation, it impaired the visual rendering but displayed the best performance in terms of Accuracy. These results suggest that the proposed hybrid Physics-AI architecture provides a promising solution to overcome the limitations of classical AI methods, and contributes to open up new possibilities for combining physical knowledge with deep learning models.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T11:17:22Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.48250v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.48250v1"
+    },
+    {
+      "id": "2612.48056v1",
+      "title": "Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes",
+      "authors": [
+        "David Rohde"
+      ],
+      "abstract": "Improving many deployed machine learning systems can be viewed as discrete combinatorial optimization. Large language models take a discrete combinatorial input (a sequence of tokens) and must quickly map it to a discrete combinatorial output (another sequence of tokens). Similarly, personalization and recommender systems take a sequence of discrete events and quickly map it to a discrete combinatorial output (a list of recommendations or personalization settings). Yet deep learning tooling---the key technology behind modern language models and personalization systems---is built around automatic differentiation, which is fundamentally suited to continuous optimization. This raises two central questions: How can continuous optimization (using derivatives) be used to solve discrete combinatorial optimization problems? And is the success of current systems based in part on optimizing continuous proxies rather than the true combinatorial objective? This paper introduces the surrogate and snap algorithm (S&S), connects it to the straight-through estimator and Gumbel-Softmax, and contrasts this family with discrete search algorithms such as tabu search, simulated annealing, and genetic algorithms. We argue that policy-relaxation algorithms (including REINFORCE-based methods such as GRPO) belong in the search category with respect to the action space: they differentiate the policy rather than the reward, and interact with the reward only through sampled values. The two families play fundamentally different roles. Surrogate-based methods use the continuous structure of an extension of the reward to locate good discrete actions either as a final solution or as a starting point for local search. Search and policy-relaxation methods optimize the true discrete objective directly, but must explore an enormous action space from values alone.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T09:12:40Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.48056v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.48056v1"
+    },
+    {
+      "id": "2612.47796v1",
+      "title": "Heterogeneous Joint Detection for Uplink NOMA with Coexisting Semantic and Bit Users",
+      "authors": [
+        "Mingkai Xu",
+        "Yongpeng Wu",
+        "Yuxuan Shi",
+        "Yihao Ang",
+        "Wenjun Zhang",
+        "Ping Zhang"
+      ],
+      "abstract": "As semantic communications emerge as a native-AI paradigm for 6G, the coexistence of semantic users (SUs) and bit users (BUs) is envisioned as a critical transitional phase. However, existing non-orthogonal multiple access (NOMA) schemes primarily rely on successive interference cancellation (SIC), which suffers from high latency and error propagation problems, particularly when disentangling continuous semantic features from discrete digital symbols. To address these limitations, we propose heterogeneous joint NOMA (HJ-NOMA), an uplink framework designed to accommodate the coexistence of a BU and an SU under both additive white Gaussian noise and fading channels. HJ-NOMA is realized through a deep learning-based parallel detection network that enables the reliable semantic recovery and accurate symbol detection without resorting to SIC. Specifically, a dual-stream pre-processor first extracts the modality-specific features, followed by a vision transformer (ViT)-based backbone for collaborative interference mitigation. To enable reliable symbol-wise demodulation for the BU, a heterogeneous symbol alignment module (HSAM) restores the temporal structure of symbols by projecting compressed symbol features back into the temporal domain. The detection network is further driven by a physical consistency objective that incorporates the SIC constraint in a differentiable manner, thereby coupling the optimization of two users. Simulation results demonstrate that HJ-NOMA significantly outperforms various homogeneous and heterogeneous multi-user schemes across different channel and bandwidth scenarios, effectively breaking the robustness and generalization bottlenecks of heterogeneous NOMA.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T05:31:40Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.47796v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.47796v1"
+    },
+    {
+      "id": "2612.47737v1",
+      "title": "Lightweight Deep Learning for Wind Power Forecasting: An Efficient Decoupled Spatio-Temporal Adaptive Network",
+      "authors": [
+        "Junyu Ke",
+        "Zhichen Lai",
+        "Xu Cheng"
+      ],
+      "abstract": "Accurate wind power forecasting is essential for improving the efficiency, reliability, and stability of modern power grids, enabling better scheduling, load balancing, and renewable energy integration. However, existing deep learning models face critical challenges in practical deployment: (1) underutilization of spatial dependencies among turbines, (2) difficulty in modeling non-stationary temporal dynamics, and (3) high computational cost, which limits use in remote or resource-constrained wind farms. To address these issues, we propose DSTA-Net, a lightweight and efficient deep learning framework tailored for wind power forecasting. DSTA-Net introduces a Decoupled Intrinsic-Dynamic Representation Learning (DIDRL) mechanism to separately model intrinsic spatial-temporal patterns and dynamic fluctuations. Additionally, we incorporate a lightweight WindCode module that compresses representations and enables fast inference, significantly reducing computational overhead. Extensive experiments on real-world wind farm data demonstrate that DSTA-Net achieves state-of-the-art forecasting accuracy while using only 4% of the FLOPs and 35% of the latency compared to existing leading models. These results highlight its strong potential for real-time, on-site deployment in engineering applications.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T04:33:43Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.47737v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.47737v1"
+    },
+    {
+      "id": "2612.47364v1",
+      "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
+      "authors": [
+        "Md Toufiqur Rahman",
+        "Ahsan Habib",
+        "Kumudu S. Munasinghe",
+        "Md Farhad Hossain"
+      ],
+      "abstract": "Distributed Denial-of-Service (DDoS) attacks can overwhelm servers with malicious traffic and cause sudden downtime that is difficult to anticipate with conventional monitoring. We propose a deep learning framework that identifies, from short windows of server and network monitoring data, attack conditions that lead to server downtime. Rather than relying on public datasets, we built a physical testbed - an Apache2 web server on a Raspberry Pi - and generated our own dataset of benign (TCP, UDP, and HTTP) and UDP-flood DDoS traffic using the Low Orbit Ion Cannon (LOIC) tool, with server and network performance monitored by PRTG. We propose a hybrid model that combines transformer-based self-attention with a bidirectional long short-term memory (BiLSTM) network. Under window-level five-fold cross-validation, the model outperforms CNN, CNN-LSTM, BiLSTM, and Transformer baselines, with 95.4% accuracy and 93.7% precision. Under the session-independent cross-validation, it still achieves the highest F1-score among the compared models, with 87.2% accuracy.",
+      "published": "December 29, 2026",
+      "published_raw": "2026-12-29T20:59:56Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.47364v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.47364v1"
+    },
+    {
+      "id": "2612.46860v1",
+      "title": "How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models",
+      "authors": [
+        "Boshra Khajehpiri",
+        "Fiona C. Baker",
+        "Massimiliano de Zambotti",
+        "Eric Granger",
+        "Mohamad Forouzanfar"
+      ],
+      "abstract": "Overnight polysomnography (PSG) captures physiological dynamics from micro-events of seconds to sleep architecture spanning hours, yet how much temporal context deep-learning predictions require, and how this varies across different tasks, remains unclear, with consequences for performance and computational cost. We study this systematically across seven clinical and demographic tasks in ~16,000 subjects from four National Sleep Research Resource cohorts, using a pretrained SleepFM encoder with three sequence heads (bidirectional LSTM, Transformer, mean pooling) at six context lengths (30 s to 240 min). Our results distinguish context-sensitive tasks, which demand longer temporal context, from those whose performance can be recovered using short contexts and inference-time aggregation, without extended modeling. Performance follows power-law scaling, letting expensive long-context accuracy be predicted from inexpensive short-context models with high fidelity, and clarifying when longer context justifies its cost.",
+      "published": "December 29, 2026",
+      "published_raw": "2026-12-29T16:05:20Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.46860v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.46860v1"
+    },
     {
       "id": "2612.46388v1",
       "title": "An Empirical Study of Machine Unlearning in Visual Malware Family Classification",
@@ -125,6 +213,20 @@
       "arxiv_link": "http://arxiv.org/abs/2612.44591v1"
     },
     {
+      "id": "2612.46926v1",
+      "title": "A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI",
+      "authors": [
+        "Bilal Ahmad",
+        "Moeen Sandhub",
+        "Muhammad Awais"
+      ],
+      "abstract": "Automated brain tumor classification from magnetic resonance imaging (MRI) is a critical component of modern computer-aided diagnosis, yet evaluating such systems solely through aggregate accuracy risks concealing clinically dangerous failure modes. This study presents a mathematically grounded deep-learning framework for the four-class classification of brain MRI scans; glioma, meningioma, pituitary tumor, and non-tumorous images, built upon convolutional neural network (CNN) feature learning with two-phase transfer learning. Beyond standard empirical pipelines, we formalize channel-wise intensity normalization, anatomically constrained affine transformations, a two-phase differential learning-rate optimization schedule, a cost-sensitive confusion-aware regularized loss function, a Fisher-style latent representation separability index (J_\"sep\" ), and a Bayes risk-calibrated clinical decision rule. Quantitative evaluation on the balanced BRISC 2025 benchmark (6,000 T1CE MRI scans) integrates overall accuracy, per-class precision, recall, F1-score, confusion-matrix error anatomy, and one-vs-rest ROC/AUC curves. Learning-curve diagnostics verify that the model generalizes without memorization, while confusion-matrix analysis identifies the specific class pairs driving residual misclassification. The final model achieved a test accuracy of 95.9% on an independent test set, with per-class AUC values between 0.97 and 0.99, strongest sensitivity on pituitary tumors (98.0% recall), and residual confusion concentrated between morphologically overlapping glioma and meningioma lesions. These results demonstrate that clinical MRI classifiers require coupling formal mathematical rigor in optimization and representation geometry with holistic, class-wise diagnostic evaluation.",
+      "published": "December 28, 2026",
+      "published_raw": "2026-12-28T06:30:27Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.46926v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.46926v1"
+    },
+    {
       "id": "2612.44201v1",
       "title": "Predicting Individual Decision-Making Via In-Context Learning",
       "authors": [
@@ -181,126 +283,16 @@
       "arxiv_link": "http://arxiv.org/abs/2612.43018v1"
     },
     {
-      "id": "2612.42862v1",
-      "title": "Temporal Encoder Selection for Attention-Based Multivariate Sensor Data Imputation: Accuracy, Robustness, and Computational Complexity",
+      "id": "2612.42920v2",
+      "title": "Spatial and Temporal Variation in the Predictive Performance of Nonlinear Dengue Forecasting Models in the Philippines",
       "authors": [
-        "Ammara Laeeq",
-        "Jie Li",
-        "Usman Adeel",
-        "Muhammad Laeeq Aslam"
+        "Clarenz B. Magsakay"
       ],
-      "abstract": "Missing data remains a significant challenge in Internet of Things (IoT)-based environmental monitoring systems, where sensor failures, communication interruptions, and maintenance constraints frequently result in incomplete time-series observations. Although attention-based hybrid deep learning architectures have demonstrated strong performance for time-series imputation, the relative contributions of temporal encoders and attention mechanisms remain insufficiently understood. This study presents a controlled comparative evaluation of LSTM-, GRU-, and CNN-based temporal encoders integrated within a unified multi-head attention framework. Eleven architectural configurations were evaluated on four real-world environmental IoT datasets under missingness levels ranging from 10% to 90%. Performance was assessed using Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and coefficient of determination, parameter count, and FLOPs. Results show that shallow CNN encoders with kernel sizes of 5 or 7 can match or surpass recurrent architectures on selected datasets while reducing model complexity. In contrast, deeper CNN variants consistently degrade predictive performance and fail to provide computational advantages. GRU architectures offer modest parameter reductions but generally exhibit lower imputation accuracy than LSTM. Overall, the findings demonstrate that the effectiveness of attention-based imputation models depends strongly on the interaction between temporal feature extraction and attention mechanisms, providing practical guidance for selecting efficient architectures in resource-constrained environmental IoT deployments.",
+      "abstract": "Dengue case counts for 2021-2025 were used to assess whether more accurate forecasts provided earlier warnings of sustained high counts in 18 Philippine regions. Negative binomial regression models, gradient-boosted trees and four neural network architectures were compared using 1,890 forecasts at each forecast interval in 2024-2025. Modeling the three most recent weekly changes in log case counts with cubic splines instead of linear terms reduced the root mean squared error (RMSE) of the Bayesian model from 123.86 to 111.31 cases one week in advance and from 216.79 to 204.56 cases four weeks in advance. Including the change between consecutive two-week totals reduced RMSE for the following month by 5.83%. In 15 regions, adding air temperature, specific humidity and rainfall to a separate spline model reduced four-week RMSE by 7.45% with annual seasonality alone and by 2.46% with annual and semiannual seasonality. An episode began when two weeks at or below the regional 90th percentile for 2021-2023 were followed by two weeks above it. For predictions made four weeks in advance, 79.6% of the net reduction in squared error from using splines occurred when the latest count exceeded this threshold. The Bayesian spline model anticipated 17 of 31 episodes and issued 23 false warnings. A gated recurrent unit (GRU) using four weekly counts had an RMSE of 197.04 cases, anticipated 20 episodes and issued 17 false warnings. Averaging the forecasts yielded an RMSE of 197.44 cases, 19 detections and 14 false warnings. Training the GRU to correct spline forecasts increased RMSE to 270.20 cases, detections to 28 and false warnings to 182. With a simulated one-week reporting delay, detections at least two weeks before onset decreased from 13 to eight for the GRU and from nine to eight for the spline model. Since both years informed model selection, independent validation is needed.",
       "published": "December 26, 2026",
-      "published_raw": "2026-12-26T15:02:29Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.42862v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.42862v1"
-    },
-    {
-      "id": "2612.42690v1",
-      "title": "Deep Learning of Kinetics-Preserving Reaction Coordinates",
-      "authors": [
-        "Vahid Nateghi",
-        "Hao Wu",
-        "Feliks Nüske"
-      ],
-      "abstract": "Coarse-graining is widely used to simulate large biomolecules where atomistic simulations are infeasible. Defining a coarse-grained (CG) model requires both a set of reaction coordinates (RCs), which serve as reduced state space, and effective equations of motion on the reaction coordinates. Identifying appropriate RCs, however, remains a difficult step. Here, we propose a deep learning-based approach to learn the RCs while preserving the kinetic properties of the full-space dynamics. As ensuring kinetic consistency of the CG dynamics can result in a non-trivial diffusion, we introduce a secondary objective to enforce a constant diffusivity in RC space. This turns the CG model into a simple (overdamped) Langevin dynamics, which is easier to interpret and analyze. We demonstrate the proposed method using a two-dimensional model system and molecular dynamics simulation of deca alanine and the NTL9 protein.",
-      "published": "December 26, 2026",
-      "published_raw": "2026-12-26T10:03:59Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.42690v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.42690v1"
-    },
-    {
-      "id": "2612.42503v1",
-      "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
-      "authors": [
-        "Yan Chen",
-        "Yunmei Liu"
-      ],
-      "abstract": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust their car following to surrounding vehicles. Existing hybrid CF models do not attribute the influence of surrounding vehicles to each factor through an interpretable behavioral parameter, and they are trained with one simulated vehicle following a recorded leader, whereas in simulation vehicles follow simulated leaders. This paper proposes the Dynamic Perception Model (DPM), a hybrid CF model in which perceivable surrounding traffic factors adjust the desired time headway of the Intelligent Driver Model (IDM) with Shapley attribution to each factor, and the perceived gap and speed difference pass gradually to a new leader. DPM is trained in closed loop with whole lanes simulated. On NGSIM I-80 and US-101 data, the learned effects agree with empirical findings on the anticipation and relaxation around lane changes. In whole-lane simulations, DPM achieves the lowest NRMSE on both sites, 15% to 22% lower than that of the IDM and PERL, and 0.7% and 1.6% of the followers of recorded cut-ins brake harder than 3 m/s$^2$, against 4.5% to 11.0% for both baselines. This research offers a direction for microscopic traffic simulation and driving-behavior modeling in which learned models remain empirically verifiable and support reliable evaluations of traffic management and automated driving.",
-      "published": "December 26, 2026",
-      "published_raw": "2026-12-26T03:20:57Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.42503v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.42503v1"
-    },
-    {
-      "id": "2612.41928v1",
-      "title": "FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space",
-      "authors": [
-        "Gan Hu",
-        "Yuexing Han"
-      ],
-      "abstract": "While data augmentation is crucial in small-sample deep learning scenarios, existing methods often fail to produce sufficiently diverse and semantically consistent samples from limited data. To address the limitation, we propose a Feature Augmentation framework on Divergent Geodesic Surface in the Pre-Shape Space (FADGS-PSS) for the small-sample deep learning and machine learning. Our method introduces a controllable divergence factor to explore regions beyond the original data distribution and increase feature diversity. The divergence factor flexibly balances augmentation diversity and downstream confidence, which is a key trade-off in small-sample regimes. To ensure sample quality, a dual feature selection mechanism is also designed to prune low-confidence outliers and diversity-guided representative selection for downstream tasks. To the best of our knowledge, the proposed framework is the first work that systematically integrates the Geodesic surfaces with controllable divergence into general deep learning pipelines. Extensive experiments on multiple benchmarks demonstrate that incorporating the FADGS-PSS improves the performance of various deep architectures and classifiers in small-sample scenarios and outperforms existing feature augmentation methods. Visualizations further suggest that the augmented feature vectors retain semantic information from the original samples while exhibiting greater diversity.",
-      "published": "December 25, 2026",
-      "published_raw": "2026-12-25T08:22:19Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.41928v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.41928v1"
-    },
-    {
-      "id": "2612.41504v1",
-      "title": "Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix",
-      "authors": [
-        "Sajan Bhujel",
-        "Fuhao Li",
-        "Jielun Zhang",
-        "Musabbir Al Momit",
-        "Yutian Pang",
-        "Jueming Hu"
-      ],
-      "abstract": "Uncrewed Aerial Vehicles (UAVs) rely heavily on Global Positioning System (GPS) measurements for safe navigation, making them vulnerable to spoofing attacks. Most existing spoofing detectors are trained for specific flight tasks and may degrade on trajectories with different flight dynamics due to trajectory-induced domain shift. To address this limitation, this paper proposes TA-UAV, a deep learning-based trajectory-adaptive GPS spoofing detector that formulates cross-trajectory spoofing detection as an unsupervised Domain Adaptation (DA) problem. TA-UAV integrates a Gated Recurrent Unit (GRU) feature extractor and Domain-Adversarial Neural Network (DANN) objectives to facilitate knowledge transfer from labeled source-domain trajectories to unlabeled target-domain trajectories. In addition, TA-UAV introduces a learnable alignment matrix that rotates, rescales, and mixes the coordinates of each target-domain GPS window to facilitate domain alignment. TA-UAV is evaluated under random, replay, and stealth attacks and achieves the highest F1-score across all source-target trajectory-domain pairs under each attack. Compared with DANN alone, it improves the F1-score by 7.4, 33.6, and 20.9 percentage points. TA-UAV also maintains high F1-scores under persistent attacks and is further evaluated across different training and testing attack rates. Moreover, it reduces the average source-target Wasserstein distance by approximately 64.6% compared with the source-only GRU. Our results further show that the TA-UAV framework can be readily extended to other DA methods, such as Correlation Alignment (CORAL), Maximum Mean Discrepancy (MMD), and Joint Adaptation Network (JAN), improving their F1-scores under all three attacks.",
-      "published": "December 24, 2026",
-      "published_raw": "2026-12-24T19:55:13Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.41504v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.41504v1"
-    },
-    {
-      "id": "2612.41475v1",
-      "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
-      "authors": [
-        "Stephen Chung",
-        "Wenyu Du"
-      ],
-      "abstract": "Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free alternative that treats each stochastic binary neuron as a reinforcement-learning (RL) agent rewarded for increasing its outgoing weights. However, it has been shown to work only with two hidden layers on toy RL tasks, and suffers from stability issues when scaling to deeper networks. We propose Adaptive Noise Control (ANC), a local mechanism that stabilizes WM for deep networks by regulating the output variance of each neuron, preventing variance from compounding across layers. Our experiments show that, applied to an eight-layer neural network, WM with ANC reaches 100.8% of backpropagation's return on MinAtar and 97.4% across five raw-pixel Atari games, significantly improving upon vanilla WM. We further evaluate WM with ANC on three supervised learning tasks, showing that it reaches 99.4% of the performance of backpropagation in deep networks. These results suggest that the general idea of neuron-as-agent can scale to train deep neural networks with proper local rewards and stabilizing mechanisms while remaining free of a backward phase.",
-      "published": "December 24, 2026",
-      "published_raw": "2026-12-24T19:01:49Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.41475v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.41475v1"
-    },
-    {
-      "id": "2612.40773v1",
-      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
-      "authors": [
-        "Meh Jabeen",
-        "Kinza Sardar",
-        "Daniyal Sabir",
-        "Usama Bin Khalid",
-        "Ali Umair",
-        "Ahmad Din",
-        "Tianjun Ma"
-      ],
-      "abstract": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and agricultural decision assistance. The proposed technique comprises three complementary feature-learning components: ResNet50 for visual feature extraction, persistent homology (PH) for topological representation, and a graph neural network (GNN) for learning spatial correlations in image data. The model predicts plant disease classes by fusing the obtained representations. In addition to classifying images, PlantTaxa incorporates meteorological data and AI-assisted plant care recommendations to facilitate context-aware decision-making. The framework aims to assess classification performance, computational cost, and system functioning, in addition to the individual and combined contributions of its feature extraction branches using ablation experiments. PlantTaxa provides a unified platform for investigating hybrid visual learning and context-aware agricultural support.",
-      "published": "December 24, 2026",
-      "published_raw": "2026-12-24T11:05:05Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.40773v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.40773v1"
-    },
-    {
-      "id": "2612.40380v1",
-      "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
-      "authors": [
-        "Yingda Fan",
-        "Chonghao Qiu",
-        "Rongchao Dong",
-        "Yuan Zhang",
-        "Dajun Zhang",
-        "Runlong Yu",
-        "Yiqun Xie",
-        "Xiaowei Jia"
-      ],
-      "abstract": "Deep learning-based approaches in scientific modeling, including end-to-end models, self-supervised encoders, and time-series foundation models, use embeddings as compact representations intended to capture the underlying state of a physical system. Yet, whether these embeddings actually preserve the information needed to characterize that state remains largely untested. We present a benchmark for frozen embeddings across three environmental systems, including 509 U.S. river basins from CAMELSH (daily, 1985-2024), the ocean from a 3,000-year iCESM climate-model simulation, and soil methane uptake measured at 793 chamber sites worldwide, with most variability occurring across sites. Each embedding is tested on (a) predicting the current and future target, (b) the physics of its decoded state and the predictability of its latent dynamics, (c) corruption of the embedding or the inputs, and (d) training constraints on the decoded physics or the latent dynamics. We compare 13 methods, including reconstruction, contrastive (TS2Vec, CEBRA, CoST), and joint-embedding (JEPA) models and frozen foundation models (Time-MoE, Chronos-2). Our results reveal substantial differences in how well different methods capture the physical states of environmental systems. Our findings highlight the importance of evaluating scientific embeddings not only by their predictive performance, but also by the physical information they preserve, their robustness, and the consistency of their decoded states.",
-      "published": "December 24, 2026",
-      "published_raw": "2026-12-24T05:56:24Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.40380v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.40380v1"
+      "published_raw": "2026-12-26T16:32:52Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.42920v2.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.42920v2"
     }
   ]
 }
