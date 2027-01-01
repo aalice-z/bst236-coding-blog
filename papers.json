@@ -1,7 +1,130 @@
 {
-  "last_updated": "2026-12-31T04:01:09.845105",
+  "last_updated": "2027-01-01T04:18:33.603176",
   "count": 20,
   "papers": [
+    {
+      "id": "2612.50713v1",
+      "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+      "authors": [
+        "Yusuf Sezer Car",
+        "Çağrı Diner",
+        "Barathan Aslan",
+        "Batuhan Kalem",
+        "Erdem Ata"
+      ],
+      "abstract": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to map its internal representations to P- and S-phase probabilities. Evaluated within and across two large benchmark datasets (STEAD and INSTANCE), it achieves higher F1 scores and fewer false alarms than PhaseNet trained on the same traces. The gains are largest for arrivals with a low signal-to-noise ratio and when a picker is applied to the dataset it was not trained on. With a tenth of the training data, TimesFM-Picker approaches or exceeds PhaseNet trained on all of it. Across datasets it also outperforms the pretrained PhaseNet and EQTransformer, which were trained on 16 to 22 times more traces, and it matches or outperforms a fine-tuned seismic foundation model (SeisLM). Inference, however, is more than three orders of magnitude slower than with PhaseNet. General time-series foundation models therefore merit further study in seismology, as backbones in their own right and as a starting point for seismic foundation models.",
+      "published": "December 31, 2026",
+      "published_raw": "2026-12-31T15:35:06Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.50713v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.50713v1"
+    },
+    {
+      "id": "2612.50359v1",
+      "title": "A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction",
+      "authors": [
+        "Hao Wu",
+        "Hongtai Jing",
+        "Tao Shen",
+        "Sheng Xu",
+        "Yu Cheng",
+        "Siqi Sun"
+      ],
+      "abstract": "Accurate prediction of RNA secondary structure is a fundamental yet challenging task in computational biology, crucial for deciphering RNA's functional capabilities. While recent deep learning methods show promise, they are often limited by their failure to explicitly integrate structural information during pre-training and by the scale of their models and datasets. Here, we introduce the Secondary Structure-Aware RNA Language Model (SSR-LM), a 650M-parameter language model pre-trained on 1.1 billion RNA sequences. Our Secondary Structure-Aware Span Masking (SSM) pre-training task explicitly integrates structural motifs into the model. To address the lack of a comprehensive benchmark for evaluating model performance on real structures, we construct a new, large-scale PDB-derived RNA secondary structure dataset, three times larger than existing ones. Comprehensive evaluation demonstrates that SSR-LM achieves state-of-the-art performance, attaining an F1 score of 0.754 on our new PDB benchmark and 0.635 on the CASP16 blind test set, showcasing its robust performance.",
+      "published": "December 31, 2026",
+      "published_raw": "2026-12-31T12:20:32Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.50359v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.50359v1"
+    },
+    {
+      "id": "2612.50326v1",
+      "title": "OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain",
+      "authors": [
+        "Sansar Raj Meena",
+        "Ankit Singh",
+        "Athif Sayyaf",
+        "Saurabh Singh",
+        "Xiaochuan Tang"
+      ],
+      "abstract": "Laser scans from aircraft can show the ground beneath a forest, but only if the points that hit the ground are separated from those that hit the vegetation. This is hardest on steep slopes in sparse scans, where only a few points per square metre are recorded. Terrain models of such slopes are needed to study landslides and debris flows. We ask whether a deep-learning model that was pretrained on forest scans, ForPT, can be prepared for this task by further training on airborne scans without manual labels. We trained it on 3,203 km^2 of open data from Switzerland, Slovenia and France in two ways: with its original method, and with a new method, OROS-3D. In OROS-3D, the network sees a thinned scan and learns to give the same output as an unchanged copy that sees the dense scan. Each model then learned to separate ground from vegetation from the same small set of labelled scans. We tested the models on scans thinned to 4 points per square metre and measured the height error (RMSE) of the terrain models on slopes of 30 degrees or more. Both ways of further training clearly reduced the error, and the original method already gave most of the gain. At 21 randomly drawn sites in the French Alps and Corsica, the mean error fell from 85.5 cm for ForPT to 66.1 cm with the original method and 61.5 cm with OROS-3D. At 12 other sites from surveys of six countries, both methods also reduced the error, but OROS-3D was not shown to be better than the original method. We also tested 3D-JEPA (joint-embedding prediction), a training objective in which the network predicts the internal features of the unchanged copy. It gave no clear benefit over the simpler objective of ForPT. For sparse scans of steep forest, further training on airborne data thus matters more than the choice of the training method.",
+      "published": "December 31, 2026",
+      "published_raw": "2026-12-31T12:00:38Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.50326v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.50326v1"
+    },
+    {
+      "id": "2612.50161v1",
+      "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+      "authors": [
+        "Yibeltal Abebaw Molla",
+        "Abdul Karim Gizzini",
+        "Yahia Medjahdi",
+        "Ahmed Meddahi"
+      ],
+      "abstract": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature and high computational complexity hinder transparency, reliability, and practical deployment. To bridge this gap, we introduce X-CEED, an Entropy-CAM-based explainable artificial intelligence (XAI) framework. By integrating Shannon entropy measure, X-CEED effectively suppresses noisy and low-informative inputs, kernels, and layers while isolating critical decision-making features. The results reveal that DL-based JCESD reliably leverages pilot symbols to extract high-level representations from data symbols for Log-Likelihood Ratio (LLR) estimation. Furthermore, these explanations guide an XAI-assisted structural optimization process to efficiently compress the employed architecture. Experimental results demonstrate that X-CEED reduces the computational complexity of DenseNet and DeepRx JCESD models by 70.13% and 86.34%, respectively, while fully preserving bit error rate (BER) performance. These findings establish X-CEED as an interpretable and complexity-efficient solution for reliable DL-based physical-layer design.",
+      "published": "December 31, 2026",
+      "published_raw": "2026-12-31T10:01:30Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.50161v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.50161v1"
+    },
+    {
+      "id": "2612.49433v1",
+      "title": "Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces",
+      "authors": [
+        "Francesco Flaviano De Santis",
+        "Sebastian Lüderssen",
+        "Patrick Indri",
+        "Nils Morten Kriege",
+        "Thomas Gärtner",
+        "Tamara Drucks"
+      ],
+      "abstract": "We study message passing algorithms for graphs embedded on surfaces. While existing topological deep learning methods view graphs as topological spaces, we make use of the topology of their embeddings. In applications such as drug design, our topological encoding captures crucial stereochemical information beyond connectivity without requiring the full 3D geometry. We incorporate the embedding into message passing using the cyclic order of neighbors at each node, devising three Weisfeiler-Leman (WL) algorithms. We analyze their expressivity and establish a full hierarchy among them. Within this hierarchy, we prove identification of embedded trees and of all embedded graphs, with optimal WL-dimension bounds. We evaluate graph neural networks based on our algorithms on topological property prediction tasks and chirality-sensitive molecular tasks. Our models outperform or approach the best existing models at a fraction of their training time.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T22:38:37Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.49433v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.49433v1"
+    },
+    {
+      "id": "2612.49365v1",
+      "title": "GNNs: Interpolation at depth",
+      "authors": [
+        "Gabriel Ruge",
+        "Mikkel Romvig Grøngård",
+        "Martin Christoffersen",
+        "Morten Mørup"
+      ],
+      "abstract": "A surprising discovery of deep learning is that models can generalize better when they are overparameterized beyond the interpolation threshold, where they perfectly fit their training data. Deep graph neural networks (GNNs), by contrast, often fail to interpolate, making it difficult to study this regime through depth. This failure is commonly attributed to oversmoothing or vanishing gradients, but their respective roles remain unclear. We use \\emph{interpolation} as a measure of trainability and systematically evaluate batch normalization and common oversmoothing mitigation strategies across three GNN architectures, seven datasets, and depths of up to 64 layers. We find that deep GNNs interpolate most consistently when batch normalization is combined with an identity path (residual or mirrored skips), whereas strategies that alter propagation or the graph do not enable interpolation at depth. Oversmoothing at initialization as measured by rank collapse is common for deep GNNs, but is usually undone early in training when gradients do not vanish. Once a configuration interpolates, additional depth generally does not improve test accuracy for the considered datasets. These results support viewing the difficulty of training deep GNNs as an optimization problem rather than as an unavoidable consequence of oversmoothing.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T21:20:51Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.49365v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.49365v1"
+    },
+    {
+      "id": "2612.49269v1",
+      "title": "Markov Perfect Industry Dynamics with Deep Learning",
+      "authors": [
+        "Daniel Yi Xu",
+        "Yucheng Yang"
+      ],
+      "abstract": "Dynamic oligopoly models are central to assessing how competition and government policies shape the evolution of market structure. Their empirical application, however, has been constrained by the computational complexity of solving Markov perfect equilibrium in industries with many heterogeneous firms. We develop a deep learning method that exploits the ability of neural networks to learn equilibrium value and policy functions across industry states while preserving the information structure and strategic environment of the original equilibrium. In the canonical quality ladder model, our method accurately approximates equilibria in industries with hundreds of firms in minutes. We use the scalability of our method to revisit two economic questions. First, how much information about their competitors do firms need to track to make nearly optimal investment decisions? We find that detailed information about the distribution of competitors remains valuable even in industries with 200 firms. Second, we revisit the welfare implications of carbon pricing in the U.S. cement industry. Extending the analysis of Fowlie et al. (2016) to all 20 regional markets preserves their ranking of alternative carbon policies while increasing the estimated aggregate loss in domestic economic surplus by about a half.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T19:46:42Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.49269v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.49269v1"
+    },
+    {
+      "id": "2612.49043v1",
+      "title": "AGAM: Alignment-Gated Momentum For Deep Learning Optimization",
+      "authors": [
+        "Omar AlSuwaidi",
+        "Mohamed AlHajri",
+        "Yusra Abdulrahman"
+      ],
+      "abstract": "Momentum-based optimizers underpin modern deep learning training, relying on accumulated past gradients to provide a reliable descent direction. In practice, however, changing local loss geometry and mini-batch noise routinely violate this assumption, causing an optimizer's proposed update direction to become misaligned with the current gradient. We introduce AGAM, a state-preserving, drop-in gating mechanism for momentum-based optimizers, implemented as a two-line modification with minimal computational overhead and no additional hyperparameters. AGAM transiently attenuates the contribution of historical momentum via a tensor-wise, alignment-adaptive gating coefficient. We instantiate AGAM with SGDM, AdamW, and Lion, characterize their exact relationship to quasihyperbolic optimization, and establish a sharp descent certificate for AGAM-SGD. Empirical evaluations across ResNet image classification, MAE ViT pre-training, and LLM fine tuning demonstrate that AGAM-augmented optimizers consistently outperform both their base optimizers and alignment-aware baselines.",
+      "published": "December 30, 2026",
+      "published_raw": "2026-12-30T18:25:05Z",
+      "pdf_link": "http://arxiv.org/pdf/2612.49043v1.pdf",
+      "arxiv_link": "http://arxiv.org/abs/2612.49043v1"
+    },
     {
       "id": "2612.48250v1",
       "title": "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
@@ -179,120 +302,6 @@
       "published_raw": "2026-12-28T14:39:20Z",
       "pdf_link": "http://arxiv.org/pdf/2612.44934v1.pdf",
       "arxiv_link": "http://arxiv.org/abs/2612.44934v1"
-    },
-    {
-      "id": "2612.44772v1",
-      "title": "Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN",
-      "authors": [
-        "Sainey Danso",
-        "Amavi Dossa",
-        "El Mehdi Amhoud"
-      ],
-      "abstract": "The increasing heterogeneity of jamming and interference behaviors poses a growing challenge to the security of LoRaWAN networks. Most existing approaches treat jamming as a binary problem or rely on coarse network-layer indicators, limiting their ability to characterize diverse attack strategies. This paper proposes a lightweight DL-based multi-class physical-layer interference classification framework that operates directly on raw in-phase and quadrature samples. By learning waveform level representations, the proposed model accurately distinguishes between packet collisions and several jamming types (constant, random, reactive, and deceptive jamming) within nominal LoRa packets under realistic channel conditions. The findings demonstrate that our proposed lightweight deep learning architecture achieves high classification accuracy while maintaining low latency and minimal resource usage. Its compact model size of 0.04 MB makes it suitable for real-time deployment on embedded IoT devices. This work contributes to a practical solution for physical-layer interference awareness, with performance gains primarily driven by the proposed lightweight architecture.",
-      "published": "December 28, 2026",
-      "published_raw": "2026-12-28T12:40:01Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.44772v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.44772v1"
-    },
-    {
-      "id": "2612.44591v1",
-      "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
-      "authors": [
-        "Mingyu Gao",
-        "Yijun Liu",
-        "Changhong Cai",
-        "Youxin Jiang",
-        "Yilin Wang",
-        "Qingfu Zhu",
-        "Wanxiang Che"
-      ],
-      "abstract": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multiplies cross-batch persistence by directional scale, large-scale noise can outrank weak steady signals and damping raw momentum suppresses the wrong modes. AdaPolar follows one principle: equalize gradient scales first, then shape the singular spectrum. Short-axis preconditioning ($k = \\min(m,n)$) removes scale skew without $\\mathcal{O}(m^2)$ states, turning selective polar shrinkage from hurting raw momentum into improving whitened updates even under optimized learning-rate schedules. Across basis refreshes, one scalar per row keeps rotated moments realizable, while our order-preserving quintic and online noise floor combine implicit and adaptive shrinkage into two tall polar GEMMs under one shared base learning rate. Pretraining LLaMA-1.2B (25.2B tokens), AdaPolar reaches 2.4460 validation loss, matches AdamW using 35% fewer tokens ($1.53\\times$) and 32% less wall time ($1.48\\times$; +3.7% full-run overhead), and transfers with unchanged defaults across heavy-tail noise, vision, 4 kHz nanopore decoding, and LoRA.",
-      "published": "December 28, 2026",
-      "published_raw": "2026-12-28T10:10:20Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.44591v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.44591v1"
-    },
-    {
-      "id": "2612.46926v1",
-      "title": "A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI",
-      "authors": [
-        "Bilal Ahmad",
-        "Moeen Sandhub",
-        "Muhammad Awais"
-      ],
-      "abstract": "Automated brain tumor classification from magnetic resonance imaging (MRI) is a critical component of modern computer-aided diagnosis, yet evaluating such systems solely through aggregate accuracy risks concealing clinically dangerous failure modes. This study presents a mathematically grounded deep-learning framework for the four-class classification of brain MRI scans; glioma, meningioma, pituitary tumor, and non-tumorous images, built upon convolutional neural network (CNN) feature learning with two-phase transfer learning. Beyond standard empirical pipelines, we formalize channel-wise intensity normalization, anatomically constrained affine transformations, a two-phase differential learning-rate optimization schedule, a cost-sensitive confusion-aware regularized loss function, a Fisher-style latent representation separability index (J_\"sep\" ), and a Bayes risk-calibrated clinical decision rule. Quantitative evaluation on the balanced BRISC 2025 benchmark (6,000 T1CE MRI scans) integrates overall accuracy, per-class precision, recall, F1-score, confusion-matrix error anatomy, and one-vs-rest ROC/AUC curves. Learning-curve diagnostics verify that the model generalizes without memorization, while confusion-matrix analysis identifies the specific class pairs driving residual misclassification. The final model achieved a test accuracy of 95.9% on an independent test set, with per-class AUC values between 0.97 and 0.99, strongest sensitivity on pituitary tumors (98.0% recall), and residual confusion concentrated between morphologically overlapping glioma and meningioma lesions. These results demonstrate that clinical MRI classifiers require coupling formal mathematical rigor in optimization and representation geometry with holistic, class-wise diagnostic evaluation.",
-      "published": "December 28, 2026",
-      "published_raw": "2026-12-28T06:30:27Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.46926v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.46926v1"
-    },
-    {
-      "id": "2612.44201v1",
-      "title": "Predicting Individual Decision-Making Via In-Context Learning",
-      "authors": [
-        "Ruxi Gu",
-        "Yi-Long Lu",
-        "Hang Zhang",
-        "Yizhou Wang",
-        "Zilei Wang",
-        "Wei Wang"
-      ],
-      "abstract": "Human decision-making encompasses a wide spectrum--from routine choices to high-stakes decision--often modeled as risky gambles with probabilistic payoffs. Empirical studies show that individuals' choices frequently diverge from the objective optimum, highlighting the importance of modeling subjective beliefs in risky decision-making. Existing psychological models are often limited by pre-defined functional forms, while machine learning approaches often focus on population-level predictions and struggle with individual-level generalization. Here, we introduce PsyPFN, a meta-learned model designed to predict individual risky decisions. By leveraging large-scale synthetic datasets to acquire diverse decision-making behaviors, PsyPFN constructs individual decision models via in-context learning. We demonstrate that PsyPFN achieves superior predictive accuracy for unseen individuals using only a small number of individuals' historical data. Notably, the model autonomously recovers behavioral signatures consistent with established empirical findings, thereby reconciling the robust predictive power of deep learning with the interpretability of cognitive modeling.",
-      "published": "December 28, 2026",
-      "published_raw": "2026-12-28T04:01:32Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.44201v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.44201v1"
-    },
-    {
-      "id": "2612.43566v1",
-      "title": "Deep Learning: A Case-Based Handbook",
-      "authors": [
-        "Zhuoran Zheng",
-        "Runci Bai"
-      ],
-      "abstract": "This case-based handbook teaches deep learning problem-first, from a single training loop to agents, foundation models, and edge deployment. It spans thirteen parts and 159 chapters across two volumes. Volume I is the core path to building, training, and evaluating models: tensors, backbones, optimization, the training loop, losses, gradients, and supervision. Volume II groups advanced material by goal -- representation, metric, graph, and multimodal learning; generative, physical, and probabilistic models; efficient adaptation, compression, and serving; reinforcement learning, alignment, and foundation models; interpretability, robustness, and security; cloud-edge and federated deployment; causality, evaluation, and transfer; capstone cases; ethics and governance; and autonomous agents and self-improvement. Each chapter follows one shape: an opening scene, a one-sentence statement of the problem, why the method exists, how it works as mathematics plus minimal runnable PyTorch, explicit conditions under which it fails, a comparison table, and exercises. The thread running through all of it is three questions -- why does this mechanism exist, what does it assume, and when does it fail? -- so the reader can diagnose a broken run and know what to try next. A marked minimum core of about twenty chapters carries first-time readers to two complete training cases; the rest serves as reference.",
-      "published": "December 27, 2026",
-      "published_raw": "2026-12-27T13:48:27Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.43566v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.43566v1"
-    },
-    {
-      "id": "2612.43112v1",
-      "title": "General-purpose tabular foundation models outperform domain specific-models for critical heat flux prediction across fluids and geometries",
-      "authors": [
-        "Doyeong Lim"
-      ],
-      "abstract": "In this study, general-purpose tabular foundation models were evaluated for critical heat flux (CHF) prediction and compared with CHF-PT, a foundation model trained on CHF data. The weights of the general-purpose models stay frozen, and the CHF data are supplied as context. Nine such models, CHF-PT and 14 tuned conventional and deep-learning models were tested on the CHF-PT database (32,271 points, seven fluids, 15 geometries). All nine general-purpose models had a lower mean absolute percentage error (MAPE) than CHF-PT over the 3,219 test points. The model selected on validation data, Nori 1.5, reduced the MAPE from 7.5% to 4.0% over all test points and from 19.6% to 9.0% averaged over 19 fluid-geometry domains, whereas the best tuned model, a Gaussian process, reached 5.6% and 10.4%, respectively. When complete water-tube data sets were withheld, Nori achieved a MAPE of 12.9%, compared with a published 15.4% for CHF-PT and 23-32% for six tuned models. Its 90% prediction intervals covered 89.6% of the test points without calibration, with a median relative width of 5.4%, compared with 15.6% for CHF-PT. Additionally, 282 rows with displaced columns were found in the public database, and the advantage over CHF-PT remained without them. However, no model was reliable for an unseen geometry without target data, and the effect of heated length was underestimated. These results indicate that supplying CHF data to a general-purpose foundation model is more effective than training a specific one, and new measurements can be added without retraining.",
-      "published": "December 27, 2026",
-      "published_raw": "2026-12-27T01:39:46Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.43112v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.43112v1"
-    },
-    {
-      "id": "2612.43018v1",
-      "title": "SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting",
-      "authors": [
-        "Ido Faran",
-        "Nathan S. Netanyahu",
-        "Maxim Shoshany"
-      ],
-      "abstract": "Forecasting vegetation dynamics over decades requires learning from both seasonal cycles and long-term trends. Accurate forecasting over such timescales is challenging because ecosystems carry legacy effects of past disturbances, climatic variability, and recovery that shape future vegetation responses. However, existing deep learning methods for satellite image time series operate on short temporal windows of weeks to months. They do not capture the multidecadal patterns that encode this ecological memory. We present Seasonal Vision Transformer (SeasonalViT), a transformer-based model that processes 140 seasonal Landsat NDVI observations per location, collected over 35 years. The model separates vegetation dynamics into two temporal scales: within-year phenological transitions and across-year trends spanning decades. Rather than predicting absolute NDVI values, it forecasts deviations from the most recent same-season observation. The prediction horizon is flexible, ranging from one season to multiple years. This anchoring reduces sensitivity to differences among the four Landsat sensors. Training combines masked reconstruction pretraining with self-supervised forecasting fine-tuning, requiring no manual annotations. Alongside the model, we introduce Global Seasonal NDVI Archive, a dataset of 250,000 globally distributed locations with seasonal NDVI composites covering 1990-2024 at 30[m] resolution. We evaluate against eight baselines spanning statistical, machine learning, and deep spatio-temporal methods. SeasonalViT achieves the best performance under spatial, temporal, and combined distribution shift. The advantage is the greatest for land covers with structured interannual dynamics, such as forests and cropland.",
-      "published": "December 26, 2026",
-      "published_raw": "2026-12-26T20:14:00Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.43018v1.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.43018v1"
-    },
-    {
-      "id": "2612.42920v2",
-      "title": "Spatial and Temporal Variation in the Predictive Performance of Nonlinear Dengue Forecasting Models in the Philippines",
-      "authors": [
-        "Clarenz B. Magsakay"
-      ],
-      "abstract": "Dengue case counts for 2021-2025 were used to assess whether more accurate forecasts provided earlier warnings of sustained high counts in 18 Philippine regions. Negative binomial regression models, gradient-boosted trees and four neural network architectures were compared using 1,890 forecasts at each forecast interval in 2024-2025. Modeling the three most recent weekly changes in log case counts with cubic splines instead of linear terms reduced the root mean squared error (RMSE) of the Bayesian model from 123.86 to 111.31 cases one week in advance and from 216.79 to 204.56 cases four weeks in advance. Including the change between consecutive two-week totals reduced RMSE for the following month by 5.83%. In 15 regions, adding air temperature, specific humidity and rainfall to a separate spline model reduced four-week RMSE by 7.45% with annual seasonality alone and by 2.46% with annual and semiannual seasonality. An episode began when two weeks at or below the regional 90th percentile for 2021-2023 were followed by two weeks above it. For predictions made four weeks in advance, 79.6% of the net reduction in squared error from using splines occurred when the latest count exceeded this threshold. The Bayesian spline model anticipated 17 of 31 episodes and issued 23 false warnings. A gated recurrent unit (GRU) using four weekly counts had an RMSE of 197.04 cases, anticipated 20 episodes and issued 17 false warnings. Averaging the forecasts yielded an RMSE of 197.44 cases, 19 detections and 14 false warnings. Training the GRU to correct spline forecasts increased RMSE to 270.20 cases, detections to 28 and false warnings to 182. With a simulated one-week reporting delay, detections at least two weeks before onset decreased from 13 to eight for the GRU and from nine to eight for the spline model. Since both years informed model selection, independent validation is needed.",
-      "published": "December 26, 2026",
-      "published_raw": "2026-12-26T16:32:52Z",
-      "pdf_link": "http://arxiv.org/pdf/2612.42920v2.pdf",
-      "arxiv_link": "http://arxiv.org/abs/2612.42920v2"
     }
   ]
 }
